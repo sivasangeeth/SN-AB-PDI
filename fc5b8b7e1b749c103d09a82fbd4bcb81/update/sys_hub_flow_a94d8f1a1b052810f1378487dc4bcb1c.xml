@@ -1,0 +1,2055 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,timeFromCreateToActivate=147074547000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>e7eaa6731bfc2014f1378487dc4bcbe5</copied_from>
+        <copied_from_name>Security Group Admin workflow</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>onedrive__sharepoint_online_lux_only</internal_name>
+        <label_cache>[{"name":"{{static.b14646cfdbeed7405eb47b6b8c9619b1}}","label":"gcatal","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.83033e13db4d7a4468a45bc0cf9619ba}}","label":"Seepersaud, Stephan","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.499ccdca136266007fd236666144b00c}}","label":"Gomez, Omar","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.4dfcf5be3912c90466f6a759a737ab87}}","label":"Ogle, Bianica","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"6f75ec4c-df64-4202-ada0-9d64634cf922.approval_state","label":"6 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"978355db-0848-41fe-ba43-c4d8d373e946.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"3bc21c71-d68d-43b0-985b-bb7d2a9c0f6d":["record"],"a0e00d06-7143-4e47-a30b-9e2cddbba3d0":["record"]},"attributes":{"default_search_field":"number"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{}},{"name":"d63d0056-328b-442e-8d2b-61cbf8530349.Record","label":"3➛Record","reference":"task","reference_display":"Task","type":"document_id","base_type":"document_id"},{"name":"d63d0056-328b-442e-8d2b-61cbf8530349.Table","label":"3➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.Catalog Task","label":"10 - Create Catalog Task➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for","label":"Trigger➛Requested Item Record➛Request➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_request","column_name":"requested_for"},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.Catalog Task.state","label":"10 - Create Catalog Task➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"used":false,"image":"","label":"Pending","reference":false,"selected":false,"missing":false,"rawLabel":"Pending","value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Open","reference":false,"selected":false,"missing":false,"rawLabel":"Open","value":"1","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Work in Progress","reference":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","value":"2","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Complete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","value":"3","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Incomplete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.record","label":"12 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.table_name","label":"12 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8c336ba1-c04b-42d9-9e17-3860ea69edde.record","label":"2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"8c336ba1-c04b-42d9-9e17-3860ea69edde.table_name","label":"2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.record","label":"4 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.table_name","label":"4 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.record","label":"8 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.table_name","label":"8 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.record","label":"1 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.table_name","label":"1 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.Catalog Task","label":"13 - Create Catalog Task➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.Catalog Task.state","label":"13 - Create Catalog Task➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"used":false,"image":"","label":"Pending","reference":false,"selected":false,"missing":false,"rawLabel":"Pending","value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Open","reference":false,"selected":false,"missing":false,"rawLabel":"Open","value":"1","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Work in Progress","reference":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","value":"2","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Complete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","value":"3","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Incomplete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.record","label":"9.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id","attributes":{"uiTypeLabel":"Record","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"document_id"}},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.table_name","label":"9.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"uiTypeLabel":"Table Name","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"table_name"}},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.status","label":"9.1➛Status","reference_display":"Status","type":"choice","base_type":"choice","attributes":{"uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"choice"}},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.error_message","label":"9.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.record","label":"15 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.table_name","label":"15 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.76fcf8cf647db0405a1f7819f12c420b}}","label":"Cataldi, Giovanni","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.__action_status__","label":"1 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.__dont_treat_as_error__","label":"1 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"978355db-0848-41fe-ba43-c4d8d373e946.__action_status__","label":"2 - Ask For Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"978355db-0848-41fe-ba43-c4d8d373e946.__dont_treat_as_error__","label":"2 - Ask For Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.__action_status__","label":"4 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.__dont_treat_as_error__","label":"4 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f75ec4c-df64-4202-ada0-9d64634cf922.__action_status__","label":"6 - Ask For Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f75ec4c-df64-4202-ada0-9d64634cf922.__dont_treat_as_error__","label":"6 - Ask For Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.__action_status__","label":"8 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.__dont_treat_as_error__","label":"8 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.__action_status__","label":"10 - Create Catalog Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.__dont_treat_as_error__","label":"10 - Create Catalog Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.__action_status__","label":"12 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.__dont_treat_as_error__","label":"12 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.__action_status__","label":"13 - Create Catalog Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.__dont_treat_as_error__","label":"13 - Create Catalog Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.__action_status__","label":"15 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.__dont_treat_as_error__","label":"15 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>a3a053de1b452810f1378487dc4bcbe4</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Onedrive / Sharepoint online (LUX ONLY) </name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>d4b0d3de1b452810f1378487dc4bcb45</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:44</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>a94d8f1a1b052810f1378487dc4bcb1c</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Onedrive / Sharepoint online (LUX ONLY) </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_a94d8f1a1b052810f1378487dc4bcb1c</sys_update_name>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:14</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_variable_value action="delete_multiple" query="document_key=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:40</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>d4b0d3de1b452810f1378487dc4bcb45</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:52</sys_updated_on>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN714dcf1a1b052810f1378487dc4bcb8b,754dcf1a1b052810f1378487dc4bcb8b,7d4dcf1a1b052810f1378487dc4bcb8a,9c2e4fda1b052810f1378487dc4bcbac,f14dcf1a1b052810f1378487dc4bcb8b,f54dcf1a1b052810f1378487dc4bcb8a,fd4dcf1a1b052810f1378487dc4bcb8a"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>1</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>User Manager Approval</label>
+        <order>3</order>
+        <stage_id>47110951-f50e-47f2-9b09-367ab02c7aa7</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>714dcf1a1b052810f1378487dc4bcb8b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:43</sys_updated_on>
+        <type>standard</type>
+        <value>user_manager_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>5</component_indexes>
+        <duration>1970-01-03 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>Compliance Approval</label>
+        <order>5</order>
+        <stage_id>f2d743be-ab38-4b8b-b68b-7c3710721ccf</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>754dcf1a1b052810f1378487dc4bcb8b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:31</sys_updated_on>
+        <type>standard</type>
+        <value>compliance_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>Request Cancelled</label>
+        <order>0</order>
+        <stage_id>8fd1bea4-111b-4ed8-aa6d-bec4f033c161</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7d4dcf1a1b052810f1378487dc4bcb8a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:43</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>9</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>Account Provisioning</label>
+        <order>6</order>
+        <stage_id>bd495419-0535-47a1-85a9-303f313f1fa3</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:10:29</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9c2e4fda1b052810f1378487dc4bcbac</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:31</sys_updated_on>
+        <type>standard</type>
+        <value>account_provisioning</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>Service Fulfillment Task</label>
+        <order>4</order>
+        <stage_id>6ead0736-6e29-44f3-9b3c-a93dd3e3cf9f</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f14dcf1a1b052810f1378487dc4bcb8b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:43</sys_updated_on>
+        <type>standard</type>
+        <value>service_fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>14</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>Completed</label>
+        <order>1</order>
+        <stage_id>25904d3d-b2a0-418b-9a83-a0f81470362e</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f54dcf1a1b052810f1378487dc4bcb8a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:31</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <label>Request Approved</label>
+        <order>2</order>
+        <stage_id>39418f12-a8d8-4e0a-a358-274f05c11f26</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>fd4dcf1a1b052810f1378487dc4bcb8a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:43</sys_updated_on>
+        <type>standard</type>
+        <value>request_approved</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN694d8f1a1b052810f1378487dc4bcb5c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>a94d8f1a1b052810f1378487dc4bcb1c</id>
+        <name>Onedrive / Sharepoint online (LUX ONLY) </name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:44</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>694d8f1a1b052810f1378487dc4bcb5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-12-15 11:06:44</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=694d8f1a1b052810f1378487dc4bcb5c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN254d8f1a1b052810f1378487dc4bcb64,2d4d8f1a1b052810f1378487dc4bcb69"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</model>
+        <model_id>a94d8f1a1b052810f1378487dc4bcb1c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_a94d8f1a1b052810f1378487dc4bcb1c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:44</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>254d8f1a1b052810f1378487dc4bcb64</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=254d8f1a1b052810f1378487dc4bcb64"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</model>
+        <model_id>a94d8f1a1b052810f1378487dc4bcb1c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_a94d8f1a1b052810f1378487dc4bcb1c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:45</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>2d4d8f1a1b052810f1378487dc4bcb69</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2d4d8f1a1b052810f1378487dc4bcb69"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT INcedc50b82b5b2618eacef1ffbe91bfd4"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_id>cedc50b82b5b2618eacef1ffbe91bfd4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-09 14:20:23</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/81UXWvbMBT9K0ZPGyRg58tJ3sagEOja0Wx7CcXI0lUipkieJLvNQv77rmI7cdqsDPbSN+vq6N5zpHO82hNv5XoNdqGdp5rBcucWnMyJmI04EwlN8ng8mCaxSIbpdDRNORvlLJ8MSI8omoNC6EOpoxtlnqKFxqrUHqym6tuuANxkGyMZYL3+uJXOk/lqT8QPqsoAwC1x23Tq96M7oyHq90N1saXrFrEEBcwDMhNUOcDKd9ddfZHOSb1uCodeZ0BO2c+1NaXm3VGBtAikpY7OiOgDB0FL5T++JPCVWroFlObIfE80fuOG27ksNMksMGN51twl4jkUoDlon1WBBh5aEfJ4+D8lwlh4W8kl4j3wf+yRLdWcemN3JxDOwinzJI57LRVb6pqKDCaqzubg0hWK7jp2KVopQQnbSMUtaCSIo2Sw7iSexSwdzNJ0EA+HcSzGuWCCsRRtPEnGs79a9yoV/8LHXe7w7MMtndW/lmqB8nutzoUNBqTWsaXPTv7G5qM44ASgDNZoPC2zRn9drlm4Y4LUvzu5uhaFVkiw2LVeF16qrlmw6TAIj9xM+/xuCdZXd194adAsZBielubq7Rgwo8qtvrvmi4Z9x5elw9dqc3MOxHJjnh7a57yR+kip2VSGUXVaUY+T89LDMaOUV+GHHBztLc44HF2R/SrDCXKR0aOiAHDMysJ/Yl5WcErgHzhKCSflBQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN02dc50b82b5b2618eacef1ffbe91bfea,0edc50b82b5b2618eacef1ffbe91bfe5,46dc50b82b5b2618eacef1ffbe91bfe4,4adc50b82b5b2618eacef1ffbe91bfd9,4edc50b82b5b2618eacef1ffbe91bfe3,86dc50b82b5b2618eacef1ffbe91bfe9,8adc50b82b5b2618eacef1ffbe91bfed,c2dc50b82b5b2618eacef1ffbe91bfdf,c2dc50b82b5b2618eacef1ffbe91bfe0,cadc50b82b5b2618eacef1ffbe91bfd7,cadc50b82b5b2618eacef1ffbe91bfdf"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>02dc50b82b5b2618eacef1ffbe91bfea</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>fb606ff2-b121-4719-9707-83ddcebebb79</ui_id>
+        <values>H4sIAAAAAAAA/+1YUW/iOBD+KyhPdxLiEgIk7dvtVkh9uK10rHoPyypykglYa5ys7cD2UP/7jRMbSKERpdBqdQtPGY893zeeL/bky9ohiaI5v+VSEZ7A5EHeps61M/RGbhoPwYsHw37ouZnnB+EgDNJkECf4d7oO1X4kG3pZ6kLgewPPd92R10/6gZ/hb0SCMEQ/ThagPeeRIjGDqHruOkvCSm2XCdrlN7SkVBaMPNzvDSRzylIB3Ln+8rXrFETgCgqEc71+MqQeCogYiYHh/M86WudTHe1YsAcnP8NAR0Nzw5aLVANzuw78UMBTwLgZYRK6zoLwlKhcPGwsAkh6x9nWMKdc4YqOdv4h6b+4fOhqvwyQYwL12OYxMhmrzck8pwncFXo7a0uFzAzmrFzwTzURnWvISMnUfq7NwM1ze1FKDAuFpqaxGuDZZJ6v/ra4xpRXWTCDLE8I2zwRpQSNSwVS7x+VkUwELSzUygnDAIMFBogWpCgon0WFyJe0WhSpLHozhg+9jOUrBCPpjPfqMu5hhklvjPabynxPBNUr/4XL4GSMzvScig6apd4+gQwfq6xG30sNtM6PoRjVyUSHGuefGGcJhs1j97X6Cfy2kiRuo/oEfC9BKkgjqmCxo6H1egJiibvf+Yj8WT6LvJ5xrlwfH/fldbKuNtv8Ag7buYZB57Zm0ELOyEvshDPq8trVpXf0OHH5/aa4sC4QhgVwSGd7BF6juvPL6VKyyTGRUSryojDk3lc1ftBacaNGYcl5LpTmWyHR27QVjpXNuGQZZUznrnP4NGrxPE1GE9w3PnsBo81Ezadz0+DTztYoSdqIRkb9sx1SXt913+Sc+lkU837nSXsdJY1aySiwVO7IgUjNpcrHTORlMS1d10/XUyuGqXM9de443AjEvCuFqdOd1qtULiSI3bQ/HKRxSLxw6IY+AgJ34F9djbyrIJw6Bw6ktw1+4p0SFghFQacGfXzS7QJjm/IDu2DvkyZGtDQxjFz9s8l1NNyT6/aCd0i15lbR+WxfeOdUcH1c/2QCprwolew1W4JLiTprra+43yinFaFqR9LevtCqs/tkBeDkP8bmln4sOjv5nxrbHlhT+XGeMyB8W/KDs5X84E2OJ5PZwz2UGfx1fr2i1He+J2xek4lpeZ70RJfseI5AuXdi2Hdos/F5jsXzzc/wbJo40P0girbu5wmH/8NNDut8rr8YABHJ/N0bnyBuLbydj1W2npaGjryMNCaslPPOhzL5BuoFIO10W1D3OyhbCNhGRgeNbUyji9Gvbqb6nJbh6wTTsM1bxAGqpFz84xrlCStTiBbIkQqcvsEAavOprea8szqIaCXqJTYuMi8FZtqmUr+SorzKMbJZOVZdOLTKtlF++/1kZX79D5prwXcKFwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0edc50b82b5b2618eacef1ffbe91bfe5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>7d57743d-304c-4cbd-8244-8bc1958fb347</ui_id>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FUFPW8Dr1c2X5q272SzykHaxDtKHuhAoamQTpUWVpOxmjfz7DiXKl9gRHMduUGz9ZnLIOWdmjsjhp6VLqGYiv86VJjmF0b26Tt0Ld+BHKc184ideLxj6XuaHg2E0HKQ0SmjSo27HZcaOZD0/Sz0YhH7kh57X9wMaDMIMf30yGA7RLiczMJbTWJOEQ1z977hzwkszriiOqy84kjJVcHJ/tzNBp4ynEnL34tPnjlsQiTtokO7F8tGUvi8g5iQBjutvjTfnfe3tULB7Fz/BwHjD4a0xIVMDzOu48E1DngL6zQhX0HFnJE+JFvJ+NSKBpB9yvh6Yslzjjq4x/qbYv7j90DN2GSBHCvXc6m9sI1YP06lgFD4UJp31SIXMTgpezvL3NRETa8hIyfVurO3E5VO5KBW6hcJQM1gt8Gw0FYt/GlxXLK+iYCe5oISv/hGtJUtKDcrkj6lYUcmKBmplhG6AwwwdxDNSFCyfxIUUc1ZtilRm3QnHP92MiwWCUWySd+sy7mKESfcKxy+r4Tsimdn5BrfBxeidmzUVHRxWJn0SGT5UUY2/lgZoHR9LMa6DiQY1znfoZw6WzUPnpfoZhG0lSbyt6pPwtQSlIY2ZhtmGhpbLEcg5Zt/5A/lzMYn9rjWuTB8eduV1tK5WaX4Gh/Vay8C5rhm0kLPykhvurLr8dnWZjB4mrjDYFhfWBcJoAOzT2Q6Bl6ju9HI6l2wEBjJOpSgKS+51VRMOWiuuv1VYaiqkNnwrJCZNa+G8o1SUuXb+NnFSOIdBc/YfR22mxwlphJnLJ8/gtFpoGDmXW4za+VotqcajFVJwsmPKDzzvu5xUP4pmXu9Eaa8julUrGQOeqg1BEGW4VPGYSFEW49LzwnQ5btQwdi/G7l9/3o6cX50bUIpMjAyMVdB3bkTC8NZkzyI1djvjeuNqVdhDLFHP9xMa9qNe9NYfvo0C0k8qAkFv7O45pV4dz5F3T5ghOg1OzePw1DQbXDWJ2ZOr5t5pfcRz68OKOjyZqPu9HVGvL4L7tG1vH85t81k8pc7rY/0HkznLi1Kr7nbrcC7pZ631lQRb5bQgTG8I39/VXnXGH60AXPzblb3NH4quWfyxxrYD1lZ+IgQHkq9LPjpZyUff5RCzkd3fa9nJn6fcC0p9491h9ZmktjV61DudszM6AOXOidF8Q7cbpKdYPN0k9U6miT1dEqJo65Iecfg/3PewzqfmZQGIpNNXb5AGSWvhbTxqNfU0t3TUeaQx4qWaOr+X9AvoZ4BsljcFdbeBsoVA0+4Yp0nj0+qi/7PnqZ7dMvycYBjWcYtzgCooZ3+EYznlZQrxDDkyictXGECvnuRqzhu7g4wXst5iZaJEKTHSTSjNJykWVYyRzcJt1IVTi2zt5Zc3Ryvz839GM9tiMhcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>e836e062-8d0a-47ca-b7f9-58c2e2fb8560</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>46dc50b82b5b2618eacef1ffbe91bfe4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>a0e00d06-7143-4e47-a30b-9e2cddbba3d0</ui_id>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K1GeGYoJUMpbNcbEQ9upVH3pqsixb8CaY6e2Q8sQ/33X+aC03aquY5smLW++vh/nHB/H15uQMie0minrqGIwX9sZD8dhxvucZYSSNBr0RiTKSHw06o+OOOunLB0chZ1Q+Lw+8IgckyGLSRz3oqg36pN0GKekx2MKQDBP0Rww0wDThuN6RWXpA5vNHMxKMAjeU0elXiSka+C2BOsS4SDfbjGZC1tIur5qajDClkJyAyocX990woIabO/AhOPNky23LiCRNAWJhRPNyhyUC2aTn4DeVl+02J9y8TNwzZvuifBB3PJ4SNQJ4d6B4oDjMiotdMKcKk6dNutw7EyJAQOUnyu53mUshXI105zeW/EV+/cjn5cBUmONCrtl0ijUiqNR0PPCH2kdcTSVrXJalrk6qyl4bSGjpXR72pYW+0HhIXsQNcJsvtR3F+28qVAVuwat1IzK3Yo6Z0RaOrD+OEBCJUpOi0KoRVIYvRJVMULJuwuJi24m9R3OtGKhurUVuygQ7U4xPqnCV9QIT+IU22DxtiKf3JZ+bk2jAZxUnCvCSXVQmGqZEYU7wcYraGBuO79q+nTwknPY8YNR9sA8GN+yBH1eefy5wy/qGwA8mNX7b/P7pR8cnNWDXwv6UfEPSDSOfxRrDD84mOFHf8nwDaJ/zPG/zedR78U/5J5FKmvbPY8jXa+E/VxGUcxPGNMl/nw/eT0sIkJxAkftl2BJbZACqIChL7zrM22Cjx8u58G74BSspQuf6rv0hsGpTgW6unk27PPL84emvvFKQo5YHQQ12tdr3DaYCpDcfkf09k42A5JVM2D3EB3sYpJhVH3/36MDvkc33wC71ZkXhgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4adc50b82b5b2618eacef1ffbe91bfd9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>978355db-0848-41fe-ba43-c4d8d373e946</ui_id>
+        <values>H4sIAAAAAAAA/+2Y32/bNhDH/xVDezU8yT9mxW/FggApsBVwur7EgUCRJ5sFTakkldYz9L/vKFKyYqdqmrkIWuTJ4JHH+97pc6Lo231AqOG5vJbaEEnhZqevWbAI5rMpi7OIRGk4G8dRmEWTeTyN54xOU5pm42AY8HpdnI3h4mIcplEYTsIwntEwnkA6mf8xnxAa4jpJtoArFdBcMRzfE1Faw35/A+qeUxj8SQwR+TqJRgo+laBNwg1sqwoXM64LQXYfvA9a6IYLpkAGi9u7YVAQhdsbUMFifzRldgUkgqQg0PEyp+UWpBlcX36H9MZ72Wg/zsXGwDHzuyfcGnHK6gmHAXwxIBlgtIwIDcNgSyQjJle7YGFUiQYFhL2TYteu2HBpXKJb8kXzf3H7ydiuywAzo74I7TDxBWpqk2M93xX2iTqLIaloCpeLciv/dhnY0kJGSmE6pS017geFlWxFOIXZzSb/vGziXXFZJ+fVipwS0Y6IMYqnpQFtnwYIqGuyJUXB5TopVH7Pa2eUsh2tBQ5Gmcg/Y0zN13LkSBxhgcjoCu2XtfkDUdwm8Rdug85VnXzyqbRxXRpecFLn7BLGVZoqXpg3uOc9eIXV8P/intJeZugBEafjQLumCcJdg32K9dJhD2xw7eafB/l7G3NQP+Gn633gfKrfE14PE+m29oBH/YB7y1MIj8OXIdwr+skQ/2F0h1EfLSw+0IFCMVUikoyD6L7Um4lTxjszz6P7yoZ6QPcT9DbOb3z0wZUX/LVEPO/18Ij38Rl5D1+I+Nd3+gn1tJcimBxg+ZiXSvZAn2y4rln4KvydFedqgifIb5zfOv3HPXCcVk8LTF5b4FdsgemslyF45H1Jc8m4jak7jeDesqCX8BGo0dFv/9x+6yu/GTS/wJIsVyOEiqxBVdXdaTP9oCjPa8j2YFmWAvR3FLS9W3i/3gL7lmwnlXfybTk911Xj5bryl/oUa4xW2GMPFM2P9XF1hsOsF7zs4gAaK7H+xHTvKPuVj74KFqtA5hJWwXAV2FWJJbA2KxDEim6naut+X1XOUirit4g6w4M/Iztdr9R0Aww5rq0PLK65vP2c/wLc+ACDS9T9+3veOUW/Xbf2r4TS+T9aSt+obSaudrx7hs7OdoZOX3u106sokyftLQOPTHzrPfsudfcfuiVE2hoTAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>approve</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>e836e062-8d0a-47ca-b7f9-58c2e2fb8560</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4edc50b82b5b2618eacef1ffbe91bfe3</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>84026331-f44b-43dc-9526-35f3d71f75bb</ui_id>
+        <values>H4sIAAAAAAAA/+1UTU/jMBD9K1GulJL0g5ZyQiCkHhYkWHEpKHLsSWvVcYLtFLpV//uOY6e0sFuxLKvVSptDG09m5r03fvZkFRJqeCHHUhsiKdwu9ZiFozBjPUazmMRp1O8M4yiLu4NhbzhgtJfStD8IWyG3eT1gUXwSH9Nu3O12oqgz7MXpcTeNO6xLAGLMkyQHzFRAC8VwvSCisoHV6hbUglMIzokhopgmcVvBYwXaJNxAvl5jMuO6FGR552swQmdcMAUyHE0eWmFJFLY3oMLR6tUnsywhESQFgYUXBa1ykCYYX/wC9ab6puH+WovFwDXz3RNug/jJ8omjVgjPBiQDhMuI0NAKcyIZMYVahiOjKgwoIOxaiuUmY8alcUpz8qz5N+zfi2xeBiiN+ilslomfUDOcAgd6XdotdRFDUtFMrhBVLq+cBDtbyEglzNZsK439oLSULQnHMLudFU83Dd4ll7U6z1YUlIjNihijeFoZ0HY7QEA9lJyUJZfTpFTFgtfFSCVvTwUu2pkonhBT86lsOyu2cUCkfYnxizp8RxS3Ir5gGyxe1+KTx8riOhmecFJrrgUn9UZhqqaKl+YMGy/A01y3ftf0aX+fc+jJi1G2yLwYX9MEfV57/K3Db9wJABaM3feP+f2rBQ6uHPB7Se8U/0SEd/xOzBu+/2mGH/4lw3tG/5jj/5jPo87eG3LLIrW19ZbHUa6dhL6voqjLMnboCAJ76/h9qR80P+QIYCBwEO9X0zS45CCY/oG8xv0eIFl4gM2V/2lHID6O6uf/zf8pN78T5GK1e7zp7Pu+TNx6FRii53VfZ1H72xmcF+gBbo9VcFZagUQEXAfUhtGjrB24vNN7aXtwWkhfHtb/lOfTQCu63ZPOgM5zouaHhtN5G2tcPNBmKXbQnzgzs1HcL59Pgxnw6cy4hft6VKfCfejBd4+Yy5nQgsGDez+w7A7cuyOnSyJ9E5fhidjHRzZTCXYqj15KJ0dbGEhFgamU3LA5xS3UZAGs8eE7RirD9Xr98B3ztoYXtwoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>527943fe-d194-442f-bbfa-445cef0814b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>86dc50b82b5b2618eacef1ffbe91bfe9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>7a2e4a1c-8052-4236-b83a-418c3f718205</ui_id>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K1GeqyhuSil9Q6sq9WEwwcQLoMixb4o1xw62U+iq/vddO0kpsCHGmNCk5c3X9+Oc4+P4chNT5oRWC2UdVQzO13bB42lcHo04KwklRXownJC0JNnhZDQ55GxUsGKcxoNY+LwR8JQckTHLSJYN03Q4GZFinBVkyDMKQDBP0Qow0wDThuN6RWXjA5vNOZiVYBB9oo5KvcxJYuC2Aety4aDabjGZC1tLur7oajDCboTkBlQ8vbwexDU12N6BiaebJ1tuXUMuaQESC2eaNRUoFy1mvwG9rz7rsT/l4mfgmnfdc+GDuOXxkHQQw70DxQHHlVRaGMQVVZw6bdbx1JkGAwYoP1Vyvcu4Ecq1TCt6b8V37D9KfV4JSI11KuyWeadQL45GQU9rf6RtxNFC9spp2VTqpKXgtYWSNtLtadtY7Ae1h+xBtAjL8xt9d9bPmwsV2HVopWZU7lbUOSOKxoH1xwESgigVrWuhlnlt9EqEYoRSJUuJi6SU+g5nWrFUSWvFBAWiyRzjsxC+oEZ4Ep+xDRZvA/n8tvFzWxod4DxwDoTzcFCYapkRtTvGxivoYG4Hf2r64uAl57CjB6PsgXkwvmU5+jx4/LnDz9obADxatPtv8/tXPzg6aQe/FvSj4l+Q6Bz/KNYZ/uDdDD/5IMN3iP4xx/81n6fDF/+QexYJ1rZ7Hke6Xgl71aRpxo8Z0w3+fL94PSwiQnEiR+23SNgIU2uJlubJlepfhHkjSyFl+GOHPIa28Zei1CY6VTAzyHM/K3l+kz4CwhsvK+B47B210F+vft9gLkBy+5Pj6G9rNyBfdQN2T9S7XVkyTsP3/6V6x5fq+gci4ngmoAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>6b78bc1a-f6db-4ba0-bdc6-e58398051bd6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8adc50b82b5b2618eacef1ffbe91bfed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>c9fd07cb-bad6-4536-a786-9f839b3b3aec</ui_id>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K1GeURQToJS3qQiJh7USnfrSdpFj34A1x0lth5Yh/vuuE4fSdqu6jm2atLzdm/txzslxfL0NKbOiVHNlLFUMLjdmzsNJSPgo5tkQSDYY9sckzklyMh6MTzgbZCxjedgLhasbAI/JKRmxhCRJP4774wHJRklG+jyhAATrFC0AKzWwUnOM11TWLrHdXoJeCwbBGbVUlsuURBruajA2FRaK3Q6LuTCVpJsr34MZthKSa1Dh5Pq2F1ZU43gLOpxsn72ymwpSSTOQ2DgtWV2AssF8+hPQu+5Fh/05F7cDY+6np8Il8ZXDQ+JeCA8WFAdcl1NpoBcWVHFqS70JJ1bXmNBA+YWSm33FSijbMi3ogxFfcf4gdnU5IDXmVdiHqVeoE6dEQS8q90nbjKWZ7JQrZV2o85aC0xZyWkt7oG1tcB5UDrID0SLML1fl/aLbNxOqYefRypJRuY+otVpktQXjPgdIaEQpaFUJtUwrXa5F04xQimgpMYhyWd7jTiOWKmqtGKFANJphftqkr6gWjsRHHIPNu4Z8ele7vS0NDzhtODeE0+ZDYalhWlT2Aw5eg4e56/2q6bPha85hp49GOQDzaHzDUvR54/GXDl+0JwB4MG/fv8/vn9zi4Lxd/FbQT5p/QMI7/knOG354NMOP/5LhPaJ/zPG/zedx/9U/5IFFGmubA48jXaeEuanjOOHdj35Wy1xI2fyILTVfAmECrKwkOppHN8qbPzjb5z4jcgvtlMQFSx90bS9P0J9c/c7DCTgAZwct5Ler3Q2YCZDcfEf+7nT6BenaL9hfSUc7omQUN8//m+mIN9PtN+KzhH2QCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>614cc404-958b-4cb7-a7fd-d6c3cc85b5da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c2dc50b82b5b2618eacef1ffbe91bfdf</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>e58b81ea-e75a-4c98-8217-445615f29acc</ui_id>
+        <values>H4sIAAAAAAAA/+1WXU/bMBT9K1FeKSVpC5TyNA0h8TCQYNpLQZFj37QWjhNsp9Ch/Pddf6S0sHWMMU2T1oc2vrn3nnOuT9xMH2NCDa/kmdSGSApXS33G4klcpCM2LlKS5sn+YJwmRTo8HI/Gh4yOcpoX47gXc5s3ApakR+kBHabD4SBJBuNRmh8M83TAhgQgxTxJSsBMBbRSDNcLIhobeHy8ArXgFKKPxBBRzbK0r+CuAW0ybqBsW0xmXNeCLL+EGozQORdMgYwn05teXBOF7Q2oePL47JZZ1pAJkoPAwpOKNiVIE52d/AL1rvqy4/5ci8XANQvdM26DeMvySZNeDA8GJAOEK4jQ0ItLIhkxlVrGE6MaDCgg7EKK5SpjzqXxSkvyoPlX7D9KbF4BKI2GKayWWZhQN5wKB3pR2y31EUNy0U2uEk0pz70EO1soSCPM2mwbjf2gtpQtCc+wuJpX95cd3imXTl1gKypKxGpFjFE8bwxoux0gwA2lJHXN5SyrVbXgrhiplP2ZwEW/ENU9Ymo+k31vxT4OiPRPMX7iwl+I4lbEJ2yDxa0Tn901FtfLCIQzp9kJztxGYaqmitfmAzZeQKDZ9n7X9Pn+NufQoyejrJF5Mr6mGfrcefylwy/9EwAsOvP33+b3zxY4OvfAryW9UfwDEcHxG7Fg+P13M/z4Lxk+MPrHHP/HfJ4Mtp6QaxZx1tZrHke5dhL6ukmSISvYricI7KXjt6W+0fxQIoCByEO8Xk3X4JSDYPo78jr3B4BsEQBWR/67PQLpQeI+/0/+dzn5vSAfc+4JprPX2zJx61VkiL51fb1F7ffgMBzU7piO5kRHOYCMkClqxdM7X0Y+b6dgmdOFA5rNQG2843QLYFlRqT46hdgUi3V8LS02p5UMsLH7pbycRVrRdS50DvS2JOp213B628caH4+0WYoN1vecmfkk3a8fjqM58Nnc+IW/u+dS4ToO4JuPps+Z0orBTdBm2e34a09O10SGJj4jELGfEFlNM9qo3Hsqne6tYSAVBaZRcsXmGLdeExzys//MLVvxs3fNbrFlP9r2WsZt2958AyGTy100CwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c2dc50b82b5b2618eacef1ffbe91bfe0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>6f75ec4c-df64-4202-ada0-9d64634cf922</ui_id>
+        <values>H4sIAAAAAAAA/+2XUW/bOAzHv0rg5yBnJ07j5q1YUaAH3A1It700hSFLVKNBkT1L7pYz8t1HWYrjJp2v62UoduijKFL8k/nRim7rgFAjcnWttCGKws1GX7NgHnAWs4RHJMrC6TiJQh5NZkmczBiNM5rxLBgGwvrNEj6G8/NxmEVhOAnDZErDZALZZHY2mxAaop8ia0DPEmheMlw/EFlZQ13fQPkgKAzeEUNkfp9GoxK+VKBNKgyst1t0ZkIXkmw++Ri00JWQrAQVzG/vhkFBSjzeQBnM64MtsykglSQDiYGXOa3WoMzg+vInpO+iFzvth7XYHLhm/vRUWCNuWT3hMIBvBhQDzMaJ1DAM1kQxYvJyE8xNWaGhBMLeK7lpPVZCGVfomnzT4h88fjK2fhywMuqb0C5T36Bdb3Ls5/vC/qLOYkgmd43LZbVWf7sKbGuBk0qaTmsrjedBYSVbEU4hv1nlXxe7fFdCNcV5tTKnRLYrYkwpssqAtr8GSGh6siZFIdR9WpT5g2iCUcp6dC9xMeIy/4o5tbhXI0fiCBtERldov2zMn0gpbBF/4TEYvG2KT79UNq8rwwtOm5pdweilaSkKc4FnPoBXuB3+V9wz2ssM3SPidOxp1zRFuBuwj7FeOOyBDa7d/ssg/2BzDppf+Pl6HwUf6/eEN8tUuaM94FE/4N7yHMKT8HUI94p+M8R/Gd1h1EcLS/Z0oFAslciUC5Ddj/pu45jxzs7L6L6yqR7R/Qy9u+ALn31w5QX/qBDPe7M84H18Qt7DVyL+7Zt+RD3tpQgme1g+51WpeqBPV0I3LPwQ/o7HqYbgGfJ3wX86/YczcFhWzwhM3kbg/zgC8bSXIXjie0lzxYTNqTuD4L6yoBfwGajRF2rz8bauUZMRdDQ745QnlJ/FM5aFcTglEZ8l0TmPxjTG1Nvt3fHgnODElw1ae2EsKgn6JxrVvhl8XG/j/Ki1m6UP8uMWn+oJ8XrT9vYX6/Fl0wsQP98DwyrsIzHdN0S99NmXwXwZqFzBMhguA+uVWpIaM3pgVe1GY6vr7dZZqpL4A6LOch/NyEY3npqugCGNjfWRxY2It5/yjX7jEwwuUfcfH0Tnjvv3rrUP/crFP9lIP25tJa5zonvDTU92w8VvE9eZOJQp0vYNgBcafrtePIZ33wHBSSSsuBIAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cadc50b82b5b2618eacef1ffbe91bfd7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>89043840-ccc8-43db-b217-29d4a46819aa</ui_id>
+        <values>H4sIAAAAAAAA/+1V30/bMBD+V6I8V1HctKX0DQ0h9QGQYOOFoehiX4olxwm2U+iq/u8750cpjDHGOqFJ60t05/vxfefPvet1CNzJUs+1daA5Xq7sXISzMGMjMc0ZsCweD6cszllyMB1NDwQfZTyDPByE0seNUMTskE14wpJkGMfD6YhlkyRjQ5EAIqM4DQVSpEFeGkH2ElTtHev1JZql5Bh8AgeqXKQsMnhXo3WpdFhsNhQspK0UrK66HPLwW6mEQR3Orm8GYQWGyjs04Wz97MitKkwVZKgo8bjkdYHaBfPj34DeZ1/02J9z8T3IFl31VHonHXk8LB6E+OBQC6R2OSiLg7AALcCVZhXOnKnJYRDEuVarbcSt1K5lWsCDld+o/ij2cTkSNd5NYWum3YT64ZQ00PPKX2nrcZCpfnKlqgt91lLws8UcauV2ZltbqoeVh+xBtAjzy9vy/qLvdyJ1w65Dq0oOamuBc0ZmtUPrrwMVNkMpoKqkXqSVKZeySSYoRbRQZES5Ku+pp5ULHbVSjGhAEJ2Q/7hxX4GRnsQplaHkTUM+vat935ZGBzhtODeE0+aiKNRyIyt3RIWX2MHcDP5U9Nn4NeXww0eh7IB5FL7lKem80fiPCr9oXwCKYN6ev0/vn33j4Kxt/FbQT5J/QqJT/BNfJ/jx3gQ//SDBd4j+McX/NZ3Hw1f/IXck0kjb7mic6PpJ2K91HCfii0UTnIKGBX2PKj8WUAEnKXih56UJfrUMeqP/okgpLSrampGH8dK++CgY73y0WBB4h0EL/+230Bc4kaiEfeFa+lfbNUiXXYPtqtrb02WTuPn931h73Fg33wGkiqpvqAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>614cc404-958b-4cb7-a7fd-d6c3cc85b5da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cadc50b82b5b2618eacef1ffbe91bfdf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:30</sys_updated_on>
+        <ui_id>3bc21c71-d68d-43b0-985b-bb7d2a9c0f6d</ui_id>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K1GeqyhuAoS+IapOfRhIMPHCUOTYN60lxw62U+iq/vdd56MU2BBjnaZJy5uv78c5x8fx7SakzAmt5so6qhhcr+2ch5OwJCnPSkJJER+NMxKXJDnJ0uyEs7RgRZmFo1D4vBR4TE7JMUtIkozjeJylpDhOCjLmCQUgmKdoBZhpgGnDcb2isvGBzeYazEowCM6po1IvchIZuG/Aulw4qLZbTObC1pKub/oajLClkNyACie3d6OwpgbbOzDhZPNiy61ryCUtQGLhVLOmAuWC+fQXoA/VVwP2l1z8DFzzvnsufBC3PB4Sj0J4dKA44LiSSgujsKKKU6fNOpw402DAAOWXSq53GUuhXMe0oo9WfMP+aezzSkBqrFdht8x7hQZxNAp6Wfsj7SKOFnJQTsumUhcdBa8tlLSRbk/bxmI/qD1kD6JDWF4v9cPVMG8mVMuuRys1o3K3os4ZUTQOrD8OkNCKUtG6FmqR10avRFuMUKpoIXERlVI/4EwrFirqrBihQDSaYXzahm+oEZ7EZ2yDxduWfH7f+LkdjR5w3nJuCeftQWGqZUbU7gwbr6CHuR39rumLo7ecw06fjLIH5sn4luXo89bjrx1+1d0A4MG82/+Y37/4wcFFN/i9oJ8V/4RE7/hnsd7wRwczfPaXDN8j+scc/8d8Ho/f/EPuWaS1tt3zONL1StivTRwn/FxXtRQeQnBWe1GoDIQNGHrBO73UpnsDuBgFnwRuKyWi13fjME0/eKEAp2HjoAPzfoWGBjMBktsfSDbcqH5AvuoH7J6Rg10rchy33//X5ICvyd139fCnekQJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN02dc50b82b5b2618eacef1ffbe91bfe9,06dc50b82b5b2618eacef1ffbe91bfed,46dc50b82b5b2618eacef1ffbe91bfde,8adc50b82b5b2618eacef1ffbe91bff0,c6dc50b82b5b2618eacef1ffbe91bfe3"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ec8f39321b9a4910112042a7bc4bcb71</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>02dc50b82b5b2618eacef1ffbe91bfe9</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>527943fe-d194-442f-bbfa-445cef0814b2</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUBnWaBetuNbkCJAgbYBGiOXNhBWJGUToUiVpOy4hv+9Sz1so3HQosixN3Go3Z0Z7Wgf6NY1rbNLfWOtWKlg8e0pDITyGD7vAwU1DxYB1YoJJ7QqOiAMNiBbf4GPTNhGwu7xhNC1kMzwoVsDBmscN8Fi/9uV2zW8kFByiYUPzgi1wnLB8FQRqOJrGtM0maYJIck8i8tpWsYJS4FDiu+NhbcjuatPHRK+ydrPQ9yOk7RhnlZMwoC/OK4Yx9EVSMvDoAbFwGmzOyKGA7tX8gSshXK94hperPiJvZM89y9WHDXSwY7jsRisGl3SgvL7xhPsEQelHC3Usq3Vl16HN5lX0Ep3ZnJrsR9vPGnPYqBUPaz19us48E6oTuBwKTUFeTyBQxvK1nHrPwyXvMZGRQ1Ng+YUjdEb0RUjlzpaSTxEldRbHOo3JQLqiUfoEUR3iH/o4Ecwwqv4jG2wuKdZghW06LYK2zmDEg6dLcWP1hPqBQ5Sit4NfMFSIxp3g3M2fGB9CF+v5Nk27vczls9mWcomKcnoJKMlm8yTLJvMSxpf5/OqTLNZdIucpV5dLcE+R9aB44fD95aQlKWv9/lder5HIq4hr/KY5JcTkU0vJeJCFt6OQfKHGPgP95cpIIT8j8F5DIQt+nUetHXD/zkFT37l+wm23xvGqbBIZOmxj+P/21/scAEEPYe22jx7CSfs8Ats6ImZCQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a48f39321b9a4910112042a7bc4bcb93</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>06dc50b82b5b2618eacef1ffbe91bfed</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>6b78bc1a-f6db-4ba0-bdc6-e58398051bd6</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUBnWaAkP2LfghQBCrQN0Bi5tIGw4sMmQpEqSdlxDf97l3rYRuOgRZFjb+JQuzs7mtE+Mo2vG++W5sY5udLR4ttTHEkdMHzeRxoqHi0iajSTXhpdtEAcbUA14QIfmXS1gt3jCaFrqZjlfbcaLNZ4bqPF/rcrv6t5oaDkCgsfvJV6heWS4UkQEOmcpjTPpnlGSHY9TstpXqYZy4FDju8NhbcDuatPLRK/yTrMQ9wNk4xlgVZK4oi/eK4Zx9EClONxVIFm4I3dHRHLgd1rdQLWUvtu4wpenPyJvbPJJLwoOO5IezmOx6KXalDJSMrv60CwQzyUapDQqKbSX7o9gshcQKP8mciNw368DqQDi56SeFib7ddh4J3U7YL9pTIU1PEEHmUoG89d+DBc8QobFRXUNYpT1NZsZFuMXKpkpfCQCGW2ODQ4JQEaiCeoESR3iH9o4UewMmzxGdtgcUezBCdp0boK23mLKxxaWYofTSDULdivUnRq4AuOWln7G5yz4T3rQ/zakmdu3O9FOSVTIbIRGiUdjWfpfDSfkdnoOmeM8pKX5Wye3CJnZVZXS3DPifPg+eHwvSEkZ/lrP79Lz/dIxBwmYpKSyeVEjKeXEnEhC2/HIPtDDMKH+8sUEEL+x+A8BtIVnZ373drh/5yCp2D5boLrfMM4lQ6JLAP2cfh/h4sdGkDSc2hr7HNY4YQdfgE7D3JBCQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d08f39321b9a4910112042a7bc4bcb3a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>46dc50b82b5b2618eacef1ffbe91bfde</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>614cc404-958b-4cb7-a7fd-d6c3cc85b5da</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUJnWZAsybF9C1oEKNA2QBPk0gbCilzZRClSJSk7ruF/71IP20gctChy7E0candnRrPaB7p1Tevsvb62VqxUsPz2GAZCeYye94GCGoNlwLTiwgmtig4Igw3I1l/QIxe2kbB7OCFsLSQ3OHRrwFCNQxMs98+u3K7BQkKJkgrvnBFqReWC06mKoUoWLGHpdJZO43g6z5JylpbJlKeAkNJ7Y+H7kdy7Tx0SvsrazyPcjpO04Z5WEocBPjlUHGl0BdJiGNSgODhtdkfEIPBbJU/AWijXK67hyYpf1Hua5/7FCkkjG+w4HovBqtElLRjeNp5gjzgo5Wihlm2tvvQ6vMlYQSvdmcmtpX7YeNKexUCpulvr7ddx4I1QncDhUmoG8ngCRzaUrUPrPwxKrKlRUUPTkDlFY/RGdMXEpY5Wkg5RJfWWhvqkRMA88Yg8guiG8A8d/ABGeBWfqQ0V9zRLsIIVXaqonTMk4dDZUvxsPaFe4CCl6N2gFywzonHXNGeDA+tD+DKSZ2nc7xdX8zTPeTmJ59l8kiUVTkrI0gnL+JynVykusllE3EgdyMI6cHg4fG/jOOU9Sgl4Eem3avsWe7GAvMqTOL+8F9ns0l5c2IjXl2H6h2Xwn+8vdyGO4//LcL4MwhZ9qAdt3fB/3oVHH/x+gu1zw5EJS0TuPfZx/Iv7ix0FQLBzaKvNDy/hhB1+A6AwtbwPBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a48f39321b9a4910112042a7bc4bcb99</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>6b78bc1a-f6db-4ba0-bdc6-e58398051bd6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8adc50b82b5b2618eacef1ffbe91bff0</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>aab2c6ae-88dc-476c-b637-64460760fe34</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">208f39321b9a4910112042a7bc4bcb44</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:30</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c6dc50b82b5b2618eacef1ffbe91bfe3</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:11</sys_updated_on>
+        <ui_id>e836e062-8d0a-47ca-b7f9-58c2e2fb8560</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUJnWaCerX0LWgQo0DZAE+TSBsKKpGyiFKmSlB1X8L93qYdtJA5aFDn2Jg61uzOjWfWB7lzbOXunr6wVaxWsvj2EgVAew+c+UNDwYBVQrZhwQqtyAMJgC7LzF/jIhG0l7O9PCN0IyQyfurVgsMZxE6z6J1du3/JSQsUlFt46I9QaywXDU02gjpc0pmlSpAkhybssroq0ihOWAocU35sL38/k3nwakPBF1n4e4naepA3ztGISBvzRccU4jq5BWh4GDSgGTpv9ETEc2I2SJ2AjlBsVN/BoxS/sneS5f7HmqJFOdhyP5WTV7JIWlN+0nuCIOKjkbKGWXaO+jDq8ybyGTrozkzuL/XjrSXsWE6X6dqN3X+eB10INAqdLqSnI4wkc2lB1jlv/YbjkDTYqG2hbNKdsjd6KoRi5NNFa4iGqpd7hUJ+UCKgnHqFHEF0j/mGA78EIr+IztsHikWYFVtBySBW2cwYlHAZbyp+dJzQKnKSUoxv4gqVGtO4K52z5xPoQPo/kWRr7vqjf5pxmdMHqIltkCUkWwIAslqzIijSj9TJJIuSG6kCW1oHjh8P3jpCUjSgm4FmkX6vta+zFEvI6j0l+eS+y4tJeXNiIl5ch+cMy+M/3l7tACPm/DOfLIGw5hnrSNgz/51148MEfJ9gxN4xTYZHIncc+zn9xf7HHAAh6Du20+eElnLDDbxpmeuYPBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN2d4d8f1a1b052810f1378487dc4bcb70,6d4d8f1a1b052810f1378487dc4bcb68"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a94d8f1a1b052810f1378487dc4bcb1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:45</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>2d4d8f1a1b052810f1378487dc4bcb70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-12-15 11:06:45</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a94d8f1a1b052810f1378487dc4bcb1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:06:45</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6d4d8f1a1b052810f1378487dc4bcb68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-12-15 11:06:45</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_a94d8f1a1b052810f1378487dc4bcb1c"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>onedrive__sharepoint_online_lux_only</internal_name>
+        <label_cache>[{"name":"{{static.b14646cfdbeed7405eb47b6b8c9619b1}}","label":"gcatal","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.83033e13db4d7a4468a45bc0cf9619ba}}","label":"Seepersaud, Stephan","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.499ccdca136266007fd236666144b00c}}","label":"Gomez, Omar","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.4dfcf5be3912c90466f6a759a737ab87}}","label":"Ogle, Bianica","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"6f75ec4c-df64-4202-ada0-9d64634cf922.approval_state","label":"6 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"978355db-0848-41fe-ba43-c4d8d373e946.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"3bc21c71-d68d-43b0-985b-bb7d2a9c0f6d":["record"],"a0e00d06-7143-4e47-a30b-9e2cddbba3d0":["record"]},"attributes":{"default_search_field":"number"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{}},{"name":"d63d0056-328b-442e-8d2b-61cbf8530349.Record","label":"3➛Record","reference":"task","reference_display":"Task","type":"document_id","base_type":"document_id"},{"name":"d63d0056-328b-442e-8d2b-61cbf8530349.Table","label":"3➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.Catalog Task","label":"10 - Create Catalog Task➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for","label":"Trigger➛Requested Item Record➛Request➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_request","column_name":"requested_for"},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.Catalog Task.state","label":"10 - Create Catalog Task➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"used":false,"image":"","label":"Pending","reference":false,"selected":false,"missing":false,"rawLabel":"Pending","value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Open","reference":false,"selected":false,"missing":false,"rawLabel":"Open","value":"1","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Work in Progress","reference":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","value":"2","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Complete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","value":"3","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Incomplete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.record","label":"12 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.table_name","label":"12 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8c336ba1-c04b-42d9-9e17-3860ea69edde.record","label":"2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"8c336ba1-c04b-42d9-9e17-3860ea69edde.table_name","label":"2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.record","label":"4 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.table_name","label":"4 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.record","label":"8 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.table_name","label":"8 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.record","label":"1 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.table_name","label":"1 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.Catalog Task","label":"13 - Create Catalog Task➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.Catalog Task.state","label":"13 - Create Catalog Task➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"used":false,"image":"","label":"Pending","reference":false,"selected":false,"missing":false,"rawLabel":"Pending","value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Open","reference":false,"selected":false,"missing":false,"rawLabel":"Open","value":"1","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Work in Progress","reference":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","value":"2","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Complete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","value":"3","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"image":"","label":"Closed Incomplete","reference":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.record","label":"9.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id","attributes":{"uiTypeLabel":"Record","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"document_id"}},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.table_name","label":"9.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"uiTypeLabel":"Table Name","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"table_name"}},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.status","label":"9.1➛Status","reference_display":"Status","type":"choice","base_type":"choice","attributes":{"uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"choice"}},{"name":"7b9a33d5-969a-4d88-8ae2-5880a6e5cd31.error_message","label":"9.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.record","label":"15 - Update Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.table_name","label":"15 - Update Record➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.76fcf8cf647db0405a1f7819f12c420b}}","label":"Cataldi, Giovanni","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.__action_status__","label":"1 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"89043840-ccc8-43db-b217-29d4a46819aa.__dont_treat_as_error__","label":"1 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"978355db-0848-41fe-ba43-c4d8d373e946.__action_status__","label":"2 - Ask For Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"978355db-0848-41fe-ba43-c4d8d373e946.__dont_treat_as_error__","label":"2 - Ask For Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.__action_status__","label":"4 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e58b81ea-e75a-4c98-8217-445615f29acc.__dont_treat_as_error__","label":"4 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f75ec4c-df64-4202-ada0-9d64634cf922.__action_status__","label":"6 - Ask For Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f75ec4c-df64-4202-ada0-9d64634cf922.__dont_treat_as_error__","label":"6 - Ask For Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.__action_status__","label":"8 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"84026331-f44b-43dc-9526-35f3d71f75bb.__dont_treat_as_error__","label":"8 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.__action_status__","label":"10 - Create Catalog Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7d57743d-304c-4cbd-8244-8bc1958fb347.__dont_treat_as_error__","label":"10 - Create Catalog Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.__action_status__","label":"12 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7a2e4a1c-8052-4236-b83a-418c3f718205.__dont_treat_as_error__","label":"12 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.__action_status__","label":"13 - Create Catalog Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fb606ff2-b121-4719-9707-83ddcebebb79.__dont_treat_as_error__","label":"13 - Create Catalog Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.__action_status__","label":"15 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9fd07cb-bad6-4536-a786-9f839b3b3aec.__dont_treat_as_error__","label":"15 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Onedrive / Sharepoint online (LUX ONLY) </name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a94d8f1a1b052810f1378487dc4bcb1c</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:37</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>a3a053de1b452810f1378487dc4bcbe4</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_variable_value action="delete_multiple" query="document_key=a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=a3a053de1b452810f1378487dc4bcbe4^sys_idNOT IN40b0d3de1b452810f1378487dc4bcb02,44b0d3de1b452810f1378487dc4bcb02,48b0d3de1b452810f1378487dc4bcb02,c0b0d3de1b452810f1378487dc4bcb02,c4b0d3de1b452810f1378487dc4bcb02,c8b0d3de1b452810f1378487dc4bcb01,c8b0d3de1b452810f1378487dc4bcb02"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>Request Cancelled</label>
+        <order>0</order>
+        <stage_id>8fd1bea4-111b-4ed8-aa6d-bec4f033c161</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>40b0d3de1b452810f1378487dc4bcb02</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:49</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>Request Approved</label>
+        <order>2</order>
+        <stage_id>39418f12-a8d8-4e0a-a358-274f05c11f26</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>44b0d3de1b452810f1378487dc4bcb02</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:49</sys_updated_on>
+        <type>standard</type>
+        <value>request_approved</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>Service Fulfillment Task</label>
+        <order>4</order>
+        <stage_id>6ead0736-6e29-44f3-9b3c-a93dd3e3cf9f</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>48b0d3de1b452810f1378487dc4bcb02</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:49</sys_updated_on>
+        <type>standard</type>
+        <value>service_fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>9</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>Account Provisioning</label>
+        <order>6</order>
+        <stage_id>bd495419-0535-47a1-85a9-303f313f1fa3</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c0b0d3de1b452810f1378487dc4bcb02</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <type>standard</type>
+        <value>account_provisioning</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>1</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>User Manager Approval</label>
+        <order>3</order>
+        <stage_id>47110951-f50e-47f2-9b09-367ab02c7aa7</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c4b0d3de1b452810f1378487dc4bcb02</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-03-21 14:24:49</sys_updated_on>
+        <type>standard</type>
+        <value>user_manager_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>14</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>Completed</label>
+        <order>1</order>
+        <stage_id>25904d3d-b2a0-418b-9a83-a0f81470362e</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c8b0d3de1b452810f1378487dc4bcb01</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>5</component_indexes>
+        <duration>1970-01-03 00:00:00</duration>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <label>Compliance Approval</label>
+        <order>5</order>
+        <stage_id>f2d743be-ab38-4b8b-b68b-7c3710721ccf</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:39</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c8b0d3de1b452810f1378487dc4bcb02</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <type>standard</type>
+        <value>compliance_approval</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=a3a053de1b452810f1378487dc4bcbe4^sys_idNOT IN23a053de1b452810f1378487dc4bcbe5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>a3a053de1b452810f1378487dc4bcbe4</id>
+        <name>Onedrive / Sharepoint online (LUX ONLY) </name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:37</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>23a053de1b452810f1378487dc4bcbe5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-12-15 11:21:37</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=23a053de1b452810f1378487dc4bcbe5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=a3a053de1b452810f1378487dc4bcbe4^sys_idNOT IN6ba093de1b452810f1378487dc4bcb56,aba093de1b452810f1378487dc4bcb0b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</model>
+        <model_id>a3a053de1b452810f1378487dc4bcbe4</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a3a053de1b452810f1378487dc4bcbe4</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:38</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6ba093de1b452810f1378487dc4bcb56</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6ba093de1b452810f1378487dc4bcb56"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</model>
+        <model_id>a3a053de1b452810f1378487dc4bcbe4</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a3a053de1b452810f1378487dc4bcbe4</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:37</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>aba093de1b452810f1378487dc4bcb0b</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=aba093de1b452810f1378487dc4bcb0b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=a3a053de1b452810f1378487dc4bcbe4^sys_idNOT IN2edc90b82b5b2618eacef1ffbe91bfd2"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:32</sys_created_on>
+        <sys_id>2edc90b82b5b2618eacef1ffbe91bfd2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-09 14:20:35</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/81UXWvbMBT9K0ZPGyRg58tJ3sagEOja0Wx7CcXI0lUipkieJLvNQv77rmI7cdqsDPbSN+vq6N5zpHO82hNv5XoNdqGdp5rBcucWnMyJmI04EwlN8ng8mCaxSIbpdDRNORvlLJ8MSI8omoNC6EOpoxtlnqKFxqrUHqym6tuuANxkGyMZYL3+uJXOk/lqT8QPqsoAwC1x23Tq96M7oyHq90N1saXrFrEEBcwDMhNUOcDKd9ddfZHOSb1uCodeZ0BO2c+1NaXm3VGBtAikpY7OiOgDB0FL5T++JPCVWroFlObIfE80fuOG27ksNMksMGN51twl4jkUoDlon1WBBh5aEfJ4+D8lwlh4W8kl4j3wf+yRLdWcemN3JxDOwinzJI57LRVb6pqKDCaqzubg0hWK7jp2KVopQQnbSMUtaCSIo2Sw7iSexSwdzNJ0EA+HcSzGuWCCsRRtPEnGs79a9yoV/8LHXe7w7MMtndW/lmqB8nutzoUNBqTWsaXPTv7G5qM44ASgDNZoPC2zRn9drlm4Y4LUvzu5uhaFVkiw2LVeF16qrlmw6TAIj9xM+/xuCdZXd194adAsZBielubq7Rgwo8qtvrvmi4Z9x5elw9dqc3MOxHJjnh7a57yR+kip2VSGUXVaUY+T89LDMaOUV+GHHBztLc44HF2R/SrDCXKR0aOiAHDMysJ/Yl5WcErgHzhKCSflBQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=a3a053de1b452810f1378487dc4bcbe4^sys_idNOT IN26dc90b82b5b2618eacef1ffbe91bfd5,2adc90b82b5b2618eacef1ffbe91bfd4,36dcd0b82b5b2618eacef1ffbe91bf1f,3edcd0b82b5b2618eacef1ffbe91bf2d,72dcd0b82b5b2618eacef1ffbe91bf1e,76dcd0b82b5b2618eacef1ffbe91bf31,7adcd0b82b5b2618eacef1ffbe91bf29,b2dcd0b82b5b2618eacef1ffbe91bf2d,b6dcd0b82b5b2618eacef1ffbe91bf24,badcd0b82b5b2618eacef1ffbe91bf23,fedcd0b82b5b2618eacef1ffbe91bf27"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>e836e062-8d0a-47ca-b7f9-58c2e2fb8560</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:32</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>26dc90b82b5b2618eacef1ffbe91bfd5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:32</sys_updated_on>
+        <ui_id>a0e00d06-7143-4e47-a30b-9e2cddbba3d0</ui_id>
+        <values>H4sIAAAAAAAA/+WVb0/bMBDGv0rk112VNG0pfYfomCrxZ6KINwxFjn1prTl2sJ1CV/W775y4pQKEQGOT0PrO5zv7uaf3i2/WhDIntJoq66hiMFvZKSdjUvA+Z0VCkzwe9EZJXCTpwag/OuCsn7N8cEA6RPi8PvA4OUyGLE3StBfHvVE/yYdpnvR4SgESzFO0BMw0wLThuF5SWfvAej0DsxQMomPqqNTzLOkauKvBukw4KDcbTObCVpKurkMNRthCSG5AkfHNbYdU1ODxDgwZr59svVWfpDlITL3cCnwq2K0qv+aa1SUoFLcNnobKSdiJphPcwSIvJ4k7BB4cKA4opKDSQoeUVHHqtFmRsTM1BgxQfqHkapexEMq1jZb0wYpfeHM/9nkFYGcsmLBbZsGgNlxM0MkZnsxcbXZ+afTYtp5wKGgt3fF+rE24qPwYtCWO5nJbrWVdqvPWEbI7YO//qC2KgMr36ZW3bRWzhb6/3Io8EaqxJLQoNaNyt6LOGZHXzstZE5DQeFzSqhJqnlVGL0VTjFLK7lzioltIfY93WjFX3XZ8u+gq7Z5gfNKEr6kRvokzPAaLNx1iV/ZYUmsfW0EPs7vaK2kbCy1kjQuNBVkzCb6YGVG5I7xqCUH4pvOn6OSD10aTHT5O4p6YR3wsy5CWhpTnnFy2HAGPpu3++6h5g7QtNVfNrLwsNYDzLHa6XxudtxsBm8GHYTP6TNiENj49N3+Nlrj36od8bwQbQOweKWiA98b+qOM45UeM6Rq/1d+9QxYVoV2Ro/ZntKA2ygFUxHC8PDuFNtG3r1ez6Et0BtbSuU/1p/SG0ZnOBQ5veMLscwT/0a3vA/sNLm7BPhEguX3B1i3VUGK7DrLW5idkh83oOmzuHsUPwzsZxs3vE0H+37yNt78BGMPJdVgKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>614cc404-958b-4cb7-a7fd-d6c3cc85b5da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:32</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>2adc90b82b5b2618eacef1ffbe91bfd4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:32</sys_updated_on>
+        <ui_id>3bc21c71-d68d-43b0-985b-bb7d2a9c0f6d</ui_id>
+        <values>H4sIAAAAAAAA/+WVTU/jMBCG/0rkcxXFTYHQG2rFqhILEl1x2UWRY0+KJccJtlPoVv3vO46TUgFCoGUPaHvzfDjvvJmn+bkljDtZ64W2jmkOy41dCDIlJZ2IrKSMFsnROKNJSdOTbJKdCD4peFFmZESkr5uASOgpPeYpTdNxkoyzCS2O04KORcoAKNZpVgFWGuC1EXheM9X6wHa7BLOWHKIZc0zVq5zGBu5bsC6XDqrdDouFtI1im5u+ByP8TiphQJPpz9sRaZjB6x0YMt0+S71Xn2IFKCy9HgQ+F+w2jT+LmrcVaBQ3BC/6znmfiRZzzGCTl0OTEYFHB1oACimZsjAiFdOCudpsyNSZFgMGmLjSarOvuJPahUEr9mjlb3zyJPF1JeBkvDdhf8x7g0K4nKOTS7yZu9bs/arRYxs8EVCyVrnZYSwUXDV+DUKLY4UaumvVVvoyOEL2Fxy8j9aiCGj8nF55GKtc3tUP14PIc6k7S/oRVc2Z2p+Yc0YWrfNytgQUdB5XrGmkXuWNqdeya0YpVbxSeIhLVT/gM61c6Tisb4yusvgc4/MufMOM9EN8x2uweTcidmNniln7NAp6mN+3XkkYrB8h71zoLMi7TfDN3MjGneGj1tAL343+Fp3i6K3V5KdPm3gg5gkfy3OkpSPlJSfXgSMQ0SLkP0bNO6QN1PzoduV1qT04L2IXh73RZUj02Bx9GjbZV8KmH+PLc/PPaEnGb/6RH6xgB4g9IAUN8N7YX22SpGJWV42SXkJ01nibmIqkjTiulOelrE34Hgk5ir5JTGst45eEfc6lH8PyHR4MWJ5LUMK+YsrAJKBg1JYHk55x2Sejmz65/6R9Gpz0OOl+XwjR/+bLdvsHrIknXxYKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>36dcd0b82b5b2618eacef1ffbe91bf1f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>978355db-0848-41fe-ba43-c4d8d373e946</ui_id>
+        <values>H4sIAAAAAAAA/+2Y328aORDH/xXke0XcLj+ODW9VUKSc7lop9PoSopXXngVXZndre9NyiP+9s7Z32UJCoaUPqfIUeTxjf2eYD4NzvyGUGZFnt5k2NGMwW+tbTiZkPBryKA1pmASjfhQGaTgYR8NozNkwYUnaJ10irF+U9uHqqh8kYRAMgiAasSAaQDIY/zUeUBagX0ZXgJ4KWK44rh+pLCvDZjMD9SgYdK6poTJfxGFPwacStImFgdV2i85c6ELS9Qcfgxa2FJIryMjk/qFLCqrweAOKTDZ7W6fqkzQBia53tcB9wWZdVGues3IFGYqrjf/4yKnf6dxOcQeDKjlBl8AXAxkH1JFSqaFLVjTj1ORqTSZGlWhQQPm7TK4bj6XIjMtzRb9o8T9ePOhXfilgYszXoFnGvj7OnE6xkDM8mZlSNeXKscTalYRDSktprts25/CuqLrAhRiayDo6l+Uqe+sKQpoDWh9HqVEEFFWelXKXVjpb5p/vapE3IrMV8SnKnFHZrKgxSiSlqeRsCEiwJV7RohDZIi5U/ihsMEpZ9RYSF71U5p/xTi0WWc91bw+rSns3aJ9a8weqRJXEv3gMBm+7RK/1taRa71LBGsafykqJS8ynENsquBJUcUyJwrzBWx7Ba952fxaahB1tSrbrQadjx4xmMSJi8TiE487BA7xz6/bPQ+UEVTUq772sPZUeFLuM7d63nNiwzlu34TEJj2PiLTtOXIM9gUkUvCBMfFovnpNfhkgQHmtGHu2aD6Vj8lTGqQDZni/1xiEorZ3zEDlBVY3IG39H58bLek6uh8Yun4LGxu9B0z8TmueHSxQEL4mb1/FyAjvsaJfCYNeMH/NSZUfQiZdC25Z6FqGWx3konSCyRulvp3KfpH3xPwLS4BWkV5CeBWk4OtqjrV9ADQ4sz7io7tQtnNwsAH0HH4EZHf7x3/33Hj/1ov4LPE5z1cPepAtQ2+3DIZK/6JbzsD6hZM17q5Sgv1dCD3WzqXxQG+xm1NYneriHl3qBvTC2f/Mfl7WxkvpU06D5qW+D7QUG69HmTq92zcxL/ESoaT/dNnN/+5xM5iTLM5iT7pxUXnHVzdasQNJKdLNlrZvNdusspaL+iLC13MVzutbWU7MlcMTBWr+xxJY/b7/Ev1hOqEqN/LSEztSV5bBQHvVGp6uMOJjjM+9gT/rzvWjP89HF5vnwlfifJR5lirh5a+Gwxi/cC74xH74Cij9HDr0UAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3edcd0b82b5b2618eacef1ffbe91bf2d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>fb606ff2-b121-4719-9707-83ddcebebb79</ui_id>
+        <values>H4sIAAAAAAAA/+2YUW/iOBDHvwry052EuIQASft2V4RU6W4rlVXvYVlFTuKAtSbJ2g5sD/W77zi2IQGag1tacdK2T4wn9n/G87Mz+bRBOJY0z+4zIXEWk+mzuE/QLRq6IyeJhsSNBsN+4Dqp6/nBIPCTeBDF8I+6iCo/nA7dNHGI77kD13OckduP+76Xwt8I+0EAfhleEuW5CCWOGAmr3120wqxUdhGDXXwBS0JFwfDz08FAvKAs4SRDt58+d1GBOcwgCUe3m72hUyUxHBEGrh+VoM4HLegVnfK5UOYD25/H5sh5onQ5XUS+SZIlBASlmAnSRUucJVjm/Hlr4QQnDxkDg+Ql/F7QTMKESPl+E/QfWDZwlFtKIMKY6LHtz9DkS5vTMZZ4ChPFsuTGNV7kNCZC5yYhKS6ZvKvbtMNDoSpAP1KFaZ7OWbnMPuisoO0Eh9tjBsavbV8pQCspVDpUgCb6dLrI1482mAnNqsyZQZbHmG1/YSk5jUqpZG8QFaGIOS2s1MoJliGMLGGBcImLgmbzsOD5ilaTQijL3pzBj17K8jWIEXSe9XTl92BXcG8C9nFlfsKcqpn/gmngYVidqWeqcMAsVC3AdqGXLhLP4o5hIXY5gs0Jv5ZKus6YCTrU6VWPVMp/h5VXxMT30v1RCH2vreKx0yhuTr6WREiShFSSZQ3EzWZK+ArqoXMHGWH5PHR7xrlyfXk5ZPRsOE+QauF8tEI791poSwwG0h0qTUYfa3aDqNuOqCZyR6jxOIKo128iCoUC8qywY7QeBPbu7F4CynRKMI8XE0qY2tisXEYalwasbwVlDrsSJjwvChP0tTHp+a2FPmrUs1jkXKoMVErUhu6wtFBOSpZSxlQ2O8cvzBbP8yA9QbuFdKqUd8YN5e1xGVQFVEk23+N0ao0G0v6Z9+jrlLp9x7neu/Tyl+TbcHdFfPntNRo36jBVh5SoQQUBQHRVhuY8L4tZ6ThesplZpGbodoYeMjLmoLkO1Ax1Z3qWygX7kZP0h4MkCrAbDJ3AA0HEGXg3NyP3xg9m6Mil+b6Ln3k//3taLfoTm9QjebYvzWQJAUkS6rzvvTibwc6TGTTQexeDfjQ8gH73VnqMffPi0/moXa7gHNDvIf/7Y4BmRSlFr9lbvdXRkLbWcNRvlOwaU1k7GNxDXKs3i3M5OkGD5ehvreBAkmEoynNGcLYPD4j6bWI6HwPO4GLgDK73qjS7cbznNIM/79KLAlP7iLM90GPTIu71kBfoEE8Qw/ZvEHtuNxvF18Se3ywOL0bWkW4R1LV1i3uxXcGd9OO9ov5Y9j6dIvQg61BU619hm+hHrdVe+y5pi3hlAhSXxe4EIRY7W5FPNSUtIm3Dx0qxiMr4C5F7wE3VSOcPO2SYG/3s/f77B9IUzj3I3W4fwoyQKpNv/rmUZjErExIuIUbK4fGtBiK3H091zLXZCQ/XXE+xdRF5yWF7bCrVGRnmVY4hmjWyRMLQOt2t8suvF+T783cAwgJ1IRkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>72dcd0b82b5b2618eacef1ffbe91bf1e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>89043840-ccc8-43db-b217-29d4a46819aa</ui_id>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5GfqyhuCpS+ISqkSnxIdOOFocixb4olxwm2U+iq/vddx0lbAWKgMU1oebHul33uyT327Zow7mSlZ9o6pjnMV3YmyITkdCTGBWU0Tw6GY5oUND0aj8ZHgo9ynrOCDIj0eSMQCT2mhzylaTpMkuF4RPPDNKdDkTIAinmalYCZBnhlBNpLphrvWK/nYJaSQ3TKHFPVIqOxgYcGrMukg3KzwWQhba3Y6qarQQ+/l0oY0GRyezcgNTO4vQNDJutnoffiUywHhanXPcDngN2q9raoeFOCRnC987yrnHaRaDbFCBZ5ODQZEHhyoAUgkIIpCwNSMi2Yq8yKTJxp0GGAiSutVtuMe6ldaLRkT1b+xJNHic8rADvjHQlbM+sICu5iikzOcWfuGrPlq0KObeBEQMEa5U73fSHhqvZjEEocy1VfXamm1JeBEbLdYO9/NBZBQO379MhDW8X8vnq87kGeSd1S0rWoKs7U1mLOGZk3zsNZE1DQclyyupZ6kdWmWsq2GKGU8UKhEReqesQzrVzoOIxvjKyy+Az909Z9w4z0TVzgNli8GRC7sqeKWbtrBTnMHhqPJDTWtZC1LLQUZO0k+GJuZO1O8KgldMA3gz+VTn7w1mjy490k7oHZycfyDNXSKuWlTq6DjkBEsxD/mGreAa1Xzbd2Vl6H2gnnhe98vza6DIFONgefJpvxV5JN18aX181fU0syfPMi3xvBViB2TylIgOfG/miSJBXfLZjogmm2wPWk9kQxFXGcKC+XojLR7x6m3uhXEBmWxWXYM/YwXnu7/hWMj0n/HTz30j+ToIR9hfhe91Bi/w6y8COeab8LRjddcPtsftoFQA+T9vtC18B/83re/QJjDtaAegoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>6b78bc1a-f6db-4ba0-bdc6-e58398051bd6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>76dcd0b82b5b2618eacef1ffbe91bf31</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>c9fd07cb-bad6-4536-a786-9f839b3b3aec</ui_id>
+        <values>H4sIAAAAAAAA/+WVUU/bMBDHv0rk5ypKmraUvk2tKlViINGJF9gix74Ua44TbKfQVf3uu8ROqAAh0NgktL7d+c7+37/+xdd7QpkVpVopY6lisN6ZFSczEvNJxLMxxNloPJzGUR4nJ9PR9ISzUcYylpMBEU3dCHgUn8YTlsRJMoyi4XQUZ5Mki4c8oQAx1ilaAFZqYKXmGG+prJvEfr8GvRUMgjm1VJabNA413NVgbCosFIcDFnNhKkl3V74HM+xWSK5Bkdn19wGpqMbtLWgy2z9Zeqs+STOQWHrZCXwq2O6qJuYlqwtQKK5LnvnOhV8JVgtcwaZGThwNCDxYUBxQSE6lgQEpqOLUlnpHZlbXmNBA+YWSu77iVijrBi3ogxG/8ORR1NTlgJMxb0Ifpt4gl84X6OQad2a21r1fJXpsnCccclpLOz/OuYKLqrkGrsXSTHbdpawLde4cIf0GR/9HbVAEVM2cjXI3Vr6+Le8vO5FLoVpL/IiyZFT2EbVWi6y2jZw9AQmtxwWtKqE2aaXLrWibUUoRbiQGYS7LezzTiI0K3fUN0VUaLjG/aNNXVItmiK+4DTYfBsTszFxSYx5HQQ/Tu7pR4gbzI6StC60FaXsTmmamRWW/4FFb8MIPgz9FJxu/djXZ6eNNPBLziI9hKdLSkvKck0vHEfBg5dbfR80bpHXUfGvvystSPTjPcmfHvcG5W/DYjD8Mm+lnwsaP8em5+Wu0RMNXP+RHV7AFxByRggY03pibOooS3j06y1rmQsr2u22p+RkIE2BlJZELHt4oj1Aw73M/ULkFt0vSBBsfdG3POfyXR78P8Tf42SG+FCC5ecHgjm9ADSgvdYY/YdwvBld+sX8ePwz0eBK1v0+E+3/zSn7/DRVD0htiCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7adcd0b82b5b2618eacef1ffbe91bf29</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>7d57743d-304c-4cbd-8244-8bc1958fb347</ui_id>
+        <values>H4sIAAAAAAAA/+1YW2/bNhT+KwKfNsDzJEu23Lx1yTwEWNohDrKHuhAoirKJUpeSVFzPyH/foUj5Hs1enc4DqjcdHpLfuXyHPPywRJgoVuS3uVQ4J3S8kLcJukKhFyQk9bAXu/3e0HNTzw+HwTBMSBCTuE9QBzGth9O+lyYuDX0v8HzXHXg90gv9FL4BDodD0MtxRrXmLFI45jSq/zvoCfNKyyUBufwEkoTJkuPF494AmTGeCJqjqw8fO6jEAlZQVKCr5c7QsZA4jikH1QcNyHlnAL2AUy1KLd6T/X5ojUIkGpfbQfSLonlCAVCKuaQdlOE8waoQi5VEUJy8zzkIlKjgf8ZyBQsirftFsr9g26Gr1VIKFhJqxla/kfWXEac3WOExLERUJawqmRWMUGl8k9AUV1xdb8qMwvtSZ4CZUptpZxe8yvJ3xitotcB+eOzAzUvhqyRgpaV2hzbQWp+OZ8X8vjFmxPLac3aQFwTz1R9WSrC4Uhr2EjEZSSJY2UCtlWAbymkGG0QZLkuWT6NSFE+sXhRMybpTDj/dlBdzACPZNO+azO9CVHB3BPKbWvyIBdMr38EyMBl253pObQ6Ipc4FCBd67iC5kNccS7n2EQQn+lxp6MZj1ujIuFdPqZG/hZ2fqLXvufO1JAz9tozH7lZyC/q5olLRJGKKZhtEXC7HVDxBPjjX4BFeTCOva5Vr1efnfY6eTM4joDbkvG+AOrcGaIsNlqRrqmxz9H5DbinqtVPUMHLNUKtxgKJ+b5uikCgArwF2iK17hn1z7p6DlOmYYkFmI0a5DmxeZbGhyxZZX4uUBUQlSkRRltboS+OkH7Ym+mArn+WsEEp7oEaiA7qm5VtCiipXzh/acxLGwI3O4ROzTfU0mh6BvqHpWGN3brawt1tmySohT/LpDlPHjdDStHfiSfoyT72e617uaXr+Y/J1mHdBDAvbc5Rs5WGqy5TcoBUYANbVHpqKoionlev6yXLScGqCribot18fxs5Pzh2VEk81mbRWb+DcFTGDS589L+UEdSZm4XqW3wcsQd/zYuIPgn7wxhu+CXp4ENcG9PoTdOAk/c/xnHiO/7PzmwIxalx/IBrN5ZpmYKOikYnOzgXbDjqPdtCWBv9spWHQ3ysN69vroQphL0jOg1G5gGph7iv/+2LB8rJSsrvdg71WAUlbczjubaXsHDO1UT68fQbXN5BTeXQEhoZHfxoEe5Ash+Ki4BTnu+QBUD+PbIdkiROcjTjB5R6oNhqHe1M7+P3EPSthNh57VgWd2FZyp9c8Qyd5BBi+e4I0dXu7oXwJ7OlNZf9szDrQVQK6tq5yx7YLOJO+vqc0j2rfpqOETmUeyXr/C2wnw7g12zfeL5skfrIGyvPS7gggDe2ajHzcQNICsmkLeSVncUU+UbVDuLEecX5phiznBt87xH//kJpC3QPfreMQ5ZTWnnz1Z1WWE14lNMrARiZg+goDVatHVmPzxupURHNhllipyKISEJ7GlbpGRkXtY7BmjhpGwtA8Xe/yw49n5PfHvwE/yTT0SRkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>527943fe-d194-442f-bbfa-445cef0814b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b2dcd0b82b5b2618eacef1ffbe91bf2d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>7a2e4a1c-8052-4236-b83a-418c3f718205</ui_id>
+        <values>H4sIAAAAAAAA/+WVXU/bMBSG/0rk6ypKmlJK7xBVpUoMJjpxAyhy7JNizbGD7RS6qv99x/loI0AINKYJrXc+H8573p4nudkSypzQaqGso4rBcmMXnExJfjLiLI9pnEVHw0kc5XFyPBlNjjkbZSwbR2RAhK8bAY/ik3jMkjhJhlE0nIzibJxk8ZAnFCDGOkULwEoDTBuO5zWVlQ9st0swa8EgOKOOSr1K49DAQwXWpcJBsdthMRe2lHRz3fZghN0LyQ0oMr25G5CSGrzegSHT7bPUe/VJmoHE0qtO4HPBblP6M9esKkChuC543nbO2kywmGEGm7ycOBoQeHKgOKCQnEoLA1JQxanTZkOmzlQYMED5pZKbfcW9UK4ZtKBPVvzCJ48iX5cDTsZaE/bHtDWoCeczdHKJNzNXmb1fGj22jSccclpJd9aPNQWXpV+DpsXRTHbdWlaFumgcIfsLev9HZVEElH5Or7wZK1/e68erTuRcqNqSdkSpGZX7E3XOiKxyXs6WgITa44KWpVCrtDR6LepmlFKEK4mHMJf6EZ9pxUqFzfqG6CoN5xif1eFraoQf4hteg827AbEbeyaptYdR0MP0ofJKmsHaEdLahdqCtN4E38yMKN0pPmoNrfDd4E/RyY7eWk12ctjEnpgDPpalSEtNyktOrhqOgAeLJv8xat4hraPmR70rr0ttwXkRO+/3BhdNosXm6NOwmXwlbNoxvjw3f42WaPjmi7y3gjUgtkcKGuC9sbdVFCX8lDFd4bv6u3fIoiK0K3DU/gyEDbC0lAgGD29V93WaVzIXUtYv+LqO4fZ5tHJtgksFM4Nz9qvClzz+CwkfQ/4d/nbIzwVIbl8xvOMdcAKUlzZ/wDPm22Rw3Sb3n8tPAz8eR/XvC+H/33w1734DgHn/SXIKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b6dcd0b82b5b2618eacef1ffbe91bf24</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-08 20:15:33</sys_updated_on>
+        <ui_id>6f75ec4c-df64-4202-ada0-9d64634cf922</ui_id>
+        <values>H4sIAAAAAAAA/+2Y32/aOhTH/xXkZ8QSCCXlrSqq1KvdTSq7eylV5NhO8WSczHa6cSP+93tiOyGDlcHGfajEo88P+3tOz6en6WOFMDE8l/dSGywJm6/1PUVTlNGIxlmIwzQYD+MwyMLRJI7iCSVRStIsRX3E67hJnA3Z9fUwSMMgGAVBPCZBPGLpaHI1GWESQJzEKwaRipFcUTi/YFHWhqqaM/XCCevdYoNF/pyEA8W+lkybhBu22mwgmHJdCLz+7HPAQpZcUMUkmj4+9VGBFVxvmELTasd1rD6BUyYg9KERuCvYrIv6THNSrpgEcY3xvc+ceU/vfgYeSKrlBH3EvhsmKQMdGRaa9dEKS4pNrtZoalQJBsUw/SjFuo1YcmlcnSv8XfN/4eHRsI7LGBRGfA/aY+L748zZDBo5h5uJKVXbrhxarF1LKMtwKcxt1+YCPhb1FLgUg1PRZOeiXMkPriGovaDz4yg1iGBFXWet3JWVzZf5t4dG5B2XtiO+RJETLNoTNkbxtDS1nAoxwWyLV7gouHxOCpW/cJsMUlaDZwGHQSbyb/Cm5s9y4KZ3AF3Fgzuwz6z5M1a8LuJvuAaSN32k1/pWYK23pUAPk69lrcQV5ktIbBdcC+o8onhhbuCVF+Y1b/p/Ck1KDg4l2c6g07FlRpMEELF47MPx4OBhtHfv/KehcoSqBpVPXtaOSg+KPSbW9yMnNq33wTk8JuFhTLxly4kbsJ9gEgdvCBNf1pvn5H9DJAgPDSONt8MH0qF4LJKMM9HdL41jH5SO5zREjlDVIHLj3+jdeVmvyfXQ2OPPoLH5O9AMT4Tm9eUSB8Fb4uayXo5ghxycUjbaDuOXvFTyADrJkms7Uq8i1Ik4DaUjRDYo/eVU7pK0K/53QBpdQLqA9CpI0fjgjHb+AmpxILmkvH5Td3Byu4DpB/aFEaNv5Pqfx6oCTYaTweQqI1lMsqtoQtMgCsY4zCZxeJ2FQxLB05vN0z5+Z7jxNFyPaEX7HVUKpn/VGg9r61Q+qQtsu0KbGz200bm+rN4Ys5c/Gn+1+A4OaXa9HUpaQmex6X5aVQv/+gJNF0jmki1Qf4HqqKSeSmuGCKiqdVhbVW02zlIq7C8IO8dtNsVrbSM1WTIKQ22tP1gSS5G3n+MfIEf0pAF3VrLezDVlv00e2Fan6wvf27JzH2BveveJd7ft+GzbNrpw+6fcgkyetF9CsErh1+YZYX76D6xm/ipbFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>614cc404-958b-4cb7-a7fd-d6c3cc85b5da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>badcd0b82b5b2618eacef1ffbe91bf23</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>e58b81ea-e75a-4c98-8217-445615f29acc</ui_id>
+        <values>H4sIAAAAAAAA/+VWW0/bMBT+K5FfV0rSFijlaQIhIe0iwcQLoMixT1oLx8lsB+iq/PcdX1IKTB3T2ANaH9r4XHy+8/l8da5WhDIranWmjKWKwcXSnHEyI2U24dMyo1mR7o2mWVpm44PpZHrA2aRgRTklAyJc3AR4mh1m+2ycjcejNB1NJ1mxPy6yER9TgAzjFK0AIzWwWnNc31HZOsNqdQH6TjBIjqmlsp7n2VDD9xaMzYWFquswmAvTSLq8jDloYQshuQZFZlc3A9JQjdtb0GS2euZ6LT5JC5AYet4DfA7YLhu35jVrK1AIrjd+ipkn0ZOcnaAHkxycLB0QeLCgOCCQkkoDA1JRxamt9ZLMrG7RoIHyr0ou1xELoWxotKIPRvzAypPUxZWAnbFIwnqZR4KCuTxBJi9wZ2ZbvearRo5N4IRDSVtpjzdtIeBr48YgpFhayD67lm2lvgRGyHqDjfNoDYKAxvXpkIe2yotFfX/egzwVylMSW5Q1o3K9otZqUbTWwVkRkOA5rmjTCDXPG13fCZ+MUKrhXOJiWMr6HmsaMVfDML5DZJUOT9F+4s2XVAvXxGfcBpO7ATFLcyypMY+tIIf599YhCY3FFnLPgqcg95PgkpkWjf2Ipe4gAu8GfyudYm/baLLDx0ncAPMoH8NyVItXykudnAcdAU/Ogv/PVPMKaL1qvvlZ+TXUKJwXtk+bucmX4Iiy2Xsz2Uzfk2xiG+9eN/9MLelo6x/5xgh6gZgNpSABjhtz3abpmJd8JwAE/lI320L/TEKvwNtL6FSA5OYXDfT6gQoxWshDQ880FJ3JZXSur583E1K2n/rPO5LTf3ALhRaDzc9gHF33vC0Sx0snlppbv28YdPc9OoiXhr8ykgU1SQGgEsSO3eNNUiyTEPeh5LnvFCmbz0E/eWvrF8DzstZDHDjqQlyto2vlagtWq1iW+F8mqnliNNvEwhbAbiuqb3esYLdDzAn2xNilfIL6XnC7mGV7zcNRsgAxX9iwCN5dHwrXJBZ/KvAQc8VqDjexN4fuQ3gO4ExDVdwkREQg7hMtazaTJ5m7j6lXuxs1EIoGlIZaoznCozcUSX52f285it+9PfeLLefRddeKdF138xMpXX9+BgwAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>approve</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>e836e062-8d0a-47ca-b7f9-58c2e2fb8560</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>fedcd0b82b5b2618eacef1ffbe91bf27</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>84026331-f44b-43dc-9526-35f3d71f75bb</ui_id>
+        <values>H4sIAAAAAAAA/+VVy07jMBT9lcjbKSXpA0pZIRASEgMSjNgUFDn2TWvhOMF2Cp2q/z7XsVPKQxVomAWaLtr4vnzu6TntZEkos6JUZ8pYqhhcL8wZJ2OS8wFneUKTLB72RkmcJ/390WC0z9kgY9lwn3SIcHUD4HFykOyxftLv9+K4Nxok2V4/S3q8TwESrFO0AKzUwErN8TynsnaB5fIa9FwwiI6ppbKcpklXw0MNxqbCQrFaYTEXppJ0cRN6MMJmQnINiowndx1SUY3jLWgyXr5KfRSfpBlILL1qAb4GbBeVO/OS1QUoBNcGz0PnSchEZyeYwSYHJ4k7BJ4sKA4IJKfSQIcUVHFqS70gY6trDGig/FLJxbpiJpT1ixb0yYjfePMgdnU54GYskLA+poEgH85PkMlrnMxsrdd8lcix8ZxwyGkt7fFmzBdcVk4GvsXSTLbdpawLdeEZIesBG99HbRAEVG5Ph9yvlV/PyserFuSpUA0lYUVZMirXJ2qtFlltHZwlAQkNxwWtKqGmaaXLuWiaEUrRnUo8dHNZPuKdRkxV18u3i6zS7inGT5rwDdXCLfETx2DzqkPMwhxLaszzKshh+lA7JH6xsELasNBQkDZKcM1Mi8oe4VVzCMBXnb+1TjbcJk128KzEDTDP9jEsRbc0TnnrkyvvI+DRmc9/zjUfgNa65lejlfehBuO8iZ1v9kYXPhFsM/wy24y+k23CGt/eN//MLXFv6w/5hgQbg5gNpyABjhtzW8dxn+d8xwME/tY320o/Z6EP4G0tdCpAcvPOAq1/oECMFlK/0CsPhWR0E5Lrv58vM1KyFzevb2Sn/+BfyK/oY40Gg3Td87ZKlJeOLDX3zVwvdPfe2z8uUUrCmTM6qtzKVEbCRMyFUem8G/m6w1vlZghWqtBOmk8mimlkNNucyWbA7guq73esYPdd7PHxyNiFfHH7o+B2Nk6G1dNhNAMxnVl/8NndphRuSbj8pVF9zYSVHO788w+H7od/9uBMRVUY4isCEPcKkTUr0YvO3efWye7GHQhFA0pcrdEc4ldo6Bx4q8wPUKrIarW6+wO/uNhSiQsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=a3a053de1b452810f1378487dc4bcbe4^sys_idNOT IN3edcd0b82b5b2618eacef1ffbe91bf2c,7adcd0b82b5b2618eacef1ffbe91bf27,b2dcd0b82b5b2618eacef1ffbe91bf23,f2dcd0b82b5b2618eacef1ffbe91bf34,fedcd0b82b5b2618eacef1ffbe91bf30"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ec8f39321b9a4910112042a7bc4bcb71</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3edcd0b82b5b2618eacef1ffbe91bf2c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>527943fe-d194-442f-bbfa-445cef0814b2</ui_id>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnWdDTr1vgIECBtAEaI5c2EFYkZROhSFWk7LiG/71LSZaNxEUbNMfexCF3d2bIgfZEN7ZqrFnqa2PESpH5tyePCOUw/N4TBSUnc0K1YsIKrbIW8MgGZOM28JMJU0nYPZ4QuhaS1bzvVkGNNZbXZL5/tSUYFhQBFOGMhjSOxnEUBNE0CfNxnIcRi4FDjA0l5Fzi0cWRxtVdi3i/5Wd3lcONrYVa9eu7vsvDEdQ1c6zCwCP8xXLFOPIpQBrukRIUA6vr3YDUHNi9kidgLZTtBJfwYsRPHBilqTtYcJRIezeGZdY71cHFDVhAKg21TT0YpwXlpjOH8QIaaRfnWHfgvnJSuxILuTxWa9mU6kvnCBkanF1MY5AEr5xSR73XUTys9fbrkeWtUK0r/abUFOSwAove5Y11fPaES15io6yEqkJHs6rWG9EWI5fSX0lc+IXUWxzqXpcP1BH30VjwbxG/aeFHqIVT8RnbYHFHMwcjaNa+RGyHNnFy8IjZmYUEY04i0d3sR+ModpJ7cVnnjyuhtajsNU7e8F7HwXv7sM/e9H4/YelkksRsFAcJHSU0Z6NplCSjaU7DWTot8jiZ+AtUIfXqagnm2TcWLD8cvjdBELP4bSo+pOf7cjWDtEjDIL2cq2R8KVcXEvXOMEV/CJO7yb/MUhAE/8P0z2ESJusi0Gtrh39glp5ccLqZg9dUGKS2dNin47/EbezwcQl6Dm11/exEnbDDL6b5n2KVBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">208f39321b9a4910112042a7bc4bcb44</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7adcd0b82b5b2618eacef1ffbe91bf27</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>e836e062-8d0a-47ca-b7f9-58c2e2fb8560</ui_id>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPjvH3lryVlMKgW2EtfdmKuZbkRkyWPEtOmoX8911ZjhPajK2sj3uzjnSvzjm6B++I7m3bW3OnL4wRj4osvj4ERCiH4feOKGg4WRCqFRNWaFUOQEDWIHu3gZ9MmFbC9v6I0JWQrONjtxY6rLG8I4vdsy3BsKCOoI7nNKZpUqRJFCUfsrgq0ipOWAocUmwooeISjy4PNN5dD0jwW3522zrc2E6ox3F9PXa5PYC6Y45VHAWEP1muGEc+NUjDA9KAYmB1t52QjgO7UfIIrISyXnADT0b8xAuTPHcHa44S6ejGtCxHpzxcX4IFpNJT23eTcVpQbrw5jNfQS7s8xfyBm9ZJ9SUWKnmo1rJv1GfvCJkanDxMb5AEb51SR33UUd+u9ObLgeWVUIMr46bUFOS0AoveVb11fHaES95go7KBtkVHy7bTazEUI5cmfJS4CGupN3ipm64QqCMeorEQXiF+OcD30Amn4hO2wWJPswIjaDlMIrZDmzjZB8RszVKCMUeR6G75o3cUveRRXOn9cSW0E629wJvXfNSxD14O9slM73ZF/T7nNKMzVhfZLEuiZAYMotmcFVmRZrSeJ0mIbFEvyNJYsHy//9ZHUco8ioP0Ihhv1fZ16ZpDXudxlJ9PV1acS9eZXL0yUskfIuXe8y8TFUXR/0j9c6SEKX0QRm3D5W+YqAcXH3/n5DUVBqndOezj4Y/iNrY4XIKeQhvdfXeijtj+F55SE+abBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d08f39321b9a4910112042a7bc4bcb3a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b2dcd0b82b5b2618eacef1ffbe91bf23</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>614cc404-958b-4cb7-a7fd-d6c3cc85b5da</ui_id>
+        <values>H4sIAAAAAAAA/+1V0W6bMBT9lcnPBEGANMlblarSpG6V1qovW4UutmmsGZvZJmmG8u+7BkKiNtNWrY97w8e+1+cc3yNaohtXN87e60trxZMiy6+PARHKY/jdEgUVJ0tCtWLCCa3yDgjIBmTjN/CTCVtL2D0cEboWkhk+dKvBYI3jhizbF1uCYUEZQRkvaEyT6SyZRtF0nsbFLCniKUuAQ4INJRRc4tHVgcaHmw4JfsvP7WqPW2eEehrWN0OXuwOoDfOs4igg/NlxxTjyKUFaHpAKFAOnzW5EDAd2q+QRWAvlesEVPFvxEy+cZpk/WHKUSAc3xmU+ONXD5RU4QCoNdY0ZjdOCctubw3gJjXSrU6w/cFt7qX2Jg0IeqrVsKvW5d4SMDU4eprFIgtdeqac+6Cjv1nr75cDyWqjOlWFTagpyXIFD74rGeT4t4ZJX2CivoK7R0bw2eiO6YuRShU8SF2Ep9RYv9dMVAvXEQzQWwmvErzr4AYzwKj5hGyzuaRZgBc27ScR2aBMn+4DYnV1JsPYoEt3NfzSeYi95EJf3/vgSakTtLvHmDR907IPXg30y0227uJgnWcaKSTRP55M0LvmkgDSZ0JTNWXKR8EU6C5Et6gWZWweO7/ffmihKWI/iIL0Kxnu1fVu6FpCVWRxl59OVzs6l60yu3hip6R8i5d/zLxMVRdH/SP1zpITN+yAM2rrL3zFRjz4+/Z2j11RYpHbvsY+HP4rf2OFwCXoKbbX57kUdsf0vFkNM+ZsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a48f39321b9a4910112042a7bc4bcb99</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>6b78bc1a-f6db-4ba0-bdc6-e58398051bd6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f2dcd0b82b5b2618eacef1ffbe91bf34</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>aab2c6ae-88dc-476c-b637-64460760fe34</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a48f39321b9a4910112042a7bc4bcb93</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Onedrive / Sharepoint online (LUX ONLY) ">a3a053de1b452810f1378487dc4bcbe4</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-08 20:15:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>fedcd0b82b5b2618eacef1ffbe91bf30</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-13 18:09:13</sys_updated_on>
+        <ui_id>6b78bc1a-f6db-4ba0-bdc6-e58398051bd6</ui_id>
+        <values>H4sIAAAAAAAA/+1VXW+bMBT9K5WfCTKQjyZvVapKk7pVWqO+bBW62CaxamyGTdIM5b/vGgiJ2k5btT7uDR/7Xp9zfI9oiKldWTu7MlfWyrUmi2+PAZHaY/jdEA2FIAvCjObSSaPTFgjIFlTtN/CTS1sq2D+cELaRilei71ZChTVOVGTRvNiSHAtyCnk0ZxFL4mkSUxpfjqNsmmRRzBMQkGBDBZlQeHR5pHFx2yLBb/m5felx6yqp1/36tu9yfwRNxT2riAZEPDuhuUA+OSgrAlKA5uBMtR+QSgC/0+oEbKR2neACnq38iRfGk4k/mAuUyHo3hmXaO9XB+TU4QCo1c3U1GGckE7Yzh4scauWW51h34K70UrsSB5k6VhtVF/pL5wgZGpw9TG2RhCi9Uk+915Hfb8zu65HljdStK/2mMgzUsAKH3mW183waIpQosFFaQFmio2lZma1si5FLEa4VLsJcmR1e6qcrBOaJh2gshDeIX7fwA1TSq/iMbbC4o5mBlSxtJxHboU2CHAJi93apwNqTSHQ3/VF7ip3kXlza+eNLWCVLd4U3b0Wv4xC8HuyzmW6aPJvSaZ7HIxzCaDSeRfPRfEZno8uEcyYykWWzebhEFcqsL1Zgn0LrwInD4XtNacKT16n4kJ7vy9UcJvkkopO3czWevpWrNxL1zjDFfwiTf8m/zBKl9H+Y/jlM0qZdBHpt7eUfmKVHH5zuzsFrJi1SW3ns0/Ff4jf2OFySnUM7Uz15USfs8At31BaHlQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_a3a053de1b452810f1378487dc4bcbe4^sys_idNOT INa7a093de1b452810f1378487dc4bcb13,aba093de1b452810f1378487dc4bcb5a"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a3a053de1b452810f1378487dc4bcbe4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:38</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a7a093de1b452810f1378487dc4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-12-15 11:21:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a3a053de1b452810f1378487dc4bcbe4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:38</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>aba093de1b452810f1378487dc4bcb5a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-12-15 11:21:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_a3a053de1b452810f1378487dc4bcbe4"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>a94d8f1a1b052810f1378487dc4bcb1c</sys_id>
+        <latest_snapshot>a3a053de1b452810f1378487dc4bcbe4</latest_snapshot>
+        <compiler_build/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=a94d8f1a1b052810f1378487dc4bcb1c^sys_idNOT IN10b0d3de1b452810f1378487dc4bcb46"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"10b0d3de1b452810f1378487dc4bcb46","name":"plan"}}</plan>
+        <plan_id>a94d8f1a1b052810f1378487dc4bcb1c</plan_id>
+        <snapshot>a3a053de1b452810f1378487dc4bcbe4</snapshot>
+        <sys_class_name>sys_flow_trigger_plan</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-12-15 11:21:40</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>10b0d3de1b452810f1378487dc4bcb46</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-22 13:40:51</sys_updated_on>
+        <trigger display_value="">d4b0d3de1b452810f1378487dc4bcb45</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=a94d8f1a1b052810f1378487dc4bcb1c"/>
+</record_update>

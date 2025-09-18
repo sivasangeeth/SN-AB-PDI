@@ -1,0 +1,2739 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>3eda7b751bb9e0543d09a82fbd4bcbe6</copied_from>
+        <copied_from_name>Generic Flow 1Grp-approval_UMA_1</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>public_folder_deletion</internal_name>
+        <label_cache>[{"name":"8638716b-2f97-4362-96fc-ed99ae1f0da6.table_name","label":"11➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8638716b-2f97-4362-96fc-ed99ae1f0da6.record","label":"11➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"87a63a43-3590-43d0-834e-2aa7e8d742ac.approval_state","label":"6.2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"644cacce-6090-4139-9250-6f36d796e334.table_name","label":"1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"644cacce-6090-4139-9250-6f36d796e334.record","label":"1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"75b765e9-f125-41b5-aa8a-4976d52a58e1.table_name","label":"9➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"75b765e9-f125-41b5-aa8a-4976d52a58e1.record","label":"9➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"294c0827-e8c7-449f-8430-7b47d6f12b61.Catalog Task.state","label":"7➛8➛Catalog Task➛9➛9➛Catalog Task➛9➛Catalog Task➛10➛Catalog Task➛11➛Catalog Task➛11➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"ffbc8789-6960-4021-b4a6-c7cf633f7bdd.table_name","label":"6.2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ffbc8789-6960-4021-b4a6-c7cf633f7bdd.record","label":"6.2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.u_floor","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"Service Catalog_1.request_item.request.requested_for.location.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"Service Catalog_1.request_item.request.parent","label":"Trigger➛Requested Item Record➛Request➛Parent","reference":"task","reference_display":"Task","type":"reference","base_type":"reference","parent_table_name":"sc_request","column_name":"parent"},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.nda_error_message","label":"6.3.2➛NDA Error Message","reference_display":"NDA Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.error","label":"6.3.2➛SN Error","reference_display":"SN Error","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.nda_status","label":"6.3.2➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.group_email","label":"6.3.2➛Group Email","reference_display":"Group Email","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.group_sysid","label":"6.3.2➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.group_name","label":"6.3.2➛Group Name","reference_display":"Group Name","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"258cbc89-16b7-4e7e-800d-ef30945327fe.table_name","label":"12➛13➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"258cbc89-16b7-4e7e-800d-ef30945327fe.record","label":"12➛13➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"23e47280-d33b-4376-af17-7d2db44878bd.table_name","label":"6.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"23e47280-d33b-4376-af17-7d2db44878bd.record","label":"6.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request","label":"Trigger➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request"},{"name":"3fdf8495-ec5e-4fcb-9129-6bfeb257fa48.table_name","label":"6➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"3fdf8495-ec5e-4fcb-9129-6bfeb257fa48.record","label":"6➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a2913f77-7d14-4e40-9de8-0ad6f16e225e.table_name","label":"4➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a2913f77-7d14-4e40-9de8-0ad6f16e225e.record","label":"4➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"294c0827-e8c7-449f-8430-7b47d6f12b61.Catalog Task","label":"7➛8➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d8cf817a-2725-4c3b-9a2d-e8ad9ef234dd.Catalog Task.state","label":"6.2.1.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"d8cf817a-2725-4c3b-9a2d-e8ad9ef234dd.Catalog Task","label":"6.2.1.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"default_search_field":"number"}},{"name":"ea6d63f1-aa18-4e4e-ae51-c9b4597aeb5e.approval_state","label":"4➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"449d32e1-e312-4c96-ae7d-497065c74b99.approval_state","label":"2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.b3f5895d1b8ba454918942a6bc4bcb68}}","label":"Cyber Security Analysts","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"a701022d-7ccd-4f89-b2f6-f36d6438a4c8.record","label":"4➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a701022d-7ccd-4f89-b2f6-f36d6438a4c8.table_name","label":"4➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.350614511bc36454918942a6bc4bcb25}}","label":"GETS - Messaging \u0026 Mobile Services","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"Service Catalog_1.request_item.cat_item.group","label":"Trigger➛Requested Item Record➛Item➛Fulfillment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_cat_item","column_name":"group"},{"name":"Service Catalog_1.request_item.cat_item.group.name","label":"Trigger➛Requested Item Record➛Item➛Fulfillment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"5bd05572-0352-4bd8-952f-e1f7be2bf9dc.sub_flow_output","label":"1➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.requested_for.manager","label":"Trigger➛Requested Item Record➛Requested For➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"8dc8d888-dba5-40b3-bcbe-29cfab4e9511.sub_flow_output","label":"3➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8bd43489-51ad-4980-804d-b0ca68d25ec1.sub_flow_output","label":"5➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>cee7d8941b86e450887feac2604bcbd8</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Public Folder Deletion</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>aee71c941b86e450887feac2604bcbef</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>35a6dcd01b86e450887feac2604bcb25</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Public Folder Deletion</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_35a6dcd01b86e450887feac2604bcb25</sys_update_name>
+        <sys_updated_by>sdesai1</sys_updated_by>
+        <sys_updated_on>2022-01-08 16:25:53</sys_updated_on>
+        <type>flow</type>
+        <version>1</version>
+    </sys_hub_flow>
+    <sys_variable_value action="delete_multiple" query="document_key=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>aee71c941b86e450887feac2604bcbef</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:30</sys_updated_on>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN02a6dcd01b86e450887feac2604bcbb6,06a6dcd01b86e450887feac2604bcbb6,0ea6dcd01b86e450887feac2604bcbb5,82a6dcd01b86e450887feac2604bcbb6,8aa6dcd01b86e450887feac2604bcbb5"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <label>Service Fulfillment</label>
+        <order>2</order>
+        <stage_id>b38059f6-19e0-4615-b4e9-28ee94f7444a</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>02a6dcd01b86e450887feac2604bcbb6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:01</sys_updated_on>
+        <type>standard</type>
+        <value>service_fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>0</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <label>Technical Approval</label>
+        <order>0</order>
+        <stage_id>c4f03a94-798b-484f-ac7b-c7a167d1c02d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>06a6dcd01b86e450887feac2604bcbb6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:01</sys_updated_on>
+        <type>standard</type>
+        <value>technical_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>2</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <label>User Manager Approval</label>
+        <order>1</order>
+        <stage_id>e0f4c479-9f1c-4e98-a919-7de908c2eefd</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0ea6dcd01b86e450887feac2604bcbb5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:01</sys_updated_on>
+        <type>standard</type>
+        <value>user_manager_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>8,10,12</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <label>Request Cancelled</label>
+        <order>4</order>
+        <stage_id>f157c0c5-dadc-4997-92ef-d8d467e4dedd</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>82a6dcd01b86e450887feac2604bcbb6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:01</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>6</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <label>Completed</label>
+        <order>3</order>
+        <stage_id>f31ea552-c895-4ab1-83a8-a1fb0a69e75d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8aa6dcd01b86e450887feac2604bcbb5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:01</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN79a6dcd01b86e450887feac2604bcb26"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>35a6dcd01b86e450887feac2604bcb25</id>
+        <name>Public Folder Deletion</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>79a6dcd01b86e450887feac2604bcb26</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:43:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=79a6dcd01b86e450887feac2604bcb26"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN3da6dcd01b86e450887feac2604bcb31,7da6dcd01b86e450887feac2604bcb2c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</model>
+        <model_id>35a6dcd01b86e450887feac2604bcb25</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_35a6dcd01b86e450887feac2604bcb25</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3da6dcd01b86e450887feac2604bcb31</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3da6dcd01b86e450887feac2604bcb31"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</model>
+        <model_id>35a6dcd01b86e450887feac2604bcb25</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_35a6dcd01b86e450887feac2604bcb25</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7da6dcd01b86e450887feac2604bcb2c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7da6dcd01b86e450887feac2604bcb2c"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=35a6dcd01b86e450887feac2604bcb25^sys_idNOT INf9a6dcd01b86e450887feac2604bcb95"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_class_name>sys_hub_trigger_instance</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f9a6dcd01b86e450887feac2604bcb95</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=f9a6dcd01b86e450887feac2604bcb95"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN07e84bb31b4b2090d2f12025604bcb06,0be84bb31b4b2090d2f12025604bcb12,43e84bb31b4b2090d2f12025604bcb10,8be84bb31b4b2090d2f12025604bcb0d,b5a6dcd01b86e450887feac2604bcb47,b5a6dcd01b86e450887feac2604bcb53,bee84bb31b4b2090d2f12025604bcb02,c3e84bb31b4b2090d2f12025604bcb0b,cbe84bb31b4b2090d2f12025604bcb08,cfe84bb31b4b2090d2f12025604bcb14"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4fe84bb31b4b2090d2f12025604bcb05</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>57dfcba0-a44b-4ce6-9d88-c1d54f9a672c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>07e84bb31b4b2090d2f12025604bcb06</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>bf6f351a-8e3a-478c-b236-60965998683c</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=07e84bb31b4b2090d2f12025604bcb06"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=07e84bb31b4b2090d2f12025604bcb06"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=07e84bb31b4b2090d2f12025604bcb06"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">43e84bb31b4b2090d2f12025604bcb12</block>
+        <comment/>
+        <connected_to>39544e03-34b0-4ee3-8b9b-a625ea89eb71</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0be84bb31b4b2090d2f12025604bcb12</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>40bcd09b-3d3f-40e8-83ba-ba0a1d1a9823</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=0be84bb31b4b2090d2f12025604bcb12"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=0be84bb31b4b2090d2f12025604bcb12"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0be84bb31b4b2090d2f12025604bcb12"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8be84bb31b4b2090d2f12025604bcb0f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d0a8ad60-6e6b-463e-bc31-53fab008b0b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>43e84bb31b4b2090d2f12025604bcb10</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>692a8187-6ed9-4c1b-820e-5cd6522fa07a</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=43e84bb31b4b2090d2f12025604bcb10"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=43e84bb31b4b2090d2f12025604bcb10"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=43e84bb31b4b2090d2f12025604bcb10"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c3e84bb31b4b2090d2f12025604bcb0d</block>
+        <comment/>
+        <connected_to>35c86394-36b3-4e78-8813-7072d9b3f7d2</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8be84bb31b4b2090d2f12025604bcb0d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>d0a8ad60-6e6b-463e-bc31-53fab008b0b4</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8be84bb31b4b2090d2f12025604bcb0d"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8be84bb31b4b2090d2f12025604bcb0d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8be84bb31b4b2090d2f12025604bcb0d"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e16ab0371ba1e090f1378487dc4bcbe2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b5a6dcd01b86e450887feac2604bcb47</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=b5a6dcd01b86e450887feac2604bcb47"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>b5a6dcd01b86e450887feac2604bcb47</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_id>7da6dcd01b86e450887feac2604bcb48</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:43:47</sys_updated_on>
+        <value>Technical Approval is approved?</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>b5a6dcd01b86e450887feac2604bcb47</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_id>b9a6dcd01b86e450887feac2604bcb48</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value/>
+        <variable display_value="Condition">9a5f5105c32632002841b63b12d3ae46</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b5a6dcd01b86e450887feac2604bcb47"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>b5a6dcd01b86e450887feac2604bcb47</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>32e80bb31b4b2090d2f12025604bcbdd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{5bd05572-0352-4bd8-952f-e1f7be2bf9dc.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=b5a6dcd01b86e450887feac2604bcb47"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b5a6dcd01b86e450887feac2604bcb47"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2d3bdcfe1b9da8903d09a82fbd4bcbda</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b5a6dcd01b86e450887feac2604bcb53</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=b5a6dcd01b86e450887feac2604bcb53"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>b5a6dcd01b86e450887feac2604bcb53</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>36e80bb31b4b2090d2f12025604bcbff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>User Manager Approval Approved</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>b5a6dcd01b86e450887feac2604bcb53</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_id>b9a6dcd01b86e450887feac2604bcb54</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value/>
+        <variable display_value="Condition">9a5f5105c32632002841b63b12d3ae46</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b5a6dcd01b86e450887feac2604bcb53"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>b5a6dcd01b86e450887feac2604bcb53</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>fee80bb31b4b2090d2f12025604bcbfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8dc8d888-dba5-40b3-bcbe-29cfab4e9511.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>b5a6dcd01b86e450887feac2604bcb53</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>3ee80bb31b4b2090d2f12025604bcbfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=b5a6dcd01b86e450887feac2604bcb53"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b5a6dcd01b86e450887feac2604bcb53"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f2e84bb31b4b2090d2f12025604bcb02</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>bee84bb31b4b2090d2f12025604bcb02</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>57dfcba0-a44b-4ce6-9d88-c1d54f9a672c</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=bee84bb31b4b2090d2f12025604bcb02"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>bee84bb31b4b2090d2f12025604bcb02</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>4be84bb31b4b2090d2f12025604bcb05</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>Service Fulfillment is Closed Complete</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=bee84bb31b4b2090d2f12025604bcb02"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>bee84bb31b4b2090d2f12025604bcb02</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>c7e84bb31b4b2090d2f12025604bcb05</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8bd43489-51ad-4980-804d-b0ca68d25ec1.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>bee84bb31b4b2090d2f12025604bcb02</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>07e84bb31b4b2090d2f12025604bcb05</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=bee84bb31b4b2090d2f12025604bcb02"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=bee84bb31b4b2090d2f12025604bcb02"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0fe84bb31b4b2090d2f12025604bcb0a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>187eacf5-ee6b-47a4-a745-116c2e66856d</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c3e84bb31b4b2090d2f12025604bcb0b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>48b33272-0652-41b0-8abf-5908a949c7ee</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c3e84bb31b4b2090d2f12025604bcb0b"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c3e84bb31b4b2090d2f12025604bcb0b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c3e84bb31b4b2090d2f12025604bcb0b"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">07e84bb31b4b2090d2f12025604bcb08</block>
+        <comment/>
+        <connected_to>57dfcba0-a44b-4ce6-9d88-c1d54f9a672c</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cbe84bb31b4b2090d2f12025604bcb08</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>187eacf5-ee6b-47a4-a745-116c2e66856d</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=cbe84bb31b4b2090d2f12025604bcb08"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=cbe84bb31b4b2090d2f12025604bcb08"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cbe84bb31b4b2090d2f12025604bcb08"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0be84bb31b4b2090d2f12025604bcb14</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>40bcd09b-3d3f-40e8-83ba-ba0a1d1a9823</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cfe84bb31b4b2090d2f12025604bcb14</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>0cf8d69a-3d90-492d-a7e6-d26d810bc033</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=cfe84bb31b4b2090d2f12025604bcb14"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=cfe84bb31b4b2090d2f12025604bcb14"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cfe84bb31b4b2090d2f12025604bcb14"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN3ee80bb31b4b2090d2f12025604bcbd2,f6e80bb31b4b2090d2f12025604bcbff,fee80bb31b4b2090d2f12025604bcbdd"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>1</order>
+        <parent_ui_id/>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3ee80bb31b4b2090d2f12025604bcbd2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>5bd05572-0352-4bd8-952f-e1f7be2bf9dc</ui_id>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3ee80bb31b4b2090d2f12025604bcbd2"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>3ee80bb31b4b2090d2f12025604bcbd2</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>b6e80bb31b4b2090d2f12025604bcbd6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>350614511bc36454918942a6bc4bcb25</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>3ee80bb31b4b2090d2f12025604bcbd2</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>bee80bb31b4b2090d2f12025604bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>Technical Approval</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=3ee80bb31b4b2090d2f12025604bcbd2"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>3ee80bb31b4b2090d2f12025604bcbd2</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>7ae80bb31b4b2090d2f12025604bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>3ee80bb31b4b2090d2f12025604bcbd2</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>3ee80bb31b4b2090d2f12025604bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>3ee80bb31b4b2090d2f12025604bcbd2</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>b2e80bb31b4b2090d2f12025604bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=3ee80bb31b4b2090d2f12025604bcbd2"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3ee80bb31b4b2090d2f12025604bcbd2"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>5</order>
+        <parent_ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f6e80bb31b4b2090d2f12025604bcbff</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>8bd43489-51ad-4980-804d-b0ca68d25ec1</ui_id>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=f6e80bb31b4b2090d2f12025604bcbff"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>f6e80bb31b4b2090d2f12025604bcbff</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>3ee84bb31b4b2090d2f12025604bcb01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>f6e80bb31b4b2090d2f12025604bcbff</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>7ae84bb31b4b2090d2f12025604bcb01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>Service Fulfillment task</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>f6e80bb31b4b2090d2f12025604bcbff</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>fee84bb31b4b2090d2f12025604bcb01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>d961f0d11b03a454918942a6bc4bcb49</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=f6e80bb31b4b2090d2f12025604bcbff"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>f6e80bb31b4b2090d2f12025604bcbff</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>72e84bb31b4b2090d2f12025604bcb01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>f6e80bb31b4b2090d2f12025604bcbff</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>36e84bb31b4b2090d2f12025604bcb01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>f6e80bb31b4b2090d2f12025604bcbff</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>f6e84bb31b4b2090d2f12025604bcb01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>f6e80bb31b4b2090d2f12025604bcbff</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>bee84bb31b4b2090d2f12025604bcb00</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=f6e80bb31b4b2090d2f12025604bcbff"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f6e80bb31b4b2090d2f12025604bcbff"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>3</order>
+        <parent_ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>fee80bb31b4b2090d2f12025604bcbdd</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:34</sys_updated_on>
+        <ui_id>8dc8d888-dba5-40b3-bcbe-29cfab4e9511</ui_id>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=fee80bb31b4b2090d2f12025604bcbdd"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>fee80bb31b4b2090d2f12025604bcbdd</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>b2e80bb31b4b2090d2f12025604bcbf9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>User</value>
+        <variable display_value="Group/User">1161eefd1b8aa090887feac2604bcbce</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>fee80bb31b4b2090d2f12025604bcbdd</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>fee80bb31b4b2090d2f12025604bcbf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <value>User Manager Approval</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=fee80bb31b4b2090d2f12025604bcbdd"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_user</field>
+        <id>fee80bb31b4b2090d2f12025604bcbdd</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>36e80bb31b4b2090d2f12025604bcbf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item.requested_for.manager}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>group_user</field>
+        <id>fee80bb31b4b2090d2f12025604bcbdd</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>bae80bb31b4b2090d2f12025604bcbf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>fee80bb31b4b2090d2f12025604bcbdd</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>7ee80bb31b4b2090d2f12025604bcbf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>fee80bb31b4b2090d2f12025604bcbdd</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:11</sys_created_on>
+        <sys_id>f6e80bb31b4b2090d2f12025604bcbf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:11</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=fee80bb31b4b2090d2f12025604bcbdd"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fee80bb31b4b2090d2f12025604bcbdd"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN7da6dcd01b86e450887feac2604bcb30,f5a6dcd01b86e450887feac2604bcb38"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_35a6dcd01b86e450887feac2604bcb25</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7da6dcd01b86e450887feac2604bcb30</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:43:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_35a6dcd01b86e450887feac2604bcb25</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:43:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f5a6dcd01b86e450887feac2604bcb38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:43:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_35a6dcd01b86e450887feac2604bcb25"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>public_folder_deletion</internal_name>
+        <label_cache>[{"name":"8638716b-2f97-4362-96fc-ed99ae1f0da6.table_name","label":"11➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8638716b-2f97-4362-96fc-ed99ae1f0da6.record","label":"11➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"87a63a43-3590-43d0-834e-2aa7e8d742ac.approval_state","label":"6.2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"644cacce-6090-4139-9250-6f36d796e334.table_name","label":"1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"644cacce-6090-4139-9250-6f36d796e334.record","label":"1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"75b765e9-f125-41b5-aa8a-4976d52a58e1.table_name","label":"9➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"75b765e9-f125-41b5-aa8a-4976d52a58e1.record","label":"9➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"294c0827-e8c7-449f-8430-7b47d6f12b61.Catalog Task.state","label":"7➛8➛Catalog Task➛9➛9➛Catalog Task➛9➛Catalog Task➛10➛Catalog Task➛11➛Catalog Task➛11➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"ffbc8789-6960-4021-b4a6-c7cf633f7bdd.table_name","label":"6.2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ffbc8789-6960-4021-b4a6-c7cf633f7bdd.record","label":"6.2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.u_floor","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"Service Catalog_1.request_item.request.requested_for.location.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"Service Catalog_1.request_item.request.parent","label":"Trigger➛Requested Item Record➛Request➛Parent","reference":"task","reference_display":"Task","type":"reference","base_type":"reference","parent_table_name":"sc_request","column_name":"parent"},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.nda_error_message","label":"6.3.2➛NDA Error Message","reference_display":"NDA Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.error","label":"6.3.2➛SN Error","reference_display":"SN Error","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.nda_status","label":"6.3.2➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.group_email","label":"6.3.2➛Group Email","reference_display":"Group Email","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.group_sysid","label":"6.3.2➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"a9fff1bf-364b-4ea6-8138-991dccafd2ec.group_name","label":"6.3.2➛Group Name","reference_display":"Group Name","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"258cbc89-16b7-4e7e-800d-ef30945327fe.table_name","label":"12➛13➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"258cbc89-16b7-4e7e-800d-ef30945327fe.record","label":"12➛13➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"23e47280-d33b-4376-af17-7d2db44878bd.table_name","label":"6.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"23e47280-d33b-4376-af17-7d2db44878bd.record","label":"6.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request","label":"Trigger➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request"},{"name":"3fdf8495-ec5e-4fcb-9129-6bfeb257fa48.table_name","label":"6➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"3fdf8495-ec5e-4fcb-9129-6bfeb257fa48.record","label":"6➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a2913f77-7d14-4e40-9de8-0ad6f16e225e.table_name","label":"4➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a2913f77-7d14-4e40-9de8-0ad6f16e225e.record","label":"4➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"294c0827-e8c7-449f-8430-7b47d6f12b61.Catalog Task","label":"7➛8➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d8cf817a-2725-4c3b-9a2d-e8ad9ef234dd.Catalog Task.state","label":"6.2.1.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"d8cf817a-2725-4c3b-9a2d-e8ad9ef234dd.Catalog Task","label":"6.2.1.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"default_search_field":"number"}},{"name":"ea6d63f1-aa18-4e4e-ae51-c9b4597aeb5e.approval_state","label":"4➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"449d32e1-e312-4c96-ae7d-497065c74b99.approval_state","label":"2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.b3f5895d1b8ba454918942a6bc4bcb68}}","label":"Cyber Security Analysts","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"a701022d-7ccd-4f89-b2f6-f36d6438a4c8.record","label":"4➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a701022d-7ccd-4f89-b2f6-f36d6438a4c8.table_name","label":"4➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.350614511bc36454918942a6bc4bcb25}}","label":"GETS - Messaging \u0026 Mobile Services","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"Service Catalog_1.request_item.cat_item.group","label":"Trigger➛Requested Item Record➛Item➛Fulfillment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_cat_item","column_name":"group"},{"name":"Service Catalog_1.request_item.cat_item.group.name","label":"Trigger➛Requested Item Record➛Item➛Fulfillment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"5bd05572-0352-4bd8-952f-e1f7be2bf9dc.sub_flow_output","label":"1➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.requested_for.manager","label":"Trigger➛Requested Item Record➛Requested For➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"8dc8d888-dba5-40b3-bcbe-29cfab4e9511.sub_flow_output","label":"3➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8bd43489-51ad-4980-804d-b0ca68d25ec1.sub_flow_output","label":"5➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Public Folder Deletion</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Public Folder Deletion">35a6dcd01b86e450887feac2604bcb25</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>cee7d8941b86e450887feac2604bcbd8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:25</sys_updated_on>
+        <type>flow</type>
+        <version>1</version>
+    </sys_hub_flow_snapshot>
+    <sys_variable_value action="delete_multiple" query="document_key=cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN56e71c941b86e450887feac2604bcbb4,5ae71c941b86e450887feac2604bcbb4,5ee71c941b86e450887feac2604bcbb4,dae71c941b86e450887feac2604bcbb4,dee71c941b86e450887feac2604bcbb3"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>2</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <label>User Manager Approval</label>
+        <order>1</order>
+        <stage_id>e0f4c479-9f1c-4e98-a919-7de908c2eefd</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>56e71c941b86e450887feac2604bcbb4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <type>standard</type>
+        <value>user_manager_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <label>Service Fulfillment</label>
+        <order>2</order>
+        <stage_id>b38059f6-19e0-4615-b4e9-28ee94f7444a</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5ae71c941b86e450887feac2604bcbb4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <type>standard</type>
+        <value>service_fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>0</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <label>Technical Approval</label>
+        <order>0</order>
+        <stage_id>c4f03a94-798b-484f-ac7b-c7a167d1c02d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5ee71c941b86e450887feac2604bcbb4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <type>standard</type>
+        <value>technical_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>8,10,12</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <label>Request Cancelled</label>
+        <order>4</order>
+        <stage_id>f157c0c5-dadc-4997-92ef-d8d467e4dedd</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>dae71c941b86e450887feac2604bcbb4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>6</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <label>Completed</label>
+        <order>3</order>
+        <stage_id>f31ea552-c895-4ab1-83a8-a1fb0a69e75d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>dee71c941b86e450887feac2604bcbb3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN02e7d8941b86e450887feac2604bcbda"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>cee7d8941b86e450887feac2604bcbd8</id>
+        <name>Public Folder Deletion</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>02e7d8941b86e450887feac2604bcbda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:49:16</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=02e7d8941b86e450887feac2604bcbda"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN06e7d8941b86e450887feac2604bcbdb,0ee71c941b86e450887feac2604bcb70"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</model>
+        <model_id>cee7d8941b86e450887feac2604bcbd8</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_cee7d8941b86e450887feac2604bcbd8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>06e7d8941b86e450887feac2604bcbdb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=06e7d8941b86e450887feac2604bcbdb"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</model>
+        <model_id>cee7d8941b86e450887feac2604bcbd8</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_cee7d8941b86e450887feac2604bcbd8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0ee71c941b86e450887feac2604bcb70</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0ee71c941b86e450887feac2604bcb70"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN96e71c941b86e450887feac2604bcbb3"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_class_name>sys_hub_trigger_instance</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>96e71c941b86e450887feac2604bcbb3</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:30</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=96e71c941b86e450887feac2604bcbb3"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN02e71c941b86e450887feac2604bcb87,05f80fb31b4b2090d2f12025604bcb3e,05f80fb31b4b2090d2f12025604bcb43,05f80fb31b4b2090d2f12025604bcb48,0df80fb31b4b2090d2f12025604bcb40,0df80fb31b4b2090d2f12025604bcb45,49f80fb31b4b2090d2f12025604bcb3b,8df80fb31b4b2090d2f12025604bcb38,cae71c941b86e450887feac2604bcb79,f4f80fb31b4b2090d2f12025604bcb35"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2d3bdcfe1b9da8903d09a82fbd4bcbda</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>02e71c941b86e450887feac2604bcb87</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=02e71c941b86e450887feac2604bcb87"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>02e71c941b86e450887feac2604bcb87</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_id>06e71c941b86e450887feac2604bcb88</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <value/>
+        <variable display_value="Condition">9a5f5105c32632002841b63b12d3ae46</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>02e71c941b86e450887feac2604bcb87</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>f8f80fb31b4b2090d2f12025604bcb34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <value>User Manager Approval Approved</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=02e71c941b86e450887feac2604bcb87"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>02e71c941b86e450887feac2604bcb87</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>b4f80fb31b4b2090d2f12025604bcb34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8dc8d888-dba5-40b3-bcbe-29cfab4e9511.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>02e71c941b86e450887feac2604bcb87</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>f0f80fb31b4b2090d2f12025604bcb34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=02e71c941b86e450887feac2604bcb87"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=02e71c941b86e450887feac2604bcb87"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0fe84bb31b4b2090d2f12025604bcb0a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>187eacf5-ee6b-47a4-a745-116c2e66856d</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>05f80fb31b4b2090d2f12025604bcb3e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>48b33272-0652-41b0-8abf-5908a949c7ee</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=05f80fb31b4b2090d2f12025604bcb3e"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=05f80fb31b4b2090d2f12025604bcb3e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=05f80fb31b4b2090d2f12025604bcb3e"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8be84bb31b4b2090d2f12025604bcb0f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d0a8ad60-6e6b-463e-bc31-53fab008b0b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>05f80fb31b4b2090d2f12025604bcb43</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>692a8187-6ed9-4c1b-820e-5cd6522fa07a</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=05f80fb31b4b2090d2f12025604bcb43"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=05f80fb31b4b2090d2f12025604bcb43"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=05f80fb31b4b2090d2f12025604bcb43"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0be84bb31b4b2090d2f12025604bcb14</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>40bcd09b-3d3f-40e8-83ba-ba0a1d1a9823</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>05f80fb31b4b2090d2f12025604bcb48</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>0cf8d69a-3d90-492d-a7e6-d26d810bc033</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=05f80fb31b4b2090d2f12025604bcb48"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=05f80fb31b4b2090d2f12025604bcb48"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=05f80fb31b4b2090d2f12025604bcb48"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c3e84bb31b4b2090d2f12025604bcb0d</block>
+        <comment/>
+        <connected_to>35c86394-36b3-4e78-8813-7072d9b3f7d2</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0df80fb31b4b2090d2f12025604bcb40</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>d0a8ad60-6e6b-463e-bc31-53fab008b0b4</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=0df80fb31b4b2090d2f12025604bcb40"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=0df80fb31b4b2090d2f12025604bcb40"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0df80fb31b4b2090d2f12025604bcb40"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">43e84bb31b4b2090d2f12025604bcb12</block>
+        <comment/>
+        <connected_to>39544e03-34b0-4ee3-8b9b-a625ea89eb71</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0df80fb31b4b2090d2f12025604bcb45</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>40bcd09b-3d3f-40e8-83ba-ba0a1d1a9823</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=0df80fb31b4b2090d2f12025604bcb45"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=0df80fb31b4b2090d2f12025604bcb45"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0df80fb31b4b2090d2f12025604bcb45"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">07e84bb31b4b2090d2f12025604bcb08</block>
+        <comment/>
+        <connected_to>57dfcba0-a44b-4ce6-9d88-c1d54f9a672c</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>49f80fb31b4b2090d2f12025604bcb3b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>187eacf5-ee6b-47a4-a745-116c2e66856d</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=49f80fb31b4b2090d2f12025604bcb3b"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=49f80fb31b4b2090d2f12025604bcb3b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=49f80fb31b4b2090d2f12025604bcb3b"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4fe84bb31b4b2090d2f12025604bcb05</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>57dfcba0-a44b-4ce6-9d88-c1d54f9a672c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8df80fb31b4b2090d2f12025604bcb38</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>bf6f351a-8e3a-478c-b236-60965998683c</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8df80fb31b4b2090d2f12025604bcb38"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8df80fb31b4b2090d2f12025604bcb38"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8df80fb31b4b2090d2f12025604bcb38"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e16ab0371ba1e090f1378487dc4bcbe2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cae71c941b86e450887feac2604bcb79</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=cae71c941b86e450887feac2604bcb79"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>cae71c941b86e450887feac2604bcb79</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_id>4ee71c941b86e450887feac2604bcb7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:49:16</sys_updated_on>
+        <value>Technical Approval is approved?</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>cae71c941b86e450887feac2604bcb79</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_id>8ae71c941b86e450887feac2604bcb7b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <value/>
+        <variable display_value="Condition">9a5f5105c32632002841b63b12d3ae46</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=cae71c941b86e450887feac2604bcb79"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>cae71c941b86e450887feac2604bcb79</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>74f80fb31b4b2090d2f12025604bcb2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{5bd05572-0352-4bd8-952f-e1f7be2bf9dc.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=cae71c941b86e450887feac2604bcb79"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cae71c941b86e450887feac2604bcb79"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f2e84bb31b4b2090d2f12025604bcb02</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f4f80fb31b4b2090d2f12025604bcb35</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:24</sys_updated_on>
+        <ui_id>57dfcba0-a44b-4ce6-9d88-c1d54f9a672c</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f4f80fb31b4b2090d2f12025604bcb35"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>f4f80fb31b4b2090d2f12025604bcb35</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>81f80fb31b4b2090d2f12025604bcb38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <value>Service Fulfillment is Closed Complete</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=f4f80fb31b4b2090d2f12025604bcb35"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>f4f80fb31b4b2090d2f12025604bcb35</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>01f80fb31b4b2090d2f12025604bcb38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8bd43489-51ad-4980-804d-b0ca68d25ec1.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>f4f80fb31b4b2090d2f12025604bcb35</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>4df80fb31b4b2090d2f12025604bcb37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f4f80fb31b4b2090d2f12025604bcb35"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f4f80fb31b4b2090d2f12025604bcb35"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN01f80fb31b4b2090d2f12025604bcb4d,09f80fb31b4b2090d2f12025604bcb4f,c1f80fb31b4b2090d2f12025604bcb4a"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>3</order>
+        <parent_ui_id>39544e03-34b0-4ee3-8b9b-a625ea89eb71</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>01f80fb31b4b2090d2f12025604bcb4d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <ui_id>8dc8d888-dba5-40b3-bcbe-29cfab4e9511</ui_id>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=01f80fb31b4b2090d2f12025604bcb4d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>01f80fb31b4b2090d2f12025604bcb4d</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>45f80fb31b4b2090d2f12025604bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <value>User</value>
+        <variable display_value="Group/User">1161eefd1b8aa090887feac2604bcbce</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>01f80fb31b4b2090d2f12025604bcb4d</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>81f80fb31b4b2090d2f12025604bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <value>User Manager Approval</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=01f80fb31b4b2090d2f12025604bcb4d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_user</field>
+        <id>01f80fb31b4b2090d2f12025604bcb4d</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>c5f80fb31b4b2090d2f12025604bcb4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item.requested_for.manager}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>group_user</field>
+        <id>01f80fb31b4b2090d2f12025604bcb4d</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>4df80fb31b4b2090d2f12025604bcb4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>01f80fb31b4b2090d2f12025604bcb4d</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>01f80fb31b4b2090d2f12025604bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>01f80fb31b4b2090d2f12025604bcb4d</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>89f80fb31b4b2090d2f12025604bcb4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=01f80fb31b4b2090d2f12025604bcb4d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=01f80fb31b4b2090d2f12025604bcb4d"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>5</order>
+        <parent_ui_id>35c86394-36b3-4e78-8813-7072d9b3f7d2</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>09f80fb31b4b2090d2f12025604bcb4f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <ui_id>8bd43489-51ad-4980-804d-b0ca68d25ec1</ui_id>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=09f80fb31b4b2090d2f12025604bcb4f"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>09f80fb31b4b2090d2f12025604bcb4f</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>01f80fb31b4b2090d2f12025604bcb52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <value>d961f0d11b03a454918942a6bc4bcb49</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>09f80fb31b4b2090d2f12025604bcb4f</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>4df80fb31b4b2090d2f12025604bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>09f80fb31b4b2090d2f12025604bcb4f</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>89f80fb31b4b2090d2f12025604bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <value>Service Fulfillment task</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=09f80fb31b4b2090d2f12025604bcb4f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>09f80fb31b4b2090d2f12025604bcb4f</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>81f80fb31b4b2090d2f12025604bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>09f80fb31b4b2090d2f12025604bcb4f</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>45f80fb31b4b2090d2f12025604bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>09f80fb31b4b2090d2f12025604bcb4f</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>09f80fb31b4b2090d2f12025604bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>09f80fb31b4b2090d2f12025604bcb4f</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:20</sys_created_on>
+        <sys_id>cdf80fb31b4b2090d2f12025604bcb50</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:20</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=09f80fb31b4b2090d2f12025604bcb4f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=09f80fb31b4b2090d2f12025604bcb4f"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Public Folder Deletion">cee7d8941b86e450887feac2604bcbd8</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>1</order>
+        <parent_ui_id/>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c1f80fb31b4b2090d2f12025604bcb4a</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:23</sys_updated_on>
+        <ui_id>5bd05572-0352-4bd8-952f-e1f7be2bf9dc</ui_id>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c1f80fb31b4b2090d2f12025604bcb4a"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>c1f80fb31b4b2090d2f12025604bcb4a</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>4df80fb31b4b2090d2f12025604bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <value>350614511bc36454918942a6bc4bcb25</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>c1f80fb31b4b2090d2f12025604bcb4a</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>89f80fb31b4b2090d2f12025604bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <value>Technical Approval</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c1f80fb31b4b2090d2f12025604bcb4a"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>c1f80fb31b4b2090d2f12025604bcb4a</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>45f80fb31b4b2090d2f12025604bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>c1f80fb31b4b2090d2f12025604bcb4a</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>09f80fb31b4b2090d2f12025604bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>c1f80fb31b4b2090d2f12025604bcb4a</id>
+        <sys_created_by>vmp111</sys_created_by>
+        <sys_created_on>2021-03-29 12:44:19</sys_created_on>
+        <sys_id>81f80fb31b4b2090d2f12025604bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:19</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=c1f80fb31b4b2090d2f12025604bcb4a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c1f80fb31b4b2090d2f12025604bcb4a"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_cee7d8941b86e450887feac2604bcbd8^sys_idNOT IN02e7d8941b86e450887feac2604bcbef,4ee71c941b86e450887feac2604bcb74"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cee7d8941b86e450887feac2604bcbd8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>02e7d8941b86e450887feac2604bcbef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:49:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cee7d8941b86e450887feac2604bcbd8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4ee71c941b86e450887feac2604bcb74</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-01-27 09:49:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cee7d8941b86e450887feac2604bcbd8"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>35a6dcd01b86e450887feac2604bcb25</sys_id>
+        <latest_snapshot>cee7d8941b86e450887feac2604bcbd8</latest_snapshot>
+        <compiler_build>glide-paris-06-24-2020__patch9-hotfix2a-06-25-2021</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=35a6dcd01b86e450887feac2604bcb25^sys_idNOT IN6ae71c941b86e450887feac2604bcbf0"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"6ae71c941b86e450887feac2604bcbf0","name":"plan"}}</plan>
+        <plan_id>35a6dcd01b86e450887feac2604bcb25</plan_id>
+        <snapshot>087bba431bf53410fad08556cc4bcba4</snapshot>
+        <sys_class_name>sys_flow_trigger_plan</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2021-01-27 09:49:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>6ae71c941b86e450887feac2604bcbf0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 12:44:30</sys_updated_on>
+        <trigger display_value="">aee71c941b86e450887feac2604bcbef</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=35a6dcd01b86e450887feac2604bcb25"/>
+</record_update>

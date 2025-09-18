@@ -1,0 +1,2463 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,timeFromCreateToActivate=153909327000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Workflow for New Hire Email Request</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>new_hire_email_request</internal_name>
+        <label_cache>[{"name":"3a07aa39-0fab-43f9-90e1-9af37382e949.context","label":"14 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"d5c4fe20-8227-4277-981b-71d24d5e395e.context","label":"12 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"df854ef6-973d-433a-943b-ebad1ca6dc38.context","label":"9 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"17081f47-e2b8-455b-978b-e6a18c24a57f.table_name","label":"16➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"17081f47-e2b8-455b-978b-e6a18c24a57f.record","label":"16➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"387c3f9e-92b3-43f2-865f-55cad2536073.table_name","label":"16➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"387c3f9e-92b3-43f2-865f-55cad2536073.record","label":"16➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.number","label":"Trigger➛Requested Item Record➛Request➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_request","column_name":"number"},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.Table","label":"2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.Record","label":"2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"accda20b-ba14-496d-84bb-8ec46fd43335.Catalog Task","label":"11➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"10196eac-a920-419f-92df-7365c82ea6f1.Catalog Task","label":"8➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b0c12f59-4a25-4ac6-b853-60f4cd1534ec.table_name","label":"1.2.3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b0c12f59-4a25-4ac6-b853-60f4cd1534ec.record","label":"1.2.3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.parent","label":"Trigger➛Requested Item Record➛Parent","reference":"task","reference_display":"Task","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"parent"},{"name":"Service Catalog_1.request_item.cat_item.sys_id","label":"Trigger➛Requested Item Record➛Item➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_cat_item","column_name":"sys_id"},{"name":"0edab95f-6b5b-4f97-9cbb-8f4dcc7cbeba.record","label":"1.2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0edab95f-6b5b-4f97-9cbb-8f4dcc7cbeba.table_name","label":"1.2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"a8e05b0c-4581-435d-98e6-3bac265e46c0":["ritm"]},"attributes":{"default_search_field":"number"}},{"name":"f5bf42e2-5940-4dcb-87ce-0f4d10942231.record","label":"5➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f5bf42e2-5940-4dcb-87ce-0f4d10942231.table_name","label":"5➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"406c201e-e5c1-4c0b-af03-7961266dcb51.approval_state","label":"2.2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"6fbbaa2b-4acb-4d83-9ee4-696feb163b7a.record","label":"1.2.2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6fbbaa2b-4acb-4d83-9ee4-696feb163b7a.table_name","label":"1.2.2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"10196eac-a920-419f-92df-7365c82ea6f1.Catalog Task.state","label":"8➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Pending","label":"Pending","reference":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Open","label":"Open","reference":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","label":"Work in Progress","reference":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","label":"Closed Complete","reference":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","label":"Closed Incomplete","reference":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"508011d1-c3f8-407f-ac14-73eb0c594910.record","label":"11➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"508011d1-c3f8-407f-ac14-73eb0c594910.table_name","label":"11➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"10196eac-a920-419f-92df-7365c82ea6f1.Catalog Task.assigned_to.name","label":"8➛Catalog Task➛Assigned to➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"accda20b-ba14-496d-84bb-8ec46fd43335.Catalog Task.state","label":"11➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Pending","label":"Pending","reference":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Open","label":"Open","reference":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","label":"Work in Progress","reference":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","label":"Closed Complete","reference":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","label":"Closed Incomplete","reference":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"770dda41-64a4-424a-a8b1-ebb851b32df8.record","label":"12➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"770dda41-64a4-424a-a8b1-ebb851b32df8.table_name","label":"12➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6d6015ce-60d9-4b51-aca4-a850e005870d.record","label":"1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6d6015ce-60d9-4b51-aca4-a850e005870d.table_name","label":"1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"566ad5e3-bb5b-4355-940e-7fcff8749d85.record","label":"8➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"566ad5e3-bb5b-4355-940e-7fcff8749d85.table_name","label":"8➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2ddca026-eb59-4799-833e-42ec5403ce16.record","label":"6➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2ddca026-eb59-4799-833e-42ec5403ce16.table_name","label":"6➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"90b48e13-52f6-4735-8a83-183dc0da4edc.record","label":"11➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"90b48e13-52f6-4735-8a83-183dc0da4edc.table_name","label":"11➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.number","label":"Trigger➛Requested Item Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"number"},{"name":"Service Catalog_1.request_item.order_guide.sys_id","label":"Trigger➛Requested Item Record➛Order Guide➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_cat_item_guide","column_name":"sys_id"},{"name":"9c019616-cefc-4d12-95c3-b325330f256a.approval_state","label":"6➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.status","label":"2➛Status","reference_display":"Status","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e478657-3a84-4a60-a92b-d3e80005ad34"}},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.error_message","label":"2➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"87687532-9e3d-4497-a88e-90f45bfb9adb"}},{"name":"Service Catalog_1.request_item.requested_for.manager","label":"Trigger➛Requested Item Record➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"df854ef6-973d-433a-943b-ebad1ca6dc38.sub_flow_output","label":"9 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"d5c4fe20-8227-4277-981b-71d24d5e395e.sub_flow_output","label":"12 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"3a07aa39-0fab-43f9-90e1-9af37382e949.sub_flow_output","label":"14 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"18bdc33b-8077-495d-92c1-420ecc8f25a7.approval_state","label":"16➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.0f7f928adbe900107658a573059619c3}}","label":"\u0026 Corporate Technology Production Support, Operations","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"ad0f9025-b212-45ff-a366-7b729ef19a14.__action_status__","label":"8 - Check user manager Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true","uiUniqueId":"4ba2404a-aa8d-48ba-a3c6-3a3d369301fe"}},{"name":"ad0f9025-b212-45ff-a366-7b729ef19a14.__dont_treat_as_error__","label":"8 - Check user manager Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true","uiUniqueId":"10f1c3cd-d205-40a9-a1d1-201c2d315d9d"}},{"name":"ad0f9025-b212-45ff-a366-7b729ef19a14.variable","label":"8 - Check user manager Approval➛Approver","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d9bbfb2d-9df8-4072-9865-d56d2d9bdb8d"}},{"name":"Service Catalog_1.request_item.opened_by","label":"Trigger➛Requested Item Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"opened_by"},{"name":"a28cd51e-c15f-4849-922f-7bf2b696ed08.__status__","label":"21 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c7ba1907-6078-46c0-858f-302fb0071ac4.context","label":"21 - Error Handler➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"a28cd51e-c15f-4849-922f-7bf2b696ed08.__status__.message","label":"21➛Error Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","attributes":{}},{"name":"4dc1dcad-1cb4-4566-8567-6205fb0b8774.context","label":"5 - Taiwan Local SBU Approver➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"4dc1dcad-1cb4-4566-8567-6205fb0b8774.sub_flow_output","label":"5 - Taiwan Local SBU Approver➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"40e54b40-dd18-46ed-a491-3069606cefff"}},{"name":"Service Catalog_1.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for"},{"name":"Service Catalog_1.request_item.request","label":"Trigger - Service Catalog➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request","usedInstances":{"a8e05b0c-4581-435d-98e6-3bac265e46c0":["request"]}}]</label_cache>
+        <master_snapshot>492347541b08ec503d09a82fbd4bcbbe</master_snapshot>
+        <master_snapshot_digest/>
+        <name>New Hire- Email Request</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>b123c7541b08ec503d09a82fbd4bcb12</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 10:59:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>f2a276dc1b84ec503d09a82fbd4bcbc2</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>New Hire- Email Request</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_f2a276dc1b84ec503d09a82fbd4bcbc2</sys_update_name>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:23</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_variable_value action="delete_multiple" query="document_key=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>b123c7541b08ec503d09a82fbd4bcb12</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-26 12:32:05</sys_updated_on>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN3ac855491b42ad50ae7e3333dd4bcb16,4afacf101b48ec503d09a82fbd4bcb4a,4b6bc3941b48ec503d09a82fbd4bcb4e,53ab03d41b48ec503d09a82fbd4bcb3f,cb6bc3941b48ec503d09a82fbd4bcb4e,cefacf101b48ec503d09a82fbd4bcb49"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>5</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <label>Taiwan Local Approval</label>
+        <order>5</order>
+        <stage_id>b5d01a95-566d-4d09-abaa-59d9b1edcd40</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>adash2</sys_created_by>
+        <sys_created_on>2023-04-05 07:12:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3ac855491b42ad50ae7e3333dd4bcb16</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <type>standard</type>
+        <value>Taiwan Local Approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>15</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <label>Completed</label>
+        <order>4</order>
+        <stage_id>fe03cddb-53a4-4506-b002-51bf5d618fca</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:46:02</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4afacf101b48ec503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>12</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <label>Service Fulfillment</label>
+        <order>1</order>
+        <stage_id>460f9d2f-d485-4844-852d-4287b4b1266d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:48:00</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4b6bc3941b48ec503d09a82fbd4bcb4e</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <label>Service Fulfillment - Office 365 setup</label>
+        <order>2</order>
+        <stage_id>f47d1787-6ea0-42fa-8d4f-b348db1d03f8</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:49:07</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>53ab03d41b48ec503d09a82fbd4bcb3f</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-26 12:31:09</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment - Office 365 setup</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>9</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <label>User Manager Approval</label>
+        <order>0</order>
+        <stage_id>1c4714be-3c09-4324-84a9-e4a95eab0c80</stage_id>
+        <states>{"pending":"Not Yet Requested","skipped":"Skipped","complete":"Approved","error":"Rejected","in_progress":"Open"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:48:00</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cb6bc3941b48ec503d09a82fbd4bcb4e</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <type>standard</type>
+        <value>User Manager Approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>11,18,20</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <label>Request Cancelled</label>
+        <order>3</order>
+        <stage_id>b7f9aa2f-6a74-4ecd-8bd2-79f15da81f3d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:46:02</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cefacf101b48ec503d09a82fbd4bcb49</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT INfaa27a101bc4ec503d09a82fbd4bcb64"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>f2a276dc1b84ec503d09a82fbd4bcbc2</id>
+        <name>New Hire- Email Request</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 10:59:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>faa27a101bc4ec503d09a82fbd4bcb64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-20 10:59:52</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=faa27a101bc4ec503d09a82fbd4bcb64"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN9878f6941bc4ec503d09a82fbd4bcb1d,e478f6941bc4ec503d09a82fbd4bcb23"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</model>
+        <model_id>f2a276dc1b84ec503d09a82fbd4bcbc2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_f2a276dc1b84ec503d09a82fbd4bcbc2</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 11:25:05</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9878f6941bc4ec503d09a82fbd4bcb1d</sys_id>
+        <sys_mod_count>44</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 18:53:22</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9878f6941bc4ec503d09a82fbd4bcb1d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</model>
+        <model_id>f2a276dc1b84ec503d09a82fbd4bcbc2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_f2a276dc1b84ec503d09a82fbd4bcbc2</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 11:25:05</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>e478f6941bc4ec503d09a82fbd4bcb23</sys_id>
+        <sys_mod_count>48</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e478f6941bc4ec503d09a82fbd4bcb23"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN2f86903d3b3fa2100a6df5d355e45a24"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_id>2f86903d3b3fa2100a6df5d355e45a24</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/81UXWvbMBT9K0ZPGySgfH+8jUEh0LWj2fYSipGlq0RMkTxJdpuF/PddxXbitFkZ7KVv1tXRvedI53i1J8Gp9RrcwvjADIflzi8EmRNGJ1M5ng17GR8CH9GBoDM27ctMDDOe9QXpEM0y0Ah9KExyo+1TsjBYVSaAM0x/2+WAm3xjFQesVx+3ygcyX+2J/MF0EQG4JW/rTt1ucmcNJN1urC62bN0glqCBB0BmkmkPWPnu26svyntl1nXh0GkNyBj/uXa2MKI9KpKWkbQyyRmRfBAgWaHDx5cEvjLHtoDSPJnvicFv3PA7n8YmqQNunUjru0S8gByMABPSMtLAQytCHg//p0RaB28ruUS8B/6PHbJlRrBg3e4Ewlk4Zd6jtNNQcYWpqKhoovJsDqF8rtmuZZe8kRKV8I3SwoFBgjhKReuO6YzySX82mfTpYECpHGWSS84n0x4d90azv1r3KpXwwsdt7vAc4i2d1b+W6oCJe6PPhQ0GpNKxZc9e/cbmQxpxElAGrzWelmmtvypXLPwxQfrfnVxei0IjJFrsWq8LL5XXLFh36MdHrqd9frcEq6u7z4OyaBYyiE/LMv12DLjVxdbcXfNFzb7ly8LjazW5OQdiubFPD81z3ihzpFRvasuZPq1YwMlZEeCYUSbK+EOOjg4OZxyOrkh/FfEEucjoUVEEeO5UHj7xoEo4JfAPTERKLOUFAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT INf386903d3b3fa2100a6df5d355e45a3e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Check user manager Approval">3edf4282db38c1502a513423e29619b1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>3edf4282db38c1502a513423e29619b1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f386903d3b3fa2100a6df5d355e45a3e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-09-06 05:43:24</sys_updated_on>
+        <ui_id>ad0f9025-b212-45ff-a366-7b729ef19a14</ui_id>
+        <values>H4sIAAAAAAAA/+1TyW7bMBD9lYBnSbAWy5JvQYIAAdoGqJtcgkAYkUObALWEopyohv+9oyWOkQVI0Nzaox6HnLfo3e4YcKuq8rJsLJQcV11zKdiS5UksFwsZ+3keJXN/JgLB4wj9eBblPE8S5jDVz8194QMkIHLJuT+fBTD3wygIMUhjP80jmiuhQJqEujbVFg0hW9BtD+12KzRbxfHkDCzoap35nsH7FhubKYvF0weKTFbGK6CENZr9np4Qqqk1dDfTS4TwjdLCYMmWt3cOq8HQWkvrlrsXRx/lrSFHTaOnz8RfS7Fd3SMGJdICjhP0bbr78wivjOjp+A7DR4ulQOIhQTfoMFImwFamY0trWgIMgrgqdXeY2KjSjjoLeGzUb1oaBs7R3iVruiZrm4HVAc4mn+j4ejyS52T1irZw25qDdRWF0Iz2CJTQant2jI0DV3X/p4xXLOT6xVJe6bYof4wWscNDRxHRYCaw7rX3aiZpcrWpHg5GXahysGk61BUHfTSKYPjmQqHuQxzicBhYa1Te2p7tjrXq1+tMRvCtVFBjQWyygkJV5Trrk1UDAxJUeGtNH57U1QMxb9S69Ma+eJQXeBeEnw/wDRjVW/KdnhncaNV1qejvHdqU5FGapGngJpCkbhTHkZvCLHFnPEohDedSQsT2Tu/mmYameTaRRGT3bW/BaOlkXjbm0F/hRtX2lEhtcfJp7/xtq8NU+PhuOxbJcxUqIkT1zLvP1Ppw6Uuq/AGyT1UeF58MbN8Q8PkyB//L/M+VGUWQLPx54saLMHIj6YduzsPUTaQvRRTm8UKILyzz3R/Ik60SpAcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN7386903d3b3fa2100a6df5d355e45a46,bb86903d3b3fa2100a6df5d355e45a3f,bb86903d3b3fa2100a6df5d355e45a5e,c220e8313bffa2100a6df5d355e45a43,f786903d3b3fa2100a6df5d355e45a36,ff86903d3b3fa2100a6df5d355e45a49"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1Y2W7bOhD9FUHPpktKpJa8FSkSBLhpgTTpS24gcBk5QmXJ0ZI2N8i/l7SWyIrt7PVF0TdrOOScM5wzHPj81i5rcZDmP46ysuKZhCNl79mM0tCJfU8J7HoBwQ5nxKWOC07okVBge2Inxi8gHgGIFREB5zjEQeDHwKXjYSqk8IxfxuegPStefo+Wvyf2NU9rY/sKxXUiwTqo0zhJ0zlklV5VSblI+c23rU7yMklVAZm9d34xsRe80CdXUNh7t6Ol6mYBUcoFpOasqkiy2TPAdxtPNXrrc4N+DSETRJvK7vi8UAYLmdjws4JMgQ4X87SEiT3nmeJVXtzYe1VRa0MBXH3J0pve4zLRDPds2/j+LJP/9MkBxth4xqB5SWhW+8+ozVhjlpe5TteXRZXkWWOpuEjbPTJP63n2uWFgcg0xr9Oqy7W21KU+DxYGtIHRYoq/XuY/TrqAB0m25Ncuprnkaf/FK50FUVdQmsuok9NRbhrLP+MbgRTM1UZzvlhoS7Qo8utkGUWDnk9nqf6YxrpONboymWVTLg3DqU4mn5r6/bQ0f+NFYuge62P0ZhPuLEuu6qasqe87TqAECoigiAL1UShdB/GAx0BI4FDg9t0ytdFVbUg1SWrTETUZ1Q6lLJJF9VFDuIaW+d3kdVKS4bZqDML7yiuSah4VIHWVDcR0e9spZV+nJM1nEZkWoJmXVZRUML+7e6itFwupL4VnoO/3Hp0eWycd/LWcWj0VgyitpJy3kpTrrAqqlDr81TJTG7R10iQTlHXUOG1W2uphuxPdMIGruhte4G+RXiikCjyskC+oiyglAeIO8ZFksRtAzJiMg11Jj7JtxRu692Wqqenk8DSSrcbMKzAQYSs967Qxj+Q2Wn2Z9PaXVfcM6N3Gjy32DyMYj1BrtSi7sK0Q3fcS4mMvm67w89sHpAZ3MDB177ApkD5/q+w33FzXbu4uer3u7yj8qM24z3rRB2jalU+rNTlweK8u1JfOagvqC/m39B9GQypjxlHMgSEaS0BCP1oIY0EBY+WGBO+s/2x9PDm5F2ncDMFQRLMirxeDAnIZ9ghlhAjpelSzJUFIHe4Jac5w2MNudHh6ZCHrGMqSz3TarX9rjB3POs5FkoLVDhPl240IT2DZ7T3oaFqHLc2N/DePCnR7h2otL5oVbspIi+UexLqG1SHfMiWMj/k7KBjRMJ9hX+rxgDGlhcp8xAED8gMXM+IryYnclVCx2lbCwl9XqOaGBzp9zyH8CfAeKuyswbcJ92Z9sXfX1wZltYgfF9ZfSTXlHQtFfcw5CjDzEFWCoSAOCQIuYhKwUHFX7EpSZOufMHLwh8uyS47l1HXZ8dvWN9/Xj9hPQNhtXIb9sKqoFdgbhmnv/zFMH45miu573Rx7tnoP7ecTx+a3DfSqAbkvoLXTcbf6R4/GLvGdQFHdFHzmIKrbAeKuHpJDD3s+15IFFb64PVz8ApajDaJiFgAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7386903d3b3fa2100a6df5d355e45a46</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>d5c4fe20-8227-4277-981b-71d24d5e395e</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1Y227bOBD9FUPPpktK1IV5K1KkCLBpgVz6EgQCRQ4dYWVJ0SWt18i/78iSHNuxnavrxaJPiYaXOTM8Z2bg65lV1tFJkv08TctKpgpOtXVkCcWFbXxPR9TxAkZt6TKH2w7YwmNCCGtoxc2+gHkMwGgWBVJSQYPANyCV7VEeqcijuC+VE8CdlSz/Duf/D617mdSN7aqEYnAmUznGv5/zvMhwBdd1XOaJnP54Zpu6jRNdQGodXd8MrVwWeHsFhXU0W1uqpjmEiYwgwdsuqiJOx68IoD94iREMvrURbAiqcYKmsr8+K3SDhQ0t+FVBqgHdGZmUMLQmMtWyyoqpdVQVNRoKkPp7mkwXO27jtMLLrGbvrzL+B28OKKXNTgMYl4J2dfEZdjlrzeo2ixV8z6s4S1tLJaOkO6OypJ6k39oImmyDkXVS9dlGS13ifZA3oBsYHSZzcZv9PO8dnsTpPL5uMckUvkn/JSvMQlRXUDaPUceXa7lpLX+tvwgkMEGP4UTmOVrC5qXjuRcEPRmNE/wYGeQqoivjcTqSqolwhMmUo4bDX+bmH7KIm3DP8Bo83Li7SuO7uqU2933bDnREAhZxwoH7RCjHJjKQBhgLbA7SepinNryrm6DaJHXpCNuM4oZSFXFefUYI99BF/jB8n5yU2MXGQDwyr4irSViAQpYtCWo2u4DiHp9+cIwpSbJxyEYFYORlFcYVTB4enqrrzUJaUOEV6BdnTy/PBuc9/I0xdXoqlrx0krI/SlKOvSqoUqH7u3mmtmjrvE0m6MFpu2m70lYvO5zolhO4qrvlB/wt0hOR0oFHNfEj7hDOWUCkzXyiXOMEYFxXmeBQ0uPuLvIK55GmsutAoeo01nSBJRFub2Tv7l3Hc7a9AnJ/sPf8qasLg8sW8zMhdRpUvdtOgM6+BPhcR0NmX8+eBLU5933/bYixyN9q9P2pNXNfZh5uFjo9PpD7tfLivKqTLxOxXfmylY/7qj4L6qyWngWRf0vdcbngyriSGAku4UYBibBZEUojDpRqRzB6sLqzs2lK9ihSUycmThIownGR1fkSgfbZ1F+Arz970gMcfO0AbkW+vbnz3bWls7ypu0/LEGn+CGJTqemR7+jr69f8ae2NxFzfpb7Chu66GiXm+kQCBeIHDnWZr5Vk6lASo3oXhSN/E1GbF14ZrKWmRlDbJZHNbMJdY4h0PA9HGd8WYJiQjI/uuxztd85+QTxPJXnVBrQt0O2CdPcuyC1S7BA/r8Q/Gmz1YCLNfSolCajrEa4jlwRGMAIyMixwhZZOdCgNsp2/s6il31TmZXVdfx0XNvww9EGz9Avw9QfnLeLTqp5WQG+Zmr3/xtT8dW146L83DaxXG1/hhfPxxzp61yTcu948Bver/+sZ2GG+HWiOJcF3sX9hMcD+hdOw8KjnSxQsaPHm4nDzL63k5mdHFgAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>bb86903d3b3fa2100a6df5d355e45a3f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>df854ef6-973d-433a-943b-ebad1ca6dc38</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>22</order>
+        <parent_ui_id>a28cd51e-c15f-4849-922f-7bf2b696ed08</parent_ui_id>
+        <subflow display_value="Error Handler">acffd3261b7c8d10d2f12025604bcbb8</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/8WT30/bMBDH/xWU5yaK0zRJ+zZtQ6o0hjQYLwhFjn1uLTlOsJ0Cq/q/75yErh0wCZi2xzvfz4/ve70NbFedquZuqa2jmsGSB4uAzTNR5SIjVZUWMxLzhLMsBZLFacUqAsEkkD4OCiH4NMG4nBXcxwmSxMlsiKsqjNO0Bow00tVobajqvLndXoDZSAYnH6mjqlmVJDJw24F1pXRQ73YYzKVtFX24GnPQw9ZScQM6WFzfTIKWGizuwASL7W9P7qGFUtEKFCZ+AwH4wl4z9j53eXn2ZAtf3VsHdRvD/RxkEsC9A80B+wiqLEyCmmpOXWMe9h4DlJ9r9cuxltoNG9b03sofWH2aTA4aLALLSgTUwwkOXsoRUr9mzw/4yXIIYusGCZ+3TjZ6qO5opZ4WY43qav11WNFzB0E75Q64dxYbQev38oOOU4uLdXO3h3sqdY9gfFQNo2pvUeeMrDoH1v9VJy+fEhycX575M1BQY9+ypm0r9apsTbORfS8cvY5WCo1I4A3jjFaudESZXzlC6jTyt/2pd19RI/3+Z1gGk33H71ois/7kkyTlWZZOQ4A0C1MxK8Iqj0k4xfMnScF5jme/68mXt51fbUA1QikHxBhgmZGt+4AjbGDcfzd5n8ymTAiSv3Sv+YHMwJjGlDVYS1dwpDeaFIzPCISMzESYFuk8nCeJCPNKJFU2z4DHRVSWOJ3rbFlGY43nhPi+Ym/T8AXej169Ashj4mdP5ORsT+QFUKOk7WObUc/JX9NzEcfxsaJfkPEfhftf1bqHcyzV/df8E53Ocvx1ks9DkqV4eqSAsJhPIUw5BUQxi8mcvFmnNz8Bx9MqqBAHAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:23</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>bb86903d3b3fa2100a6df5d355e45a5e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>c7ba1907-6078-46c0-858f-302fb0071ac4</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>748894c4-ca7b-46c0-a7a1-271d6c44a91e</parent_ui_id>
+        <subflow display_value="Order Guide Approval Skipping">577858713b7fa2100a6df5d355e45a27</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1VyW7bMBD9FUNny9BGS/ItSBEgQJMAzXIJAoEUhzZRaglFZanhf+/QkmxnT9OmvfRim8OZN/Pe6FmXS0dyZ+akIk5IEvshiwUNfM+jUy4IDwmBiNCQOGOnpAVgpqHN92z9e+zcUNXa2HkDenRESzrH77261hXe4D2XTa3o/cUbaflCKq6hdGaXV2OnphrRDWhntnx0Ze5ryBRloBDt1GhZzrH8vQSGwjNkMDruGDxDyjbBUDPAV5rbWfyxA3cGSg7YTlDVwNgpaMmpqfT9JqKB8pNSbQMLWRpEc2zyXSN/IHTieZ7NFIDEcuhuN8esF60L54tK5nBSG1mVXcRQpvqavFJtUR53FKzcIGirzCA3RtoG8aC2U9sx+pnE6aK6/TY0PJDlmmB/qaoclzKcqEEZWGugsdto5dkjcbrI18crAQUFdswKWtcYyeyq5boLDl1M5goPE6GqW5yukfNyQnPLcIJq0skBxr+swxdUS0v3CGGw2LY7L+V1C4d25WHEecim1BVBFLoREYmbcibcgCYUWCLiNAmc1Vra7Lq1pDqRejmyTlFMaHIta7OHI9xAz3w1HowRv/ZcRd72GdKAgzVmxxbL5SnoG9zfaB95qWqe+ZM+K5MGiuGwWj31yodtsdnrxhlvM9jWDhSecOpdoXfQe2MEf8wYYfDQFk2ebQd4ziDbeV/2yQOQf+eYXeEemmZ3YX/FN0lMBEt8z/UYyd3IZ6GbBlPADy8QRHgsZey3fUNe/T8mOy8ULU3xC6b5XLO8Y+xN7eHZ0RMWL9sk/GSbrMV53SfAR4dd0lt2GcD++8Ui+Qm+ZXzuhjHEbsTywE0jf+r6KYR+EJJoGn/cL1c/Abx5q8yCCQAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 19:35:18</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c220e8313bffa2100a6df5d355e45a43</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <ui_id>a8e05b0c-4581-435d-98e6-3bac265e46c0</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <subflow display_value="Taiwan Local SBU Approver">baa763d01b7b5d10d2f12025604bcba2</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1TTW+bQBD9KxFnGwHGYHyLWkWK1DZS0+QSRWjYnbVXWhayLE5cy/+9s4A/4iZR0yq3ckDM7ny895h3t/GatrhQ1eOlbixohpfcm3sJsFk4jbOwiCPg0wAwxQk9nMcFK6aJN/Kky4tZGM9EEoeFKDIeBjwSYRRE0yTo8lLK01AiZbYNGopWoFoXbjbXaFaS4dknsKCqRR76Bh9abGwuLZa7AHkuKrPdUimXTa1gfTt0oBO2lIob1N787n7k1WBolKUx883JlV3XmCsoUFHhdxRINwzfQWJXe9OzeM7JdafIHPWtDHc4wpGHTxY1R5ojQDU48krQHGxl1t7cmpYODAK/0mq9z1hKbXuCJTw18ic1n0Sjo/5zr1k3+TB9f5wPAh1gsmVFCl/VVla6b2ihUCf1rFJtqb/1jJzMKKBV9khmSsw51o6GAzagFNfL6nGv5YXUHePhUlUM1D4Ca40sWouN+zWt/PG7YP3hlxd+ESosaW5eQl1LvchrU61kN4ugl/5CUeALWmDC2MiF9oE5vj6JDL5b7M/d8S0Y6ch/pTYd71beaEk71u17VkQiFSIbx0HK6VVk4yyhr2gWpyFFmeCht+3Ezh9aR62XahAl7/WlhIYZWdtzgrDCgf929G8eC95czzQ47OPBM85C73Dbx/rrDwgcak8YvMbsdc9FH+Y5lhOMHYCXbLdHf3bZJ71hwGfN/nuQOqVpJpJgNh0DsnQcJ3ExzmbpZEzejDCa0eYkyV978P4XwA35IekGAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f786903d3b3fa2100a6df5d355e45a36</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <ui_id>4dc1dcad-1cb4-4566-8567-6205fb0b8774</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1Y227bOBD9FUHPlktKpETlrUiRIMCmAdKkL9lA4GXkCCtLji5ps0H+vaR1iazYzr1eLPpmDYecOcM5wwNf3NllLQ7S/MdRVlY8k3Ck7D3bZSR048BXAnk+w8jlFHvE9cANfRyK0J7YifFj2McAscKCcY5CxFgQA5euj4iQwkfaL+Nz0J4VL/+Jlr8n9g1Pa2P7BsVNIsE6qNM4SdM5ZJXlWCdxbIyeT60SqnqhN6ikXKT89vtL98mrJFUFZPbexeXEXvBCx6+gsPfuRkvV7QKilAtIzfFVkWSzF0DsNp5pjNbXBuMa2CaINpXd8XmhTC54YsPPCjIFOlzM0xIm9pxnild5cWvvVUWtDQVwdZKlt73HVZJV+jDb+P4sk3/1yQwhZDxj0LgkNKv9Z9QWsTHLq1wX62RRJXnWWCou0naPzNN6nn1tEJjyQ8zrtOrKry11qc+DhUnapNHmFH+7yn+cdgEPkmyJr11Mc8nT/otXugqirqA0l1EnZ6PaNJa/xjcCKZjbjuZ8sdCWaFHkN8kyik56Pp2l+mMa627W2ZXJLJtyaRBOdTH51HT5l6X5Oy8SA/dYH6M3m3DnWXJdN81PgsB1mRIOw4I4BEjghNJzHc54DBgzlwC375elja5rA6opUluOqKmodihlkSyqzzqFG2iR30/eRjgZbutGFj50XpFU86gAqbtsQLm7u448+7okaT6L8LQAjbysoqSC+f39Y7q9mkh9K7wg+37v0dmxddqlvxZTy6diEKWllPtelPLcVUKVUoe/XlZqA7dOm2KCso4ap81MWz1sd6QbFnCVd8ML/C3UC4VUzEfKCQTxHEIwc7iLA0fS2GMQUypjtivqEbqteUPvoU01NF0cnkay5Zh5BQYkbKlnnTXmEd1Gq6+j3v6y616Qerfxc5v7p1EaT0BruSi7sC0RvY8i4lMvm+7wi7tHoAZ3MDB177BpkL5+q+g33Fw3bu4ve77u7yj8aMx4L3rRB9m0K19We3Lg8FFTqG+d1RHUN/JvmT+UhETGlDsxB+qQWIIj9KPlICQIIKS8EKOdzZ+tjyfHDySNG10MRTQr8qUQ7hrIo8jHhGIspOcTjRazkLjcF9Kc4dLH0+jw7Ehr62MoSz7TZbf+rhFyfes4F0kKVismyveTCM9A2e096GBahy3Mjfg3SwWyfUK1lldphdsy0mR5SGLdwOoy36ISxsf8EQqGqDSgKJBaHlCqNFFp4HBA4ATMQxQHSnIsd0VUpLa1sAjWNaq54QFPP1KEPyO9xww7b/LblPdmftEP59cGZrUZP02sP5Rq2jsWigSIc4ch6jtECeqwOMQOcBFjRkPFPbErSuGtf8LIwR8uyyk5plM3ZcdvWz983y6xn5Fht3EZ9tMqo1bS3iCm/f+GmD4caYrue52OPV+9h/bzmbL5fQO9SSD3DbRWHXer/2tp7OHAZYrooRBQ1yF6HDjc0yI59JEfcE1ZUOGrx8PlL9rrRVGIFgAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ff86903d3b3fa2100a6df5d355e45a49</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>3a07aa39-0fab-43f9-90e1-9af37382e949</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN3786903d3b3fa2100a6df5d355e45a4d,3b86903d3b3fa2100a6df5d355e45a45,3b86903d3b3fa2100a6df5d355e45a57,6786903d3b3fa2100a6df5d355e45a2b,7386903d3b3fa2100a6df5d355e45a3d,7386903d3b3fa2100a6df5d355e45a5a,7786903d3b3fa2100a6df5d355e45a3a,7f86903d3b3fa2100a6df5d355e45a4f,af86903d3b3fa2100a6df5d355e45a29,b786903d3b3fa2100a6df5d355e45a35,b786903d3b3fa2100a6df5d355e45a49,b786903d3b3fa2100a6df5d355e45a52,bb86903d3b3fa2100a6df5d355e45a5d,eb86903d3b3fa2100a6df5d355e45a2f,ff86903d3b3fa2100a6df5d355e45a42,ff86903d3b3fa2100a6df5d355e45a54"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">76c815491b42ad50ae7e3333dd4bcbd6</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>15</order>
+        <outputs_assigned/>
+        <parent_ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3786903d3b3fa2100a6df5d355e45a4d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>9bc82cc0-e73a-4d50-968d-ec12a40e0306</ui_id>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4bPSSDbSVrnVmQIMGBbgbXoZSsMWqYaYbLkSXLaLMh/H+WPtthSdNh63M16lMj3SD74EJvWN6131+bCOXmn49WX20ksdcDo+xBrqDFexdzoSnppdNEBk3gHqg2BK7Q7yTHatEpIpWrUProUIkDZchE59G0TSRetlXFYRWtTNwp9yFBJ1yjY3/xzIr6VqrI4cG/AEkOPNl4dfgn5fYOFghJVqOet1Hf0XFZ0EgxEkvOEZ+kySxlLz+dJuczKJK0yQMjo3vhwPbYi+tAhkxd7FOoR7sZKxlaBVsImMT541BVSaQHK4SSuQVfgjd0/IhahutTqCdhK7SldHC4/OPmDcqeLRbgokDRy7IOPx2LocA/zraFeXjaBYI94KNXwhhvV1vpTryPMBgW0yo+zIaR1lA+bQDqwGCiJq625/zwW3EjdCRyCynBQjyfw1Iay9ejCYFBhmHBRQ9NQc4rGmp3sHhOXenan6DATytxT0bCXM+CB+Ix6BLMN4e86+AasDCo+Uhp63NMswUledDtM6bwlCceuLcX3NhDqBQ5Sir4bdMFxKxt/QXV2OLA+Tn43wLPdPxwyYGcAWT5lAsrpPBP5NGeYTHMQ2Vl2nmI+z2euLYtOSu+14/Fry1hWveqIt07/Fj7JYSEWCVuc9sl8econJxzysjnSV8wRxvmH3mCM/TfHc3NIV/RLPmjriv+1N26DEfoKrt+bCrl0ROQ6YO/Hf0gI7GkBJH8O3Rv7LUh4wo4/AapiSmqNBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">66c815491b42ad50ae7e3333dd4bcbb3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>537774f5-6705-4fab-9cdb-bb25c52a5cd1</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3b86903d3b3fa2100a6df5d355e45a45</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>15d5aece-f9d1-49ec-a748-386ded25e948</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">36c815491b42ad50ae7e3333dd4bcbf6</block>
+        <comment/>
+        <connected_to>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>19</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3b86903d3b3fa2100a6df5d355e45a57</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>ca79f8a0-40b1-48f8-9797-8ea33a0366a8</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eb86903d3b3fa2100a6df5d355e45a2a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6786903d3b3fa2100a6df5d355e45a2b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <ui_id>65c4446a-dd1e-4d15-aad0-e6bc103d8076</ui_id>
+        <values>H4sIAAAAAAAA/+1YWY+bMBD+K4jnNMUQYJO3qttKfeihbrQvVYWMPSRWHaDG7DZd7X+vbQxhE5K9sr2lSIlnzJzfDDO5cotalrWs5sWLqmKL3J19+jxyWa5p6veVm+MVuDOX1gJLVuSJXJfgjtwLzGtNh28lZ4TJpL2geJRVJcfrc3vllb3i9K6QJeNUgFVXYqG0SBDu7GqLpdUlHKfAlaSXy4IRrZ1RdZpM4yA8QZM48AIUeF4aIYiiSRylWYTjk1Ddax88tZqdeWP9HqfM10xZYNUUgmqbkOeNlKMScgpKcYZ5BSN3hXOKZSHWHUUApu9zviEsWS6VPFdf/lax70r4xNP3MlAOEmh43TGxgWvIjRVNElo/hkJ5KBPWAe96tJHxEbhiX8CQDGF5AzJQX8YHEARyiReDUsqOOyDHv1ZZpZDhmsuXx3MRHcFF/0guBtrFJn3vS8OauYGGF065zTkpeL3K3zUwdLuAnB+qqubK6e3FVVfKKig1XDX+LBizs2Vx+bHF2muWG1stkxcE8+6EpRQsraVOzZULHFZKULLCZcnyRVKK4oKZh5Ubq/GCq8M448WlUqpbyBgTbchYVQcev1b0U0M+x4LpALxVYtTD1wb4ydda621CYC1OTMD0hYoIVsoXROfLGqdTZKu3lwPJViAS07USpRb0uZet3Z704BZ0qqQ/nzfiTRdKM0QjFKE0DiJfdaFgQiIC0RQAITz1vV4X6kHKGOwYgx1tsGMtvrNrtlWZ4Bt6YhlP0LOMrPs0rQ719wL9n4JclfgqaaBpfTPKj4DoJteb5D8NhN/kEhaNHxrAJ14QBN6UhEHcAZhSgCyLU+QDGgTwBqoDNltssk7Pf0z+6ZgceAWiaew985D6OJ43059wF6ShcwakyGn18Ia70WzgChmahGTf1JfCwNS3DdaeMzfb6O5E8Asnv/+AfQxgd8a8pFBqddZ6EMaZNKZsgbYlH2NJoQRPkBfugasf9eA6NzOB2J5dnZ7hd3dxzyoT/DarTBvk7VwMrSwpZIXovw07Qjf9H14qblGG7qXMf/R43+FucKRvuVt1LEX9O5ZxayFZJ4dWrN41C80N6G6r+Ztr+oMbwE9eDFDmh3Rv5cfBgcrfXQju4NNtG8HkL3iXPbIGhl85o3+uNiqyBFrzJ6qELjNtJWRpGKqhbU8lRP7NkU0lwJFLcLKCq8jqU8/cfW7YuImeagv78IiwD/ybsCervG/EUAmcbdj/wlj30PHts0ZiI6lqIEWBsEopnGvam/b/aM1YKxAw0iddFuKLNnVDu/4BZA0mIdkWAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a6c815491b42ad50ae7e3333dd4bcb9a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>e973ff9f-7656-487c-bf5d-1913fd7f295f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7386903d3b3fa2100a6df5d355e45a3d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>550031c1-ef80-45a6-b950-f3c6c35e393e</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7ec815491b42ad50ae7e3333dd4bcbfa</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>20</order>
+        <outputs_assigned/>
+        <parent_ui_id>ca79f8a0-40b1-48f8-9797-8ea33a0366a8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7386903d3b3fa2100a6df5d355e45a5a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>ea8d8faa-3aa4-41fd-9aeb-248f270cc12a</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2ec815491b42ad50ae7e3333dd4bcb95</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7786903d3b3fa2100a6df5d355e45a3a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>e973ff9f-7656-487c-bf5d-1913fd7f295f</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUBnWaCeTnwLUgQI0DZAE+TSBsKKpGyiFKmSlB3X8L93qYdtNA5aFDn2Jg61uzOjHe0C3bm2c/ZRX1srlipYfH0OA6E8hs+7QEHDg0VAtWLCCa3KHgiDNcjOX+AjE7aVsH06InQlJDN87NaCwRrHTbDY/Xblti0vJVRcYuGDM0ItsVwwPNUE6viKxjRNijQhJLnM4qpIqzhhKXBI8b2p8GYid/GxR8I3Wft5iNtpkjbM04pJGPAXxxXjOLoGaXkYNKAYOG22B8RwYPdKHoGVUG5Q3MCLFT+xd5Ln/sWao0Y62nE4lqNVk0taUH7feoID4qCSk4Vado36POjwJvMaOulOTO4s9uOtJ+1ZjJTqh5XefJkG3grVCxwvpaYgDydwaEPVOW79h+GSN9iobKBt0ZyyNXot+mLk0kRLiYeolnqDQ/2mREA98Qg9gugW8Q89/ARGeBWfsA0WDzQrsIKW/VZhO2dQwr63pfzReUKDwFFKObiBL1hqROuucc6aj6z34euVPNnG3S5jNGYU2CymVTbL8qKYXebFfFYkJK8rUl3O51lku6rspQzbv99/6whJ2Y3UlrOLO4WCW4kb+3q533/Ae2TlCvI6j0l+PitZcS4rZ1LydkCSPwTEf9K/zAch5H9ATgMibDks+qitH/7P+Xj2YRgm2GFvGKfCIpFHj91Nf3Z/scUFEPQU2mjz3Us4YvtfQACz2CMGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fec815491b42ad50ae7e3333dd4bcbdb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>9bc82cc0-e73a-4d50-968d-ec12a40e0306</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7f86903d3b3fa2100a6df5d355e45a4f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>1362bc7e-4d92-446e-90d0-d4afee558659</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">12c815491b42ad50ae7e3333dd4bcb2d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Try">07223332de022010ec58424b73829721</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>af86903d3b3fa2100a6df5d355e45a29</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9ac815491b42ad50ae7e3333dd4bcb47</block>
+        <comment/>
+        <connected_to>748894c4-ca7b-46c0-a7a1-271d6c44a91e</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b786903d3b3fa2100a6df5d355e45a35</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6ac815491b42ad50ae7e3333dd4bcbc4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b786903d3b3fa2100a6df5d355e45a49</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</ui_id>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FUNnWdDD8usWuDBQoG2AJsilDQSKXNlEKVIlKTuu4X/vUpQco3WQtsixN3GWuzuz3IGOgWpt01pzr26M4RsZLL88hgGXDsPvYyBJDcEyoEoybrmSRQeEwY6I1gXuQO84hdG6FRUXogZpR9yMVkIZYKOVqhsB1iUwbhpBDg9/m0e3XDANPbOGaOxvQQfL4y8he2igEKQE4cpbzeUG0znDUxWTKlnQhGbpNEvjOJ1PknKalUnKMgIkw3tD4moQOvrQIeGLE3D9EDdDJ6WZo5XEYQBPFiQDbF0RYSAMaiIZsUofzogGwm6leAa2XFosF7jLT4b/wNppnruLFaBGCj54Phb9QD1Mtwqneds4gh6xpBR9DlWireUnr8M9BVSkFXZ4CkRag/WgcaQdi55SdbdV+89DwzWXncA+KBQl4nwiFsdQthaMexgQ4B60qEnT4HCKRqsd75KRSx1tBB6iSqg9NnVbFxHqiEc4IxKtEX/XwQ9Ec6fiI5bBZE+zJIbTottQLGc1Sjh1Yym+t46QF9hLKfw08IKhmjf2BvvsoGd9Cn9f74vNPh5ZTicVpPF4nqaz8SSdzcaLeVKOZwlLJyyHbJFDZNqy6KR4J51OX9s4ztirBnjr8m/hkwXJqzyJ8+s+mUyv+eSKQ142R/qKOdxz/qE34jj+b45Lc3BT+CXvtXXN/9kbj84IvoPxe8OAcoNE7h32fvhDuMABF4DTS2iv9Dcn4Rk7/QS2kwa7awYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b2c815491b42ad50ae7e3333dd4bcbed</block>
+        <comment/>
+        <connected_to>9bc82cc0-e73a-4d50-968d-ec12a40e0306</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>17</order>
+        <outputs_assigned/>
+        <parent_ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b786903d3b3fa2100a6df5d355e45a52</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>aba95baa-7e89-4b9a-b97b-6be7f5574861</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bac855491b42ad50ae7e3333dd4bcb00</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>21</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:23</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>bb86903d3b3fa2100a6df5d355e45a5d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>a28cd51e-c15f-4849-922f-7bf2b696ed08</ui_id>
+        <values>H4sIAAAAAAAA/+1YW2/qRhD+K5WVR0JtLgfCW5QUKVUTpMLJS4ms9e4Ae7p4few1SU6U/97Zixcb6EmVQ/PQIiFkz+zOfPvNZQdeAlmqrFTFTF4WBV+mweiPh1bAUy3D55cgJWsIRkEcF4qosojjoBVsiCi18GUebCAvuEznwWgeRO1wHrTmAZXrTMDTJPkCVE3pCtYE9bh4LOTjNWg3kI/G15dXs5vJ3XR2Ofs8tQuoZGBM3aQKlpA7cwzaZwsOgsULQkEVdvGUaze3JBtrodn2Mp/Pg5LPnjP4jSQg9OtIf1X25toifuVAWCxT8exXqLwEr17xVBlNWgrR2hr1q/mOPQYLUgoVG2b8Kq8mVCFJMeS5zGPL+GHHooH6StNRqdYkZUTJfAt5QUSx1cucWUBGF9X2PcUC0qVaeWUv1N+v+EF611AUZGlpn6qcp0vDuhP/KPHO4rF4L5rm9mn3G99J+a1j432sd77Peuh518R/pxraZwpP/W7SbeV5LFTGxpwuZb9mp/yOFSDZdP1GXTS5vzQh+2lqGs0+otj1lXjrYx/gEask9MqSf0751xJumFcOoQtJ96J/Ti8uwvMeGbDzZMjIeTiMSEQoSQaQ1INdQM6J4N+IPuJY5mtiY/jrdHK33zQb3RCfzuimejC7vpANaQuSLtu1ij3bGJ1zuC3rd+x/fcUuz3iRCfJ8f2r2p2Z/avanZn9q9v/hZk9XXLAcUjPzc4b9HoVu9tfQalN/czX+WihozjOlA7pBvQlBJUQcCHDPosP7I0ZxSUZyNKcgR0HzAKaNmdrBGtLaWuGgM3dBoM8DjQP1OsmwXdbBvQFnF33Jr+3tqd2iBe49muIUe0AqgirNleW8GQG1a8wkeDCKWgE8KUgZMI/N14aX6NqaYGl5ga5v6xULouDf0HYv1OsWgAeh7uT+NXYDQRUtySlMMs2flSiSiCqUUpTr9M6C16OE7Qz3Wz6d5Lo5Y6CiLNARZPowGp2Dupiu5OPvFZIxT825nVJISoR/IwqzPCkVFDYwiD/+WuoF1q8zHVvYOjnfyBZbNR+YLEXlsJErHsZuqtz6YtqrLrVj0OVL54j5Ev7vMuZhJzC2i1eBCReDDumTTj+Jup0wCpNPERB86A6GER30LmqB+0UnkrsBt9Fr/NPiAigrF1XBa9aPFMLhx4XwuJFyZVqnp1m4PjD1mQjlzWkI9SBgrQO8JlmGhRJnudxwg0Lf1O2lwJf2Aic4RK9HuLbtBG1km7S3k909wWs/MXNbhpv/Qe851Cl0R3JAIdXmWO2ajPZ/l5n+s9tS/u5q3M3dGW7+eazdVvnL2CCMhgNKu59A52+/3+8mg15IWC9kjNFa/m7h7eF1eZtIKYCk/07ifsxdtXDkHG4/lfbDb62DmfOgE8XmYGGDzYBy/ZN9pmU31b+6WvGMMeO0LnqU+Z86ybey178A+lQbnB8WAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1ac815491b42ad50ae7e3333dd4bcb3f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>eb86903d3b3fa2100a6df5d355e45a2f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:18</sys_updated_on>
+        <ui_id>748894c4-ca7b-46c0-a7a1-271d6c44a91e</ui_id>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9KyjPKHI+gMDLVHXqVGkr2lr1Zessx74Ba06c2g6UIf57r5NA0QratO1l0t7wuV/n3NwjtoFuXN04e6cvrJWLKph9fhgGsvIY/t4GFSshmAVcV0I6qSvaAsNgxVTjA9d2MDcCzOBdIwW8wYiQtlZsc382gS+lEgb6WTUz2NGBCWbbH0JuUwNVLAeFfW6dkdUCy6XAV0FYEU15xJN4nMSExFka5eMkj2KRMGAJ5u0LL/fUB+9bZHhWk5+HuN1P0p53MIvIMIAnB5UAHF0wZWEYlKwSzGmzOSAGmJhX6gVYysphu8AnP1n5HXvHo5FPLAA1cuiChyftN9fBfKklh3ntCXaIY7nqa7hWTVnddDr8zqFgjXL7nSPSWOwHtSftWfSUitulXn/aD7ySVSuwDyrNmTq8mMM15I0D6z8MKCixES1ZXeNyaG30SrbFyKUMFwofYaH0Gof6OwoZ98RD3BELrxB/28L3zEiv4gO2weKOZs6s5LS9OWznDErYtWuhj40n1AnspdBuG5hguZG1u8A5K+hZ74avD/boVrfbWzAr3OrgEmkpvaBRaOCxAeuodFCG7QenC3+ood1YKsVu96UhJBGTaZTzNClEXkDKI5IlMEmApMl0Oo6mGf968/FPukMMRQpZlIuMpYIUUTLJ0mwieJrzPGOvXfUvS/kb/p+yUTGKyOi0/9PxKf+fcP5508c/Mb0/01/0PCHkv+mPTS8t7czba2uH/7bnH7zBuwm2uxsBXFokcuex6/1/mQ9s8AAkP4bW2nzzEl6w3TNo0EbPFQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eac815491b42ad50ae7e3333dd4bcbad</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ff86903d3b3fa2100a6df5d355e45a42</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>537774f5-6705-4fab-9cdb-bb25c52a5cd1</ui_id>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HPieGPOGtyCzoUKLCuQNv1shUGLdGJNlnyJLlpFuS/j/JHGqwpVgw97pTokSLfo/jgXaAbVzfO3umltWKlgsXXh3EglMfo/y5QUGGwCJhWXDihVd4C4+ARZOMDXyya0RUoWNHvsq6NpsjoBr8jc8gpkQtbS9jevzWfrYXkBnsmNRjq59AEi90fIbetMZdQoKSyt84ItaLrgtOpjKCM5yxmaTJLkyhKzqZxMUuLOOEpIKSUN1w8H4SNPrXI+FXFvh/hduikDfe04mgc4JNDxYn+ogRpcRxUoDg4bbYHxCDwayWfgbVQjsoFPvnJil9UO8kyn1giaWTYBQ/HvB9kB7O1Fgyva0+wQxwUsr/DtGwq9bnT4Z8AS2ikG56AkMZSPaw9ac+ip1TervXmZmh4IVQrsA9KzUAeTuBoDEXj0PqHQYkVFcorqGsaTu5fVbSXiUsVriQdwlLqDTX1WxYC88RDmhGEF4R/bOF7MMKruKIydLmjWYAVLG83kso5QxL27Vjyn40n1AnspeTdNCjBMiNqt6Q+j9iz3o9frvPRJu92vDzLpljOJvMPKZ9M0xQm82laTLAAHjOYcZaehbYp8lZK55z9/lsTRSk/l9oiH10qElxL2tiXq//+Dd7DK3PIyiyOstNemc5OeeWES143SPIXg/gnfaM/oij6b5Bjgwibd4vea2ub/7M/HrwZug622xuOTFgicuexy+Gr4ANbWgDBjqGNNj+8hGds/xtxBVh1XwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fac815491b42ad50ae7e3333dd4bcbf1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>18</order>
+        <outputs_assigned/>
+        <parent_ui_id>aba95baa-7e89-4b9a-b97b-6be7f5574861</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ff86903d3b3fa2100a6df5d355e45a54</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:19</sys_updated_on>
+        <ui_id>bf2c0352-bcb9-417d-99f5-992e5ad48ed6</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN2078f6941bc4ec503d09a82fbd4bcb2b,2878f6941bc4ec503d09a82fbd4bcb22"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_f2a276dc1b84ec503d09a82fbd4bcbc2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 11:25:06</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>2078f6941bc4ec503d09a82fbd4bcb2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-20 11:25:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_f2a276dc1b84ec503d09a82fbd4bcbc2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 11:25:05</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>2878f6941bc4ec503d09a82fbd4bcb22</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-20 11:25:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Workflow for New Hire Email Request</description>
+        <flow_priority/>
+        <internal_name>new_hire_email_request</internal_name>
+        <label_cache>[{"name":"3a07aa39-0fab-43f9-90e1-9af37382e949.context","label":"14 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"d5c4fe20-8227-4277-981b-71d24d5e395e.context","label":"12 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"df854ef6-973d-433a-943b-ebad1ca6dc38.context","label":"9 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"17081f47-e2b8-455b-978b-e6a18c24a57f.table_name","label":"16➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"17081f47-e2b8-455b-978b-e6a18c24a57f.record","label":"16➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"387c3f9e-92b3-43f2-865f-55cad2536073.table_name","label":"16➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"387c3f9e-92b3-43f2-865f-55cad2536073.record","label":"16➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.number","label":"Trigger➛Requested Item Record➛Request➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_request","column_name":"number"},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.Table","label":"2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.Record","label":"2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"accda20b-ba14-496d-84bb-8ec46fd43335.Catalog Task","label":"11➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"10196eac-a920-419f-92df-7365c82ea6f1.Catalog Task","label":"8➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b0c12f59-4a25-4ac6-b853-60f4cd1534ec.table_name","label":"1.2.3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b0c12f59-4a25-4ac6-b853-60f4cd1534ec.record","label":"1.2.3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.parent","label":"Trigger➛Requested Item Record➛Parent","reference":"task","reference_display":"Task","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"parent"},{"name":"Service Catalog_1.request_item.cat_item.sys_id","label":"Trigger➛Requested Item Record➛Item➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_cat_item","column_name":"sys_id"},{"name":"0edab95f-6b5b-4f97-9cbb-8f4dcc7cbeba.record","label":"1.2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0edab95f-6b5b-4f97-9cbb-8f4dcc7cbeba.table_name","label":"1.2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"a8e05b0c-4581-435d-98e6-3bac265e46c0":["ritm"]},"attributes":{"default_search_field":"number"}},{"name":"f5bf42e2-5940-4dcb-87ce-0f4d10942231.record","label":"5➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f5bf42e2-5940-4dcb-87ce-0f4d10942231.table_name","label":"5➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"406c201e-e5c1-4c0b-af03-7961266dcb51.approval_state","label":"2.2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"6fbbaa2b-4acb-4d83-9ee4-696feb163b7a.record","label":"1.2.2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6fbbaa2b-4acb-4d83-9ee4-696feb163b7a.table_name","label":"1.2.2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"10196eac-a920-419f-92df-7365c82ea6f1.Catalog Task.state","label":"8➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Pending","label":"Pending","reference":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Open","label":"Open","reference":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","label":"Work in Progress","reference":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","label":"Closed Complete","reference":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","label":"Closed Incomplete","reference":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"508011d1-c3f8-407f-ac14-73eb0c594910.record","label":"11➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"508011d1-c3f8-407f-ac14-73eb0c594910.table_name","label":"11➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"10196eac-a920-419f-92df-7365c82ea6f1.Catalog Task.assigned_to.name","label":"8➛Catalog Task➛Assigned to➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"accda20b-ba14-496d-84bb-8ec46fd43335.Catalog Task.state","label":"11➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Pending","label":"Pending","reference":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Open","label":"Open","reference":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Work in Progress","label":"Work in Progress","reference":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Complete","label":"Closed Complete","reference":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"image":"","used":false,"selected":false,"missing":false,"rawLabel":"Closed Incomplete","label":"Closed Incomplete","reference":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"770dda41-64a4-424a-a8b1-ebb851b32df8.record","label":"12➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"770dda41-64a4-424a-a8b1-ebb851b32df8.table_name","label":"12➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6d6015ce-60d9-4b51-aca4-a850e005870d.record","label":"1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6d6015ce-60d9-4b51-aca4-a850e005870d.table_name","label":"1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"566ad5e3-bb5b-4355-940e-7fcff8749d85.record","label":"8➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"566ad5e3-bb5b-4355-940e-7fcff8749d85.table_name","label":"8➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2ddca026-eb59-4799-833e-42ec5403ce16.record","label":"6➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2ddca026-eb59-4799-833e-42ec5403ce16.table_name","label":"6➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"90b48e13-52f6-4735-8a83-183dc0da4edc.record","label":"11➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"90b48e13-52f6-4735-8a83-183dc0da4edc.table_name","label":"11➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.number","label":"Trigger➛Requested Item Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"number"},{"name":"Service Catalog_1.request_item.order_guide.sys_id","label":"Trigger➛Requested Item Record➛Order Guide➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_cat_item_guide","column_name":"sys_id"},{"name":"9c019616-cefc-4d12-95c3-b325330f256a.approval_state","label":"6➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.status","label":"2➛Status","reference_display":"Status","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e478657-3a84-4a60-a92b-d3e80005ad34"}},{"name":"f6ed7ab3-fb38-4080-a6d0-31aa278b2bc6.error_message","label":"2➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"87687532-9e3d-4497-a88e-90f45bfb9adb"}},{"name":"Service Catalog_1.request_item.requested_for.manager","label":"Trigger➛Requested Item Record➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"df854ef6-973d-433a-943b-ebad1ca6dc38.sub_flow_output","label":"9 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"d5c4fe20-8227-4277-981b-71d24d5e395e.sub_flow_output","label":"12 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"3a07aa39-0fab-43f9-90e1-9af37382e949.sub_flow_output","label":"14 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"18bdc33b-8077-495d-92c1-420ecc8f25a7.approval_state","label":"16➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.0f7f928adbe900107658a573059619c3}}","label":"\u0026 Corporate Technology Production Support, Operations","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"ad0f9025-b212-45ff-a366-7b729ef19a14.__action_status__","label":"8 - Check user manager Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true","uiUniqueId":"4ba2404a-aa8d-48ba-a3c6-3a3d369301fe"}},{"name":"ad0f9025-b212-45ff-a366-7b729ef19a14.__dont_treat_as_error__","label":"8 - Check user manager Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true","uiUniqueId":"10f1c3cd-d205-40a9-a1d1-201c2d315d9d"}},{"name":"ad0f9025-b212-45ff-a366-7b729ef19a14.variable","label":"8 - Check user manager Approval➛Approver","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d9bbfb2d-9df8-4072-9865-d56d2d9bdb8d"}},{"name":"Service Catalog_1.request_item.opened_by","label":"Trigger➛Requested Item Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"opened_by"},{"name":"a28cd51e-c15f-4849-922f-7bf2b696ed08.__status__","label":"21 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c7ba1907-6078-46c0-858f-302fb0071ac4.context","label":"21 - Error Handler➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"a28cd51e-c15f-4849-922f-7bf2b696ed08.__status__.message","label":"21➛Error Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","attributes":{}},{"name":"4dc1dcad-1cb4-4566-8567-6205fb0b8774.context","label":"5 - Taiwan Local SBU Approver➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"4dc1dcad-1cb4-4566-8567-6205fb0b8774.sub_flow_output","label":"5 - Taiwan Local SBU Approver➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"40e54b40-dd18-46ed-a491-3069606cefff"}},{"name":"Service Catalog_1.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for"},{"name":"Service Catalog_1.request_item.request","label":"Trigger - Service Catalog➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request","usedInstances":{"a8e05b0c-4581-435d-98e6-3bac265e46c0":["request"]}}]</label_cache>
+        <master>true</master>
+        <name>New Hire- Email Request</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="New Hire- Email Request">f2a276dc1b84ec503d09a82fbd4bcbc2</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>492347541b08ec503d09a82fbd4bcbbe</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_variable_value action="delete_multiple" query="document_key=492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT IN09d8d5491b42ad50ae7e3333dd4bcbc1,560e8b581b48ec503d09a82fbd4bcb0a,560e8b581b48ec503d09a82fbd4bcb0b,5e0e8b581b48ec503d09a82fbd4bcb0a,da0e8b581b48ec503d09a82fbd4bcb0a,de0e8b581b48ec503d09a82fbd4bcb0a"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>5</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <label>Taiwan Local Approval</label>
+        <order>5</order>
+        <stage_id>b5d01a95-566d-4d09-abaa-59d9b1edcd40</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>adash2</sys_created_by>
+        <sys_created_on>2023-04-05 07:12:58</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>09d8d5491b42ad50ae7e3333dd4bcbc1</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <type>standard</type>
+        <value>Taiwan Local Approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>12</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <label>Service Fulfillment</label>
+        <order>1</order>
+        <stage_id>460f9d2f-d485-4844-852d-4287b4b1266d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:59:25</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>560e8b581b48ec503d09a82fbd4bcb0a</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>15</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <label>Completed</label>
+        <order>4</order>
+        <stage_id>fe03cddb-53a4-4506-b002-51bf5d618fca</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:59:25</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>560e8b581b48ec503d09a82fbd4bcb0b</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>9</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <label>User Manager Approval</label>
+        <order>0</order>
+        <stage_id>1c4714be-3c09-4324-84a9-e4a95eab0c80</stage_id>
+        <states>{"pending":"Not Yet Requested","skipped":"Skipped","complete":"Approved","error":"Rejected","in_progress":"Open"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:59:25</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5e0e8b581b48ec503d09a82fbd4bcb0a</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <type>standard</type>
+        <value>User Manager Approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>11,18,20</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <label>Request Cancelled</label>
+        <order>3</order>
+        <stage_id>b7f9aa2f-6a74-4ecd-8bd2-79f15da81f3d</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:59:25</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>da0e8b581b48ec503d09a82fbd4bcb0a</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <label>Service Fulfillment - Office 365 setup</label>
+        <order>2</order>
+        <stage_id>f47d1787-6ea0-42fa-8d4f-b348db1d03f8</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_class_name>sys_hub_flow_stage</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:59:25</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>de0e8b581b48ec503d09a82fbd4bcb0a</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-26 12:31:47</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment - Office 365 setup</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT INc52347541b08ec503d09a82fbd4bcbbf"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>492347541b08ec503d09a82fbd4bcbbe</id>
+        <name>New Hire- Email Request</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c52347541b08ec503d09a82fbd4bcbbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-20 12:11:50</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c52347541b08ec503d09a82fbd4bcbbf"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT IN152387541b08ec503d09a82fbd4bcb1a,812347541b08ec503d09a82fbd4bcbcd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</model>
+        <model_id>492347541b08ec503d09a82fbd4bcbbe</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_492347541b08ec503d09a82fbd4bcbbe</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>152387541b08ec503d09a82fbd4bcb1a</sys_id>
+        <sys_mod_count>45</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=152387541b08ec503d09a82fbd4bcb1a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</model>
+        <model_id>492347541b08ec503d09a82fbd4bcbbe</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_492347541b08ec503d09a82fbd4bcbbe</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>812347541b08ec503d09a82fbd4bcbcd</sys_id>
+        <sys_mod_count>50</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=812347541b08ec503d09a82fbd4bcbcd"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT INfc96d03d3b3fa2100a6df5d355e45aed"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:26</sys_created_on>
+        <sys_id>fc96d03d3b3fa2100a6df5d355e45aed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/81UXWvbMBT9K0ZPGySgfH+8jUEh0LWj2fYSipGlq0RMkTxJdpuF/PddxXbitFkZ7KVv1tXRvedI53i1J8Gp9RrcwvjADIflzi8EmRNGJ1M5ng17GR8CH9GBoDM27ctMDDOe9QXpEM0y0Ah9KExyo+1TsjBYVSaAM0x/2+WAm3xjFQesVx+3ygcyX+2J/MF0EQG4JW/rTt1ucmcNJN1urC62bN0glqCBB0BmkmkPWPnu26svyntl1nXh0GkNyBj/uXa2MKI9KpKWkbQyyRmRfBAgWaHDx5cEvjLHtoDSPJnvicFv3PA7n8YmqQNunUjru0S8gByMABPSMtLAQytCHg//p0RaB28ruUS8B/6PHbJlRrBg3e4Ewlk4Zd6jtNNQcYWpqKhoovJsDqF8rtmuZZe8kRKV8I3SwoFBgjhKReuO6YzySX82mfTpYECpHGWSS84n0x4d90azv1r3KpXwwsdt7vAc4i2d1b+W6oCJe6PPhQ0GpNKxZc9e/cbmQxpxElAGrzWelmmtvypXLPwxQfrfnVxei0IjJFrsWq8LL5XXLFh36MdHrqd9frcEq6u7z4OyaBYyiE/LMv12DLjVxdbcXfNFzb7ly8LjazW5OQdiubFPD81z3ihzpFRvasuZPq1YwMlZEeCYUSbK+EOOjg4OZxyOrkh/FfEEucjoUVEEeO5UHj7xoEo4JfAPTERKLOUFAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT INc596143d3b3fa2100a6df5d355e45aa3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Check user manager Approval">3edf4282db38c1502a513423e29619b1</action_type>
+        <action_type_parent display_value="Check user manager Approval">89ad8e42dbf4c1502a513423e2961922</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>3edf4282db38c1502a513423e29619b1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c596143d3b3fa2100a6df5d355e45aa3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>ad0f9025-b212-45ff-a366-7b729ef19a14</ui_id>
+        <values>H4sIAAAAAAAA/+1TyW7bMBD9lYBnSbAWy5JvQYIAAdoGqJtcgkAYkUObALWEopyohv+9oyWOkQVI0Nzaox6HnLfo3e4YcKuq8rJsLJQcV11zKdiS5UksFwsZ+3keJXN/JgLB4wj9eBblPE8S5jDVz8194QMkIHLJuT+fBTD3wygIMUhjP80jmiuhQJqEujbVFg0hW9BtD+12KzRbxfHkDCzoap35nsH7FhubKYvF0weKTFbGK6CENZr9np4Qqqk1dDfTS4TwjdLCYMmWt3cOq8HQWkvrlrsXRx/lrSFHTaOnz8RfS7Fd3SMGJdICjhP0bbr78wivjOjp+A7DR4ulQOIhQTfoMFImwFamY0trWgIMgrgqdXeY2KjSjjoLeGzUb1oaBs7R3iVruiZrm4HVAc4mn+j4ejyS52T1irZw25qDdRWF0Iz2CJTQant2jI0DV3X/p4xXLOT6xVJe6bYof4wWscNDRxHRYCaw7rX3aiZpcrWpHg5GXahysGk61BUHfTSKYPjmQqHuQxzicBhYa1Te2p7tjrXq1+tMRvCtVFBjQWyygkJV5Trrk1UDAxJUeGtNH57U1QMxb9S69Ma+eJQXeBeEnw/wDRjVW/KdnhncaNV1qejvHdqU5FGapGngJpCkbhTHkZvCLHFnPEohDedSQsT2Tu/mmYameTaRRGT3bW/BaOlkXjbm0F/hRtX2lEhtcfJp7/xtq8NU+PhuOxbJcxUqIkT1zLvP1Ppw6Uuq/AGyT1UeF58MbN8Q8PkyB//L/M+VGUWQLPx54saLMHIj6YduzsPUTaQvRRTm8UKILyzz3R/Ik60SpAcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT IN5596143d3b3fa2100a6df5d355e45aab,8596143d3b3fa2100a6df5d355e45a9c,8d96143d3b3fa2100a6df5d355e45aa4,9d96143d3b3fa2100a6df5d355e45ac3,b6202c313bffa2100a6df5d355e45a42,d196143d3b3fa2100a6df5d355e45aaf"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2Y227bOBCGX8XQteWSEqlD7ooECQJsWiCH3nQLYXhyhKUlR4e0XiPvvpQl2bJiu3brZI3F3plDUvxnON9o5K9zKy/ZpU6/Xyd5AQmX18I6syghoaN8TzDkegFGDlDsEseVTujhkCFraMXVugB7WEolMAsAUIiCwFcSuOMhwjjzqnUJTKRZWUD+V7T4PbSeQZeV7U5mzzGXg8tSq1jriUwKMyvifKph9mXnIv4Ya5HJxDr7+m1oTSEzTy5kZp3Ne1P7ytTApDZL743Owada5wbpxWxamfIii5NxM/6j2XrXGtNMVFLw0JI/CpkIaTQo0LkcWhNIBBRpNrPOiqw0hkyC+Jzo2XLFY2wcPLOsau2PPP7bHBcghKqVShq3uKxnl8OoCVhtVhdQgFFS8qLMmqX8MTURzOuACKmg1MV511Yv+Dwt4jSptxTAdLs71eUk+VTHwlo+oL0fYylzI0JOK08r7Y0j6u4x/X7bqryMk0VQmkmdctDLERQmdKwsKj1zq4zve1GuLa/iLLWs0iGawHRqLNE0S5/jxSlG9GQ01mYwUia3jbo8Hicj4JWHI3MDMKpy/mJh/gJZXLl7Yx5jNlfHPSTxU1mjQHzfcQLB7AAzYhNJfDvkrmNDAEpiHDhEgvUytPJZfq4hz1eBMjcUPZWVm3XYmgBFdYyrLTyLp8VHI+pZNrF4Gf4ekDzclelBuMrqLC4mUSa5SdYOkvN5y9u5CZJOxxEeZdLEIi+iuJCTl5fXhB6M4x4iWxxvr+9vBretyo3SGyRXeKxTeduxN2A6xwLTddaxzLmR9bQI1BZCb+tYSjG4rhcdmdd1Be+ArrqTkPHHy1jq6mqTcsIWDG1BuntL61R37+ldwA4ZF4GHhO0z4tqE4MAGB/s2p8oNpKKUq+B0wCZ0FzOhu6LDOGvCBTriDcHV+6uDeAP24L4292DuzR4G9h4iW7A/Nio/9A78iRMN7DUAPdLPW2ODuftWmP/q23f+yvvOtXRMbf9Q5Uy7oxemLZfZFriXTYXjfY/v1Sj3oKaio6aZuVhP086Ct+o+ljm2XqeWWfYuRYqSkHBFwVYgqU0UlzYzr08bIUYkQsINMTqhIrXzxQ54xbequ3mZReMsLaedlHIp8jChGDPuesT4j4OQOOAxXj3Doa9L1tX99cAe3Mg8h7G5iMGfJUKON7hJWazloOln8sOL2c+daem4bL0ZXDXebHXz8G6F7C5jjeWX2pVZHhl6VuI2VbXWo2M3Kv2z/4Vepf6kO/1OhVKfIp+b/oRSYYoA9W2QSNp+4CKKfcEB89MpAkjs4ob5m+ioMqFTA47wjbGHitf0PtQytsk7nF365uxuobbx5I2g/R/XXbgqJoiPAOwAUc8mglE7UCG2JTCFAxoKcNnp4Ip3/jfGO/+DLSp1H9X29dB/J7dV/SBo99DSQrs44MM6sGsCD/lS8E73S+Gq1x61401N+sP61TTDPb8JjnvQb3X/y5za2Pq3s//pvt/FvhMIYiqHTx2bmJphg2u+AEIPeT4YiqUIj1hDvv0Dm+qMUwgYAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5596143d3b3fa2100a6df5d355e45aab</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>d5c4fe20-8227-4277-981b-71d24d5e395e</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <subflow display_value="Taiwan Local SBU Approver">baa763d01b7b5d10d2f12025604bcba2</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/82Tb0/bMBDGvwry67RKQpo0fYdASEjbkMbgDUKR/5xbS44THKfQVf3uOychLYxNoDFtfRH1Lmffc8/ld7slTcvOdfVwYRpHDYcLQRYkpXwezZI8YklMxSykkMEx/oRIGGezlARE+bqER8lcpknEJMtFFIpYRnEYz9Kwq8uwztASsLJtwGK0prr14XZ7BXatOBydUkd1tSyiqYX7FhpXKAflUwCikJXd7fCoUE2t6eZmuAEzfKW0sGDI4vYuIDW12Mphm8X2xau3atWUgcbS617sc+luU/vIggS8mMOQ+jSc+XqQr6zwMqKAwKMDIwD7S6obCEhJjaCushuycLbFhAUqLo3ejBUrZVw/X0kfG/Udmx7HwUHfBWk2TTGoGtPF4M9evjxDa6+wC3etHS2r0PSmt0WApK12p4e5vuCydqoy/RFHmX7RlFe6Lc2X3h4yXnSwGiwsBNR+dj/NMJq8WlUPo1HnynQ2DS91xak+KAVq+epcgfbL61YREOqcVax1Xu2WtOrbzzvpk69tBTSUqKYoaV0rsyxqW61VpwAHKqdLjcFUIgqovFFLM6XcuzDFfdGpR+SsS99Qq7wln/Gazo1WXRuFX2tHTs5imUmZT5IwE/hg+SRP8V88T7IIo1yKiOwC7+appk2zNxGHKO5bb0Fv6WBe0e/BH+FW1e4ERa1h8GkX/Bm/4W+ZyMI9BHsePZ7vIPlD2H2DTj1u/IXQXw3wfp7jv8YzL1Dek7DXkB6nOrroiz4a7mcK/gHfbck6mP5/wrMsl2k4n00o8GySpAmb5PPseILkxxDP8fNM0w8k/O4HkkAdp6MHAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8596143d3b3fa2100a6df5d355e45a9c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>4dc1dcad-1cb4-4566-8567-6205fb0b8774</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2Y227bOBCGX8XQteWSEqlD7ooEKQJsWsBJelMUwogHW1hZUnRI6zXy7juyJJ9iu3bqpMZirxINh+LP4XzDkb/NjKIKr+P0x01SlJAIdSONC8MXzLe068iQ2I5HiQWc2syyleU71Pd9o29EtZ9HHaqUljT0AIhPPM/VCoTlEBaK0CHol8BEoWcJxd/B/P++8QRxVdseCpX3biGBEf79mGV5iiM4LqMii2H69RduYhzFMleJcfHte9/IIMe3lyo3LmYbQ4dKjSFUMbreo9be50brFvnlNKtNRZlHyah9/qudetcZ01zWUmjfUD9LlUiFGjTEheobE0gklGk+NS7KvEJDrkB+SeLpwmMcJSW+zKh9fxbRP7icRwipPbXCbQnVjC4egzZkjVlfQQmopBJllbeuYpxGQhVNQKTSUMXl5aqtcfiSlVGaNFNKCONudhpXk+RzEwtj8YLuhNBSFShCZfVOa+3tRvTdOP0x7FReR8k8KO1gnAo8x+4JSgxdWJW1nplRRfcbUW4sL+KsYjXBFYMJZBlagjo7ovkqKHoyGMX4MNCY36iuiEbJAES9wwGeAAzqvL+am79CHtXbvcXX4OR6uYckeqwaHJjrWpYnQ9OjITOZYq7pC9sywQOtKPUspsB47hvFtLiMoSiWgcITCh6reptN2NoABU2M6ykij7LyI4p6Um0snvu/B6Xw92W65y+zOo/KSZArgcm6guVsdqfyJ0yG3iUGKU5HAR3kCmNRlEFUqsnz80tGj8bxAJEdjsOb+9vesFO5VXqL5BKPdSqHK/YWTOtUYNrWOpaFQFmP80DtIHTYxFLJ3k3jdGJe1xW8A7r6TkEuxteRiuujTapJOGdoB9Krp7RO9eo5vQvYfiik5xBpuiGzTcaoZ4JFXVNwbXtKcy60dz5gM76PGd9e0gHtLRmIluD6/lpBfPdl++r79QBxHdDdGh/a+tK7b9T9QnwLeZP4G4RfdsYWb/ut8H7trTt7sfvtx9H1DXWudDM2wtTN2jB3he15W8F43+U3apN9VDOxmpvNyNXOFH2rrmORY+v1aZFl71KcOPOZ0BxMDYqbTAtlhnhtmoSETBEibZ+SMypOey90oEu+dRXrKI5VHozytMpWUuoEfcUBMrq8vu509D61OnYKPL6/YPsLUGt5VYMxLQLM+6W4bfWo29GpW4vNtf9Ad9F8hJ1/b8G5y4krsKPgXCK+3DVBEWW6nk04daUAKs4HXyL3cRO62+ioM2HtuwEk0T6xuBla1DIZ19oE23Gwu3ItX2nqA2WDpzZqJ/mMOED2S9wfGt279nM87PzNYd+BebuTN6L8f7738a1DyVwCYHqEOyaTITc97VNTQaipx30Jdng+fNO9P3+JlZ+65qV9k+020bb8Mnc0sgco6ZCd32If1nFdk3fMJ4Fzvp8Enzb6oO55Wzf+sPVgDmz+T7vQb7X53dLbe/xu9D/d4NvUtTzJsG64HK9LrBh4XWKr7zvEcQEZVtI/YQX5/i+3q+0V7RcAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8d96143d3b3fa2100a6df5d355e45aa4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>df854ef6-973d-433a-943b-ebad1ca6dc38</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>22</order>
+        <parent_ui_id>a28cd51e-c15f-4849-922f-7bf2b696ed08</parent_ui_id>
+        <subflow display_value="Error Handler">acffd3261b7c8d10d2f12025604bcbb8</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/72U207jMBCGXwX5OoniNE3S3q1gkSoti7Rl9wahyLHHrSXngO0UuhXvvpMDpRwqsQJx6fHY/ucb/3O9I7YtznV9t6isYxWHhSBzwmeJLFKZ0KKIsykNRSR4EgNNwrjgBQXiEdXlQSalmESYl/JMdHmSRmE0HfKKAvMqVgJmGuVKXG2YbrvlbrcEs1EcTk6ZY7pe5TQwcNuCdblyUD48YLJQttFs+2c8gxG+VloYqMj8+sYjDTN4uQND5rsXW+9Vp1kBGlN/La4uXol126ZfgQS8mMMY+vF45iBeG9HJoB6BeweVAHxfMm3BIyWrBHO12e4jBpi4rPRTYK0qNxRYsnur/uKrk8g7eHhOLM+RT8+GHOzkI6NeTo8PxMliSJJniHbpTMtda/YAa4RuB0gCJGu1Oz2MDQmXjVN1NRxxrNCvFfBat2X1c+BF9ncd9Kq1qA6aDkZX3ViqXK7ruz25c1X13MZNXXOmD1KBGb4+V6C7blZtWWCuR5hzRhWt6yTvSKuuXrdpCL7VKNBQop68ZE2jqlXemHqjeg1YUhmsNC4CiX5A7VatqoDxDkWALWRB55OzPvyHGdVxucBrelGt+l0pbEBvnyiKRZLEEx8gTvxYTjO/SEPqT9BKNMqESNFCDx6xW3uqmbVPGLGI/LbtIAxQR3z50IzuCDeqcd9Q1AZGUg/ex0w84VLS9JhN0gMTgzG1yUuwlq3gmZtZlHExpeBzOpV+nMUzfxZF0k8LGRXJLAERZkGeozrX2jwPxjvesvnHLvu/CfGO0h8nxPeu9pOLfe1HkIwzw+IXrVYvBsbyMThOi+jTpkUWhuHzeXFkSHz+WPiaWXDE83vMzw2/B/0lbp+m+H9oOvNpEuN3pRn42WwCfiwYIIppSGf0E91+8w+2v1YEtAcAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9d96143d3b3fa2100a6df5d355e45ac3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>c7ba1907-6078-46c0-858f-302fb0071ac4</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>748894c4-ca7b-46c0-a7a1-271d6c44a91e</parent_ui_id>
+        <subflow display_value="Order Guide Approval Skipping">577858713b7fa2100a6df5d355e45a27</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2V207jMBCGX6XydVPl2KS9QyAkpAUkCtwgFNmx3VrrHLAdoFv13XfcJD1QtoBUuNqbpv49tv+Z8Sc/LJCgaIxGPE6iJPYCEnPse66Lh5RHNIgiFkY4iFAfFThnEGmw/p2u/vfRM5a11e40U71LXOApfE+qSpUwA/NU6Eri+f0HYdlMSKpYgcYPj31UYQW7G6bQePFm6rNWJSZMQugteO1dNV7fsW/mlZW0UaKYtuNf7dJJJ5aKWiteH7FXwwrKwAPHUrM+ynFBsSnVfK0ohul1ITfCTBQGdkM2+FWLP3Be4rqujeQM8spYM7sepm3NGpmfYYPBSp2ZWrWh2awUGdNNRSjjuJbmdFtrAq4rI8qiWWIwkd3qUtZ5cdUUA6036FoESq3BBKtsqtZ7mwifzMqXm87luShWVWknZZlBI7sRNlA7UhvrZ4FqcfumzI2yV2gmWQ4npjmuKlBSez3E6hQwnQ+mEgYDLssXcKfFtBjgzGY4gBbgwTnoZyv5Hith072EbWCxPe6uEE81u7CXJwgpDcgQO9wPAyeMeOKMKOGOjxPMSMLjUeKjZR/puT6VWOtNoaBD6VNt02zK1hYobWpsl2RKVOYETD2zthbLfodXfOjOhu7mfioGVrXZgmuxmDD1DB3tnUKmspym3qCNSoVheTdYLveJ+zpcHxvt4LpZO92z3oK1ueO7bN1s6S1e/tHwCvxduHSWboy9h9kmjyPTtnPyD3DHJwyrbHYumLStLOqcrAD4B4/b3dlFcrs/P0JlEkecJJ7ruCTKnNAjgTPyhwx+XJ9H3CUjQr6ByujgSxJtPXpKmPwLSB4FxU+4W6N4cXu5Z/brEAbfDOGqNocpZLR30QR9C4ydg/80HqAx8xJ4IT3qBDGLnZBkvjMKvaHjjVjg+UEUDuNj0vj4FwFh+FaECgAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 19:35:21</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b6202c313bffa2100a6df5d355e45a42</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>a8e05b0c-4581-435d-98e6-3bac265e46c0</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2Y227bOBCGX8XQteWSEqlD7ooECQJsGiBJe9MtBB6GjrC05OiQ1mvk3ZeyJFtWbNdunayx2DtzSIr/DPkNh/46t/KSX+r0+3WSFywRcC2tM8sJSOgo35McuV6AkcModonjghN6OOShNbTialyAPQygJOYBYyhEQeArYMLxEOGCe8iMS9gEzMiC5X9Fi99D65npsrLdQ/YcCxhcllrFWk8gKQb24Fapyuh6dJBDUU7NBBnnU81mXw6dJx5jLTNIrLOv34bWlGVm/QIy62ze69rXGc04aDP0wXgz+FR7s8HBYjatTHmRxcm4af/RTL1vjWkmKyl4aMGPAhIJRoNiOoehNWGJZEWazayzIiuNIQMmbxM9W454jJPCfMyqxv7I47/NcgFCqBqpwLgloO5dNqMmhrVZXbCCGSWlKMqsGSoeUxO/vA6IBMVKXZx3bfWA22kRp0k9pWBct7NTXU6ST3UsrOUH2i0zljI3ImBaeVppbxxR94/p97tW5WWcLILSdOpUML1sscKEjpdFpWdulfFDL8q15VWcQUN1QqIJm06NJZpm6XO8WMWInozG2jRGyhBg1OXxOBkxUXk4MjvARhUZFwvzF5bFlbs35jNmcrXc5yR+KmtgiO87TiC5HWBObALEt0PhOjYLmAKMA4cAs16GVj7LzzXL81WgzA5FT2XlZh22JkBRHeNqisjiafHRiHqGJhYvw9/DVoS7TnoQrk51FheTKANhDmsH3Pm8RfDcBEmn4wiPMjCxyIsoLmDy8vIa2oNx3ENki+Pd9cPN4K5VuVF6g+QKj3Uq7zr2BkznWGC6zjqWuTCynhaB2kLoXR1LkIPretCReV1X8A7oqntgmXi8jEFXW5uUE75gaAvS3V1ap7q7T+8CdsiFDDwkbZ8T1yYEBzZzsG8LqtwAFKVCBacDNqG7mAndFR3GWRMupiPREFzdXx3EG7AHD7W5B3Ov9zCw9xDZgv2xUfmht+BPnGhgrwHokX7eGhvM3bfC/Fdv3/kr7zvb0jG19UN1ZtoZvTBt2cw2wb1sShzvu3wvR7kHFRUdNU3Pxfox7Qx4q+pjecbW89TylL1LkqIkJEJRZisG1CZKgM3N9WkjxAkgJN0QoxNKUjsvdoZXfKu6wIcsGmfpoqJvj5RLkYcJxZgL1yPGfxyExGEeF9U3HPo6ZV09XJtHwg3kORubjRj8WSLkeIOblMcaBk09kx+ezH7uTEvHZevN4KrxZqubh1crZHcaayy/VK7M8sjQsxK3Kau1Hh27UOmv/S/UKvWT7vQrFUp9inxh6hNKpUkC1LcZILD9wEUU+1IwLE4nCSC5ixvub6KjOgmdHHCEN8YeKl7T+7mWsU3e4ezSN2d3C7WNJ28E7f+47sJVcUl8xJgdIOrZRHJqByrENjCucEBDyVx+Orjinf+Nic7/YItM3Ue1vR76d3Kb1Q+Cdg8tLbSLBT6sA7sm8JCXgne6L4WrXnnUtjcV6Z/Xt6Zp7vkmOO5Cv1X9L8/UxtK/7f1P1/0u9p1AEpM5fOrYxOQMm7nmBRB6yPOZoRhkeMQc8u0faJWD9C4YAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d196143d3b3fa2100a6df5d355e45aaf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>3a07aa39-0fab-43f9-90e1-9af37382e949</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=492347541b08ec503d09a82fbd4bcbbe^sys_idNOT IN0d96143d3b3fa2100a6df5d355e45aaa,1996143d3b3fa2100a6df5d355e45ab2,1d96143d3b3fa2100a6df5d355e45abc,4196143d3b3fa2100a6df5d355e45a8d,4596143d3b3fa2100a6df5d355e45a96,4596143d3b3fa2100a6df5d355e45a9b,4596143d3b3fa2100a6df5d355e45aa2,4996143d3b3fa2100a6df5d355e45a9f,4d96143d3b3fa2100a6df5d355e45a92,5196143d3b3fa2100a6df5d355e45ab5,5596143d3b3fa2100a6df5d355e45abf,9996143d3b3fa2100a6df5d355e45aae,9996143d3b3fa2100a6df5d355e45ab7,9d96143d3b3fa2100a6df5d355e45ac2,c196143d3b3fa2100a6df5d355e45aa8,d196143d3b3fa2100a6df5d355e45aba"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">66c815491b42ad50ae7e3333dd4bcbb3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>537774f5-6705-4fab-9cdb-bb25c52a5cd1</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0d96143d3b3fa2100a6df5d355e45aaa</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>15d5aece-f9d1-49ec-a748-386ded25e948</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">76c815491b42ad50ae7e3333dd4bcbd6</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>15</order>
+        <outputs_assigned/>
+        <parent_ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>1996143d3b3fa2100a6df5d355e45ab2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>9bc82cc0-e73a-4d50-968d-ec12a40e0306</ui_id>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Gf08pJ2kJ4Q0VIk9iQBuJlQ9GNY1Nrjp35o9BV/e+7TtKCGBND8Li3+tzre8858VG3xATfBe+uzalz8k6Tk2+3KZE6Yvh7SzS0nJwQZnQjvTS66oGUrEGFWLjidi0ZT86DElKplmufXAoRoWIxTxz3oUukS5bKON4kS9N2ivs4oZGuU7C5efcgtpKqsXzk3oFFhp5bcrJ9VpIN7hEURFayjBX5osgpzY9nWb0o6ixvCuBQ4EAFNVfYutyLTi56JP2rG37TRdx5K/XdeL4Yp1ztQWObyCqjKeEPnuuGIx8ByvGUtKAb8MZuDojl0Fxq9QispPY4jsTmByd/4cJ8Po+NgqNExofi4ViNBg+wOAMPSCUwH+zYylYG7XWDOQ0XEJRfPsWGhssuSh2ueKjV/rZRodVfBkfIYcD+eyISHJLgXVQaqY86xNXK3H/dszyXundlLCrDQB1O4NG7OvjIZ0u44vFVVC10HTpaddasZX8ZubTTO4WHqVDmHpfGtzwFFolP0ViYniN+1sM3YGVU8RnH4OWBZg1Osqp/9zgObeJklxK3cUsFzj2KRHernyFSHCSP4qrBn3iFWdn5U9y85qOOXfpnjJ4kaLstgB4BFOWECqgns0KUk5LybFKCKI6K45yXs3LqQl314obE7nbfA6VF82quPnr829JWwlzMMzp/OW2zxUtpeyFnb4xY/krE4vf9x4RRSv9H7N0Rk64agjFq65d/YMJuY5yGnQevmXRI7Tpin/b/Z7Gwwccl2VPo3tgfUdQjtvsNwsSLuRkHAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">36c815491b42ad50ae7e3333dd4bcbf6</block>
+        <comment/>
+        <connected_to>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>19</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>1d96143d3b3fa2100a6df5d355e45abc</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>ca79f8a0-40b1-48f8-9797-8ea33a0366a8</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">12c815491b42ad50ae7e3333dd4bcb2d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Try">07223332de022010ec58424b73829721</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4196143d3b3fa2100a6df5d355e45a8d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:21</sys_updated_on>
+        <ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1ac815491b42ad50ae7e3333dd4bcb3f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4596143d3b3fa2100a6df5d355e45a96</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>748894c4-ca7b-46c0-a7a1-271d6c44a91e</ui_id>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5WfoyhfbdO+TKiICYmBNhAvG4sc+7q15sTBdgpd1f/OdZIWNEAbYi+T9laf+3XO6e3tlujWNa2zV/rIWrmsyfzrTUBk7TH8vCU1rYDMCdM1l07quuiAgKypan3g1I4uDAcz+thKDh8wwqVtFN1cv5rAVlJxA8Oshhrs6MCQ+faXkORYLyIq4hmLWZpM0iSKkjyLy0laxglPKdAUGypagsLUxZ7k6KxDglfZu03jceuMrJfD+2zocrkHtadN5nEUELh3UHNAPoIqCwGpaM2p02ZzQAxQflGrR2Ala4ftiE++t/InDkzGY58oACUy6IOHZzEY18PimDqKVFrmWjOkspWWDGxvDgdBW+UWT7E+4aLxUvsSR0u1r9aqrerz3hFyaLD/nhBpLZKAxiv11Acd4nKl777sWZ7IunNlCCrNqDq8qEPvytZ5PlsCCipsVFS0adDRojF6Lbti5FKFS4WPUCh9h0P97oWUeeIhGkvDE8SPO/iaGulVfMI2WNzTLKmVrOj2FNuhTUB2AbEbu1DU2keR6G5x23qKveRBXNH740uYkY07wslrGHTsgudr/2Tjt9tLMGv0ebRAokovizg0cNuCdYV0UIXd3hRLv+4hMiok3+2+tVGU8uksLlmWCl4KyFgc5SlMU4iydDabxLOcfT///J7ukIDIII9LntOMRyJOp3mWTznLSlbm9Plv81+W8rYrMqNjMY6j8ctXJJu8dEVeuB9vPB3Jb06H39s/vBxRFP0/He8+HdIW/Q9+0NYN/4uX48afiX7mwWsmLVK78tjp/n/VBza4XJI9he60+eFFPWK7B0UAFhihBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9ac815491b42ad50ae7e3333dd4bcb47</block>
+        <comment/>
+        <connected_to>748894c4-ca7b-46c0-a7a1-271d6c44a91e</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4596143d3b3fa2100a6df5d355e45a9b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a6c815491b42ad50ae7e3333dd4bcb9a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>e973ff9f-7656-487c-bf5d-1913fd7f295f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4596143d3b3fa2100a6df5d355e45aa2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>550031c1-ef80-45a6-b950-f3c6c35e393e</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2ec815491b42ad50ae7e3333dd4bcb95</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4996143d3b3fa2100a6df5d355e45a9f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>e973ff9f-7656-487c-bf5d-1913fd7f295f</ui_id>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnWdDbjm+BgwAB0gZoglzaQFiRlE2UIlWRsuMa/vcuJVk2Ehdt0Bx7E4fa3ZnRDrQjurV1a82jvjJGLBWZf332iFAOw+cdUVBxMidUKyas0CrvAI+sQbbuAh+ZMLWE7dMRoSshWcOHbjU0WGN5Q+a7V1eCYUEZQBle0pDGURZHQRDNkrDI4iKMWAwcYmwooeASX10caFzcdYj3W352Wzvc2Eao5XC+G7o8HEDdMMcqDDzCXyxXjCOfEqThHqlAMbC62Y5Iw4HdK3kEVkLZXnAFL0b8xIFRmroXS44S6eDGeMwHp3q4vAYLSKWltm1G47Sg3PTmMF5CK+3iFOtfuK+d1L7EQiEP1Vq2lfrcO0LGBicfpjVIgtdOqaM+6CgfVnrz5cDyRqjOleFSagpyPIFF74rWOj47wiWvsFFeQV2jo3nd6LXoipFL5S8lHvxS6g0OddvlA3XEfTQW/BvErzv4CRrhVHzCNljc0yzACJp3m4jt0CZO9h4xW7OQYMxRJLqb/2gdxV7yIC7v/XEltBG1vcLJaz7o2HtvF/tkp3e7hNGQUWCTkBbJJEmzbDJLs+kki4K0LIJiNp0mvmmLvBPXZ2i//9YGQcwWUhvOLm4VWlBL3Pu3Efn4Ae9L3CWkZRoG6fnEJdm5xJ3J2jtjFv0hZu4b/2XKgiD4H7N/jpkweR+OQVs3/ANT9uwi1c8cvabCILVHh90e/jLuYovLJegptNHNdyfqiO1/ARxAvjuvBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eb86903d3b3fa2100a6df5d355e45a2a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4d96143d3b3fa2100a6df5d355e45a92</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>65c4446a-dd1e-4d15-aad0-e6bc103d8076</ui_id>
+        <values>H4sIAAAAAAAA/+1Z227bOBD9FUHPXq8oWVLstyLZAAW620Vs5KUoBIoa2URpSaWopN4g/74kRV1sy27cOoULBDCQcEgNz8ycMyLtJzuvRFGJcpG/K0u6zOzZp88jm2bKJv9/sjO8BntmJxXHguZZJDYF2CP7AbNK2eFbwSihImoWyLmElgXDm3uz5C+zxOotISvKEg5muwJzuYsAbs+edqZoIj1MpqHnX6FJ6Dke8hwnDhAEwSQM4jTA4ZUvHTIcA5NLb8we1qLGeQC+/jOTe+WUNOMPxsV1Y8x5oiAhxxnJOAVkCUg0KWYljOw1zhIscr5pLRxw8jFjnWFFMyH92Wrxt5L+J3ecOGpdCjI+AvVcO4xM3mpzeoMFngteEVFxs7SGW9elCXgou8eKY4JynkedjztgcvoBhnxwMzfgA/V9/AucQCbwctBL0c4O+HGfZaETSHHFxPX5QkRnCNE9U4ieCrEu38dCT81sT/EOx6wpbs6qdfZPzVe7Tcj9MaHVS26+r7eqlKigUBRWnDQETeer/PGu4d8tzTRWM8lyglk7wkJwGldClebJBgZr6Sha46Kg2TIqeP5A9cMyjPV4yeRgnLL8UW6qusoYEwVkLBWDx7fSfqPN95hTlYC/pRv58PPILjflNcNl2aVByiP6WikkdVJMDJFOoX6EcFqId0RV0MBVRTPC71VF0DXwSLe2SAIBNe7Vb79xndyn4hQlAQpQHHqBK/uUNyEBgWAKgBCeuk6vT/W4pHFZGpelcFkG2IsjMM1MZ13bo95E09VkO4E/F7X9FRqb9nWOzjbUCva1c5J0fhf+SxaVUU1nE5ve/FV0UVOp49Z5hXDleJ7nTInvha0QkgQgTcMYuYAGhdBRfgCc4bgkHix1qvrcft9a35j9xmxNnoEXNJqGzh8Okh/LcWbq4+9T3bfmQPIsKU/mPKRo4pNDh9QYBg6pu4zvgd7u6dv2D/tumuPKBR5V32j/C2m/d5SNcglEFb8nBJwKDW6H+o35NNonBE+Q4x+gvRv0aL/QBx2+exK3ehBfHswpNzjvAmXRXSuavO+WZ+imFkOa8/7LujW0l57jd6nvbIZO2sz96VtNS8XBm0wzuyN2mdJL1HqDkGyiYzfL3jLD4Y6IpzeG7S82frhLvM59CKWunxzsDaF3pDfs34NeAP1HL0KTC+wPv+S1+ZNKGn67jd4UJtOygqRiZ9ZTGvu+PGQe0FPgbh8xZeYtsQIrzZlMqRr1UB1CaxLWMXhbPHc9uxGPf0bxeO62eMg664MbEtK8m74AQZ1+Dk3ngDlZ3VJgqsS6Lr/b122fFctr322mCS0lhIWyvW9+TVATGxkhJX3TY86/KPCd7fl/eOEJ0pcYAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fec815491b42ad50ae7e3333dd4bcbdb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>9bc82cc0-e73a-4d50-968d-ec12a40e0306</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5196143d3b3fa2100a6df5d355e45ab5</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>1362bc7e-4d92-446e-90d0-d4afee558659</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7ec815491b42ad50ae7e3333dd4bcbfa</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>20</order>
+        <outputs_assigned/>
+        <parent_ui_id>ca79f8a0-40b1-48f8-9797-8ea33a0366a8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5596143d3b3fa2100a6df5d355e45abf</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>ea8d8faa-3aa4-41fd-9aeb-248f270cc12a</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6ac815491b42ad50ae7e3333dd4bcbc4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <parent_ui_id>ddda8c97-322e-40f6-81b1-43a10399e2a9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9996143d3b3fa2100a6df5d355e45aae</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</ui_id>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FYNn2dDDih+3wIGBAmkD1EEubSBQ5MomSpEqH3Zcw//epSQ7QZsiNZpjb+Ysd3dmxIEPRHvXeGfv9bW1Yq3I/MtjRIQKGP4+EEVrIHPCtOLCCa2KFojIlkofCiswW8FgsPSyElLWoNxA2MFCagt8sNB1I8GFBi5sI+n+4dI+thGSG+iZNdTgfgeGzA+/lATHsVVMq2TGEpalV1kax+l0nJRXWZmkPKNAMxwoaQkSry5Okga3LRL9UavbNwG3zgi17s+3/ZTVCdSGB1ZJHBF4cqA4IJ+KSgsRqani1GmzPyMGKL9T8hnYCOVwHAmXn6z4gQvTPA8XK0CJDLri+Vj0fnZwdUMdRSqeOW/6q2yj0WDbmcOhol66xUusu3DXBKldi6OlPHVr6Wv1qXOEnAecPh8i3iIJaILSQL3XUa02evf5xHIpVOtKX5SaUXk+UYfeld4FPgcCEsIjKGraNOho0Ri9FW0zcqlHa4mHUSX1DpeGlzqiLBAfobF0tET8poUfqBFBxUccg80dzZJawYr2VeM4tAnIMSJ2bxeSWvssEt0tvvtAsZPciys6f0ILM6Jx17h5C72OY/R7SF7k43DgORtXkMbDaZpOhuN0MhnOpkk5nCQ8HfMcslkOI+vLohXX5fF4/OrjOONvxui9x1+WthnNqzyJ89fTNr56LW2v5OzCiKVvRCx8379MWBzH/yP2zxETtuiC0Wtrl79jwh5DnLqdZ6+ZsEjtPmAfTv9WobDHxyXYS2inzbcg6hk7/gRhDVw19wYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b2c815491b42ad50ae7e3333dd4bcbed</block>
+        <comment/>
+        <connected_to>9bc82cc0-e73a-4d50-968d-ec12a40e0306</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>17</order>
+        <outputs_assigned/>
+        <parent_ui_id>1896b6a7-9116-4b9a-bd69-5baa9600a0d0</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9996143d3b3fa2100a6df5d355e45ab7</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>aba95baa-7e89-4b9a-b97b-6be7f5574861</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bac855491b42ad50ae7e3333dd4bcb00</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>21</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9d96143d3b3fa2100a6df5d355e45ac2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>a28cd51e-c15f-4849-922f-7bf2b696ed08</ui_id>
+        <values>H4sIAAAAAAAA/+1ZbW/aSBD+KycrHwlnByiEbxE5pJyaIB20X47IWu8usO2ydr1rkjTiv3f2xYuNaU/lqC46ISHLntmXmWeeefDCa5AWKiuUnKU3UrKlCIZ/P7YCJrQN7l8DgdY0GAZxLBVShYzjoBVsEC+08XUebGguWSrmwXAeRO1wHrTmAU7XGafPk+QTxWqKV3SNwA+Dxzx9uqV6G5oPx7c3o9nd5GE6u5l9mNoBOCXULHUnFF3S3C1HaPtiwSgn8QJhqqQdPGV6m3uUjbXRTHudz+dBwWYvGX2PEsr141BfyvXmekW45BSROBX8xY9QeUG9e8WEMh5RcN7aLepHs731CF2ggqvYIONHeTfCCkCKaZ6neWwRP7wxr0U90nCUrjUSBKk034W8QFzu/GlObEDGF1XmPceciqVaeWc31NctfADeNZUSLS3sU5UzsTSoO/O/Bd6teCrcZX25Jux+4pGQ3zs0jkP96seohx53DfwPuqF9oSDro0G3nedjwWlsltOt7Mfstd+pCpTWt/6Hvqhjf2NK9tvUCE0zotjpSrzboxngCbsk9M6CfRDsS0HviHcOaIcmneveJb6+Di+7qE8ukwFBl+EgQhHCKOnTpFpsSXOGOPuKdIrjNF8jW8M/p5OHpmjW1BDuLvCmvDGzPqENanMklu1Kx15sjM9tuGvrI+Zvt6DyhMmMo5ePZ7E/i/1Z7M9ifxb7/7HY4xXjJKei+s6vQwJXhnJ4VjSHRQMjEIaVwE5tqFASpjjphVkHWhL8unwgRP4E0fyaAYvEOcuUJsgGLKakpRF23LaMIOcC8fdMfLZTKuHD8aVgt3ZRHRoMYD4q0xq8ESwjdpnSM7KZ13FQhxZrJm5IFwyjVkCfFRWEEp+D56u3aL5PgO7BUCPTMi1nQwGOSvYVNuyGetiCQnbYAeQfYweeNS9ukUJQ4wKrIqclMCnDVFpc7MMk05WxboUSXo5MebEWDzZlXRfbzZW6OMtto2CFhEhoppPV4bvcFtNV+vRXGeqYCYOLc/IUI+6fkAJmJoXSgeoCyxc54kjKXTSQcvyl0FNsJG6z2CayPUiabctT2TXIT7LZ9ssbI7Msg6px2Ye6T+V7n3kDCnVgwUbqjs5Xp6NzeCb0sYR+3ONvTbXP0nyW5rfI5LPMnmX2rZLz0VUyXPSvUA9d9ZKocxVGYfIuoghuOv1BhPvd60ql/9DsdOeWXblrv4+7itujy17FJ6WxFCNdp5+quTMcKPrglEV3VRudkAinrbdTkSrQdV3xUFfPxGCvn4bBTzlda1KsUZZBO8ZZnm6YiUKf1NpLDg/tBZzgIXp9hG9boWpDiVB7d7L/iODYl5hzewaTf8V7LBV6A1L5DyZqyqERzH19+957Q9kBhPTDaNDHuPOO6g7o9XqdpN8NEemGhBBc6YBdEI2oHPOTNOUUiT3qzyCu38c6o19D/xN+HZ+a/AuX9WEpLL3/vR5+97Vz47jt8cFM/xQ807a78t9C7XgBTjBcNT2l+WfdPDvb9hvrkc4idxwAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eac815491b42ad50ae7e3333dd4bcbad</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id>51d9408f-5eb3-46d0-859b-8dcb90208fa8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c196143d3b3fa2100a6df5d355e45aa8</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>537774f5-6705-4fab-9cdb-bb25c52a5cd1</ui_id>
+        <values>H4sIAAAAAAAA/+1VXW8aMRD8K8jPB7rjgAbeEFGkSEkjJWlemui0Z++BW2NfbV8IRfz3ru+ODzVUTdQ89gk8u96dGTxiw0zly8q7ezN1Ts41m3x9ipjUAaPvG6ZhiWzCuNFCeml0VgMRewZVhcIXh7ZzDRrm9DktS2uo0rnFb8g9CmoU0pUK1g9v7ecLqYTFlkkJlvZ5tGyy+a0kBY0rYiiSMU942h+l/Tjunw2SfJTmSV+kgJDSQAU5Kmqd7SR0rmok+qM2vy4D7ryVet6er9opdzvQWBFYJXHE8MWjFsR+UoByGLElaAHe2PUesQjiRqsDsJDa0zgWml+c/EkL+8NhaCyQJHJsivtj1vrYwMU5eCAqFfeVbVv5wkiOrjFHYAGV8rNjrGm4KYPU5oqHXO1uG1Ut9efGEbYfsPvZCKkckcAyKA3UWx3F3cKsbncsL6SuXWmLynBQ+xN48i6vfOCzYahwSYOyJZQlOZqFlyDry8Rl2ZsrOvQKZVa0NLzMHvBAvEfGQu+C8PMafgArg4prGkOXG5o5OMmz+hXTOLIJ2TZibu1mCpw7iCR3sx9VoNhIbsVljT/hCrey9FPa/Iytjm30OhRHedhsRHE2HGAx6o4/paI7SFPojgdp3sUcRMJhJHh61nNVntXimvxtt49VHKdipoxD0bnUZEGp6N2/DtDHL3hf4sYwLIZJPDyduMHoVOJOZO2dMev/JWbhN35jyuI4/h+zf46ZdFkTjlZbvfwDU/YUItXs3HvNpSNq9wG73P1DhcKaHpfkx9DK2O9B1AHb/gLPaRSR6wYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fac815491b42ad50ae7e3333dd4bcbf1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire- Email Request">492347541b08ec503d09a82fbd4bcbbe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>18</order>
+        <outputs_assigned/>
+        <parent_ui_id>aba95baa-7e89-4b9a-b97b-6be7f5574861</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-09-05 18:53:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d196143d3b3fa2100a6df5d355e45aba</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:35:22</sys_updated_on>
+        <ui_id>bf2c0352-bcb9-417d-99f5-992e5ad48ed6</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_492347541b08ec503d09a82fbd4bcbbe^sys_idNOT IN592387541b08ec503d09a82fbd4bcb1e,852347541b08ec503d09a82fbd4bcbd5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_492347541b08ec503d09a82fbd4bcbbe</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>592387541b08ec503d09a82fbd4bcb1e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-20 12:11:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_492347541b08ec503d09a82fbd4bcbbe</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>852347541b08ec503d09a82fbd4bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-20 12:11:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_492347541b08ec503d09a82fbd4bcbbe"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>f2a276dc1b84ec503d09a82fbd4bcbc2</sys_id>
+        <latest_snapshot>492347541b08ec503d09a82fbd4bcbbe</latest_snapshot>
+        <compiler_build>glide-xanadu-07-02-2024__patch9a-06-23-2025_07-23-2025_2226.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=f2a276dc1b84ec503d09a82fbd4bcbc2^sys_idNOT IN7923c7541b08ec503d09a82fbd4bcb12"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"7923c7541b08ec503d09a82fbd4bcb12","name":"plan","plan_signature":null}}</plan>
+        <plan_id>f2a276dc1b84ec503d09a82fbd4bcbc2</plan_id>
+        <snapshot>a15be2393bf366100a6df5d355e45a26</snapshot>
+        <sys_class_name>sys_flow_trigger_plan</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-20 12:11:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>7923c7541b08ec503d09a82fbd4bcb12</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-09-05 18:53:31</sys_updated_on>
+        <trigger display_value="">b123c7541b08ec503d09a82fbd4bcb12</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f2a276dc1b84ec503d09a82fbd4bcbc2"/>
+</record_update>

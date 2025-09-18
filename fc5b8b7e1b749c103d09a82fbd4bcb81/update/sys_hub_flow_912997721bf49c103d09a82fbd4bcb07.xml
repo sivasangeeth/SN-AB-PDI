@@ -1,0 +1,2960 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation>Assignment Group
+</annotation>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>byod_subflow</internal_name>
+        <label_cache>[{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item.assignment_group.name","label":"1.4.3➛Catalog Task Record➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item.number","label":"1.4.3➛Catalog Task Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"number"},{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item.short_description","label":"1.4.3➛Catalog Task Record➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"c405f061-178e-4353-8839-231b63880eac.table_name","label":"1.4.3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"c405f061-178e-4353-8839-231b63880eac.record","label":"1.4.3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item","label":"1.4.3➛Catalog Task Record","reference":"sc_task","reference_display":"Catalog Task","type":"reference","base_type":"reference"},{"name":"19c557ba-4544-43ce-9227-18edd24b3dc1.Count","label":"1.4.2➛Count","reference_display":"Count","type":"integer","base_type":"integer"},{"name":"19c557ba-4544-43ce-9227-18edd24b3dc1.Table","label":"1.4.2➛Catalog Task Table","reference":"sc_task","reference_display":"Catalog Task","type":"table_name","base_type":"table_name"},{"name":"19c557ba-4544-43ce-9227-18edd24b3dc1.Records","label":"1.4.2➛Catalog Task Records","reference":"sc_task","reference_display":"Catalog Task","type":"records","base_type":"records"},{"name":"be1d9133-c565-4a77-8d56-e88ab8a208c4.Table","label":"2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"be1d9133-c565-4a77-8d56-e88ab8a208c4.Record","label":"2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"c8b5ed9d-21e0-4d7f-8e48-de23034ca42d.table_name","label":"1.3.3.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"c8b5ed9d-21e0-4d7f-8e48-de23034ca42d.record","label":"1.3.3.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task.assignment_group.name","label":"1.3.1➛Catalog Task➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task.short_description","label":"1.3.1➛Catalog Task➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"e329e2a4-ee8f-44e0-8fd5-846252f689f0.table_name","label":"1.3.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"e329e2a4-ee8f-44e0-8fd5-846252f689f0.record","label":"1.3.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.assignment_group.name","label":"1.2.2➛Catalog Task➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.assignment_group","label":"1.2.2➛Catalog Task➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"assignment_group"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.short_description","label":"1.2.2➛Catalog Task➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"6811757b-9fcb-4da9-9268-b768ce7663e3.table_name","label":"1.2.3➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"6811757b-9fcb-4da9-9268-b768ce7663e3.record","label":"1.2.3➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.assignment_group.name","label":"1.1.1➛Catalog Task➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"bd5afb32-596c-47f8-bb38-08519b0292b7.table_name","label":"1.1.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"bd5afb32-596c-47f8-bb38-08519b0292b7.record","label":"1.1.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"31adf168-124a-4376-b7e8-4c94e1bf20ea.table_name","label":"1.1.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"31adf168-124a-4376-b7e8-4c94e1bf20ea.record","label":"1.1.2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"subflow.ritm.request.requested_for.location.name","label":"Input➛ritm➛Request➛Requested for➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"485fa2ff-f69e-4c27-82ce-59a883f525c8.group2","label":"2➛Group2","reference_display":"Group2","type":"string","base_type":"string"},{"name":"485fa2ff-f69e-4c27-82ce-59a883f525c8.group1","label":"2➛Group1","reference_display":"Group1","type":"string","base_type":"string"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task.state","label":"1.3.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task","label":"1.3.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.state","label":"1.2.2➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task","label":"1.2.2➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.state","label":"1.1.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task","label":"1.1.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"86cc8594-d001-4759-a83d-7d5d853939db.record","label":"2.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"86cc8594-d001-4759-a83d-7d5d853939db.table_name","label":"2.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"b8e9f7c1-2fe5-4625-8934-56ad7c17a200.Record","label":"2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"b8e9f7c1-2fe5-4625-8934-56ad7c17a200.Table","label":"2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"1aad0056-ffcf-4fb8-a6f9-1e60eb90aa86.record","label":"2.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"1aad0056-ffcf-4fb8-a6f9-1e60eb90aa86.table_name","label":"2.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"eba1371d-f6c9-4aa8-a0b5-16050de7e3d7.record","label":"2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"eba1371d-f6c9-4aa8-a0b5-16050de7e3d7.table_name","label":"2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"4c4d5a15-b38c-40ec-9f00-80aadd6a3fe5.Records","label":"2➛Catalog Task Records","reference":"sc_task","reference_display":"Catalog Task","type":"records","base_type":"records"},{"name":"4c4d5a15-b38c-40ec-9f00-80aadd6a3fe5.Table","label":"2➛Catalog Task Table","reference":"sc_task","reference_display":"Catalog Task","type":"table_name","base_type":"table_name"},{"name":"4c4d5a15-b38c-40ec-9f00-80aadd6a3fe5.Count","label":"2➛Count","reference_display":"Count","type":"integer","base_type":"integer"},{"name":"aa4b33ff-935c-4841-9a18-10499a576bb0.item","label":"2➛Catalog Task Record","reference":"sc_task","reference_display":"Catalog Task","type":"reference","base_type":"reference"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.request_item","label":"1.1.1➛Catalog Task➛Request item","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"request_item"},{"name":"0ea1f2f2-69be-4e9d-879f-2f76f5d9c596.record","label":"2.2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"0ea1f2f2-69be-4e9d-879f-2f76f5d9c596.table_name","label":"2.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"aa4b33ff-935c-4841-9a18-10499a576bb0.item.request_item.number","label":"2➛Catalog Task Record➛Request item➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"number"},{"name":"aa4b33ff-935c-4841-9a18-10499a576bb0.item.request_item","label":"2➛Catalog Task Record➛Request item","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"request_item"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.group_name","label":"1.2.1➛Group Name","type":"string","base_type":"string"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.group_sysid","label":"1.2.1➛Group sysid","type":"string","base_type":"string"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.group_email","label":"1.2.1➛Group Email","reference_display":"Group Email","type":"string","base_type":"string"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.nda_status","label":"1.2.1➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string"},{"name":"subflow.ritm","label":"Input➛ritm","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","column_name":""},{"name":"subflow.ritm.request.requested_for","label":"Input➛RITM➛Request➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_request","column_name":"requested_for"},{"name":"subflow.ritm.request.requested_for.location","label":"Input➛ritm➛Request➛Requested for➛Location","reference":"cmn_location","reference_display":"Location","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"location"},{"name":"subflow.ritm.request.requested_for.u_floor","label":"Input➛ritm➛Request➛Requested for➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.group_id","label":"1.2.1➛Group ID","reference_display":"Group ID","type":"string","base_type":"string"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.group_email","label":"1.2.1➛Group Email","reference_display":"Group Email","type":"string","base_type":"string"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.group_name","label":"1.2.1➛Group Name","type":"string","base_type":"string"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.nda_status","label":"1.2.1➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.group_name","label":"1.2.1➛Group Name","reference_display":"Group Name","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.group_sysid","label":"1.2.1➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.group_email","label":"1.2.1➛Group Email","reference_display":"Group Email","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.nda_status","label":"1.2.1➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string"},{"name":"aa5bc7be-55a1-4d90-be13-faa3277abd67.record","label":"2.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"aa5bc7be-55a1-4d90-be13-faa3277abd67.table_name","label":"2.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"2c4cd2c6-cd0c-480e-9f16-f824fb590756.record","label":"2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"2c4cd2c6-cd0c-480e-9f16-f824fb590756.table_name","label":"2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.short_description","label":"1.1.1➛Catalog Task➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.assignment_group","label":"1.1.1➛Catalog Task➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"assignment_group"},{"name":"ee350bc5-e416-4f79-9397-b28472a9ac54.total_duration","label":"1.4.1➛Total Duration","reference_display":"Total Duration","type":"glide_duration","base_type":"glide_duration"},{"name":"ee350bc5-e416-4f79-9397-b28472a9ac54.scheduled_end_date_time","label":"1.4.1➛Scheduled End date/time","reference_display":"Scheduled End date/time","type":"glide_date_time","base_type":"glide_date_time"}]</label_cache>
+        <master_snapshot>94cf9bbe1bf49c103d09a82fbd4bcbd2</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Byod Task Assignments</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 18:48:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>912997721bf49c103d09a82fbd4bcb07</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Byod Task Assignments</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_912997721bf49c103d09a82fbd4bcb07</sys_update_name>
+        <sys_updated_by>sdesai1</sys_updated_by>
+        <sys_updated_on>2022-01-08 16:30:07</sys_updated_on>
+        <type>subflow</type>
+        <version>1</version>
+    </sys_hub_flow>
+    <sys_variable_value action="delete_multiple" query="document_key=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=912997721bf49c103d09a82fbd4bcb07^sys_idNOT IN552997721bf49c103d09a82fbd4bcb08"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>912997721bf49c103d09a82fbd4bcb07</id>
+        <name>Byod Subflow</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 18:48:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>552997721bf49c103d09a82fbd4bcb08</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 18:48:43</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=552997721bf49c103d09a82fbd4bcb08"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=912997721bf49c103d09a82fbd4bcb07^sys_idNOT IN686f126d1b9d14103d09a82fbd4bcb3e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sc_req_item</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ritm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>ritm</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</model>
+        <model_id>912997721bf49c103d09a82fbd4bcb07</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_912997721bf49c103d09a82fbd4bcb07</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-09 13:55:20</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>686f126d1b9d14103d09a82fbd4bcb3e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-09 13:56:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=686f126d1b9d14103d09a82fbd4bcb3e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=912997721bf49c103d09a82fbd4bcb07^sys_idNOT IN179fd7be1bf49c103d09a82fbd4bcbc2,25707a211bd154103d09a82fbd4bcb07,87c9df03db25941083e73e043996190e,c7c9df03db25941083e73e0439961909,d79fd7be1bf49c103d09a82fbd4bcbb6,df9fd7be1bf49c103d09a82fbd4bcbe3"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Service Fulfillment2</comment>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <generation_source/>
+        <order>1.2.2</order>
+        <parent_ui_id>92d809a1-82cb-4dd3-90a7-c89e4e3bd49f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>179fd7be1bf49c103d09a82fbd4bcbc2</sys_id>
+        <sys_mod_count>312</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-06-08 14:51:53</sys_updated_on>
+        <ui_id>1245dd02-9aef-41eb-a9e1-1adffe8c88f1</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=179fd7be1bf49c103d09a82fbd4bcbc2"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:21:55</sys_created_on>
+        <sys_id>136f3e8bdb61941083e73e0439961905</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:08</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Wait">f751fd0e73141300612c273ffff6a7b2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>179fd7be1bf49c103d09a82fbd4bcbc5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>assignment_group={"display":"AB Advantage IT Team","value":"6c002121db998850ae5a24684b9619d9"}</value>
+        <variable display_value="Fields">4c29401473081300612c273ffff6a738</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>33bf9bbe1bf49c103d09a82fbd4bcb67</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-25 21:58:59</sys_updated_on>
+        <value>Support Specialist</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>539fd7be1bf49c103d09a82fbd4bcbc5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">d829401473081300612c273ffff6a751</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>7fbf9bbe1bf49c103d09a82fbd4bcb66</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-24 17:33:35</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f,f1bee20bdb81985083e73e0439961945,1c3435bb1b7cd0503d09a82fbd4bcb91</value>
+        <variable display_value="Catalog Variables">7b51fd0e73141300612c273ffff6a7be</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>9f9fd7be1bf49c103d09a82fbd4bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>GSOC Operators</value>
+        <variable display_value="Short Description">7b19401473081300612c273ffff6a72c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>b7bf9bbe1bf49c103d09a82fbd4bcb67</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 14:52:48</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>db9fd7be1bf49c103d09a82fbd4bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f</value>
+        <variable display_value="Catalog Variables">4e8a8c1473081300612c273ffff6a775</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>179fd7be1bf49c103d09a82fbd4bcbc2</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>f3bf9bbe1bf49c103d09a82fbd4bcb67</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">f751fd0e73141300612c273ffff6a7b8</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=179fd7be1bf49c103d09a82fbd4bcbc2"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>fbbf9bbe1bf49c103d09a82fbd4bcb66</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2020-06-22 15:10:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>assignment_group={{c0524010-d2a5-4980-ae4f-af299c403faa.group_sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>5b9fd7be1bf49c103d09a82fbd4bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>77bf9bbe1bf49c103d09a82fbd4bcb66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>d39fd7be1bf49c103d09a82fbd4bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>b3bf9bbe1bf49c103d09a82fbd4bcb66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>139fd7be1bf49c103d09a82fbd4bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_wait</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:21:55</sys_created_on>
+        <sys_id>9f6f3e8bdb61941083e73e0439961904</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 18:21:55</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>ffbf9bbe1bf49c103d09a82fbd4bcb65</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>5f9fd7be1bf49c103d09a82fbd4bcbc3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>3bbf9bbe1bf49c103d09a82fbd4bcb66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>179fd7be1bf49c103d09a82fbd4bcbc2</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>979fd7be1bf49c103d09a82fbd4bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=179fd7be1bf49c103d09a82fbd4bcbc2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=179fd7be1bf49c103d09a82fbd4bcbc2"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Get Support SpecialistByLocation">31dffb72db81585083e73e0439961912</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <generation_source/>
+        <order>1.2.1</order>
+        <parent_ui_id>92d809a1-82cb-4dd3-90a7-c89e4e3bd49f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:09:57</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>25707a211bd154103d09a82fbd4bcb07</sys_id>
+        <sys_mod_count>174</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-06-08 14:51:53</sys_updated_on>
+        <ui_id>c0524010-d2a5-4980-ae4f-af299c403faa</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=25707a211bd154103d09a82fbd4bcb07"/>
+    <sys_element_mapping action="delete_multiple" query="id=25707a211bd154103d09a82fbd4bcb07"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location</field>
+        <id>25707a211bd154103d09a82fbd4bcb07</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:09:57</sys_created_on>
+        <sys_id>2d707a211bd154103d09a82fbd4bcb08</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:16:59</sys_updated_on>
+        <table>var__m_sys_hub_action_input_14e3c10adb49145083e73e0439961946</table>
+        <value>{{subflow.ritm.request.requested_for.location.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location</field>
+        <id>25707a211bd154103d09a82fbd4bcb07</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:17:04</sys_created_on>
+        <sys_id>31123aa91bd154103d09a82fbd4bcba3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:17:04</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{subflow.ritm.request.requested_for.location.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location_floor</field>
+        <id>25707a211bd154103d09a82fbd4bcb07</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:09:57</sys_created_on>
+        <sys_id>e1707a211bd154103d09a82fbd4bcb09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:09:57</sys_updated_on>
+        <table>var__m_sys_hub_action_input_14e3c10adb49145083e73e0439961946</table>
+        <value>{{subflow.ritm.request.requested_for.u_floor}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location_floor</field>
+        <id>25707a211bd154103d09a82fbd4bcb07</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:17:04</sys_created_on>
+        <sys_id>f5123aa91bd154103d09a82fbd4bcba3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:17:04</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{subflow.ritm.request.requested_for.u_floor}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=25707a211bd154103d09a82fbd4bcb07"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=25707a211bd154103d09a82fbd4bcb07"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <generation_source/>
+        <order>1.4.3.1</order>
+        <parent_ui_id>868446ac-95ac-475f-9acc-4ce8d14450dc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>87c9df03db25941083e73e043996190e</sys_id>
+        <sys_mod_count>46</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-06-08 14:51:53</sys_updated_on>
+        <ui_id>c405f061-178e-4353-8839-231b63880eac</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=87c9df03db25941083e73e043996190e"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>87c9df03db25941083e73e043996190e</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_id>07c9df03db25941083e73e0439961910</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:09</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="Table">1fd27c8cc3c632002841b63b12d3aeb9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>87c9df03db25941083e73e043996190e</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:37</sys_created_on>
+        <sys_id>39fb9387db25941083e73e043996195b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:37</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=87c9df03db25941083e73e043996190e"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>87c9df03db25941083e73e043996190e</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_id>cfc9df03db25941083e73e043996190f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:09</sys_updated_on>
+        <table>var__m_sys_hub_action_input_baf174c8c3c232002841b63b12d3aee4</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>87c9df03db25941083e73e043996190e</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:37</sys_created_on>
+        <sys_id>f1fb9387db25941083e73e043996195b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:37</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>87c9df03db25941083e73e043996190e</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_id>0fc9df03db25941083e73e043996190f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:09</sys_updated_on>
+        <table>var__m_sys_hub_action_input_baf174c8c3c232002841b63b12d3aee4</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>87c9df03db25941083e73e043996190e</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:37</sys_created_on>
+        <sys_id>31fb9387db25941083e73e043996195b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:37</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>87c9df03db25941083e73e043996190e</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_id>83c9df03db25941083e73e0439961910</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:09</sys_updated_on>
+        <table>var__m_sys_hub_action_input_baf174c8c3c232002841b63b12d3aee4</table>
+        <value>comments={{868446ac-95ac-475f-9acc-4ce8d14450dc.item.short_description}} for Group{{868446ac-95ac-475f-9acc-4ce8d14450dc.item.assignment_group.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>87c9df03db25941083e73e043996190e</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:37</sys_created_on>
+        <sys_id>b5fb9387db25941083e73e043996195b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-29 17:04:41</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>comments={{868446ac-95ac-475f-9acc-4ce8d14450dc.item.short_description}}Task created for Group {{868446ac-95ac-475f-9acc-4ce8d14450dc.item.assignment_group.name}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=87c9df03db25941083e73e043996190e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=87c9df03db25941083e73e043996190e"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <generation_source/>
+        <order>1.4.2</order>
+        <parent_ui_id>ac65618a-42aa-449c-8985-e83337617338</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:08</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c7c9df03db25941083e73e0439961909</sys_id>
+        <sys_mod_count>46</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-06-08 14:51:53</sys_updated_on>
+        <ui_id>19c557ba-4544-43ce-9227-18edd24b3dc1</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c7c9df03db25941083e73e0439961909"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c7c9df03db25941083e73e0439961909</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:08</sys_created_on>
+        <sys_id>83c9df03db25941083e73e043996190c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:08</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">3807ee090b30030085c083eb37673a08</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c7c9df03db25941083e73e0439961909</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:36</sys_created_on>
+        <sys_id>b5fb9387db25941083e73e0439961959</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:36</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">8f400a1587003300663ca1bb36cb0b4b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c7c9df03db25941083e73e0439961909"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>c7c9df03db25941083e73e0439961909</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:36</sys_created_on>
+        <sys_id>7dfb9387db25941083e73e0439961958</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value>request_item={{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>c7c9df03db25941083e73e0439961909</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:08</sys_created_on>
+        <sys_id>4bc9df03db25941083e73e043996190b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d1c56ec50b30030085c083eb37673a50</table>
+        <value>request_item={{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>c7c9df03db25941083e73e0439961909</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:36</sys_created_on>
+        <sys_id>35fb9387db25941083e73e0439961959</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>c7c9df03db25941083e73e0439961909</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:08</sys_created_on>
+        <sys_id>03c9df03db25941083e73e043996190c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d1c56ec50b30030085c083eb37673a50</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c7c9df03db25941083e73e0439961909"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c7c9df03db25941083e73e0439961909"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Service Fulfillment1</comment>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <generation_source/>
+        <order>1.1.1</order>
+        <parent_ui_id>fc5b86d5-1d02-4705-b688-fcdcb23a1ab3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d79fd7be1bf49c103d09a82fbd4bcbb6</sys_id>
+        <sys_mod_count>312</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-06-08 14:51:53</sys_updated_on>
+        <ui_id>9a062975-91a3-4560-8007-94a75431be57</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=d79fd7be1bf49c103d09a82fbd4bcbb6"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>37bf9bbe1bf49c103d09a82fbd4bcb5d</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:36</sys_updated_on>
+        <value>assignment_group={"display":"GSOC_Operators","value":"d961f0d11b03a454918942a6bc4bcb49"}^state=1</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>539fd7be1bf49c103d09a82fbd4bcbbb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>assignment_group={"display":"IT Service Delivery","value":"60002121db998850ae5a24684b9619d4"}</value>
+        <variable display_value="Fields">4c29401473081300612c273ffff6a738</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:21:55</sys_created_on>
+        <sys_id>5f6ffa8bdb61941083e73e04399619fc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:08</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Wait">f751fd0e73141300612c273ffff6a7b2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>73bf9bbe1bf49c103d09a82fbd4bcb5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">f751fd0e73141300612c273ffff6a7b8</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>9f9fd7be1bf49c103d09a82fbd4bcbba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">d829401473081300612c273ffff6a751</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>bfbf9bbe1bf49c103d09a82fbd4bcb5c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-29 17:00:37</sys_updated_on>
+        <value>Cost Approval</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>d39fd7be1bf49c103d09a82fbd4bcbba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f</value>
+        <variable display_value="Catalog Variables">4e8a8c1473081300612c273ffff6a775</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>db9fd7be1bf49c103d09a82fbd4bcbba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>Cost Approval Task</value>
+        <variable display_value="Short Description">7b19401473081300612c273ffff6a72c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d79fd7be1bf49c103d09a82fbd4bcbb6</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>fbbf9bbe1bf49c103d09a82fbd4bcb5c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-24 17:25:51</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f,f1bee20bdb81985083e73e0439961945,1c3435bb1b7cd0503d09a82fbd4bcb91</value>
+        <variable display_value="Catalog Variables">7b51fd0e73141300612c273ffff6a7be</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=d79fd7be1bf49c103d09a82fbd4bcbb6"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>7bbf9bbe1bf49c103d09a82fbd4bcb5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>539fd7be1bf49c103d09a82fbd4bcbba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>f3bf9bbe1bf49c103d09a82fbd4bcb5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>db9fd7be1bf49c103d09a82fbd4bcbb9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>33bf9bbe1bf49c103d09a82fbd4bcb5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>1b9fd7be1bf49c103d09a82fbd4bcbb9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_wait</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:21:55</sys_created_on>
+        <sys_id>db6ffa8bdb61941083e73e04399619fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 18:21:55</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>7fbf9bbe1bf49c103d09a82fbd4bcb5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>539fd7be1bf49c103d09a82fbd4bcbb9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:33</sys_created_on>
+        <sys_id>b7bf9bbe1bf49c103d09a82fbd4bcb5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>d79fd7be1bf49c103d09a82fbd4bcbb6</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>9f9fd7be1bf49c103d09a82fbd4bcbb9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d79fd7be1bf49c103d09a82fbd4bcbb6"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d79fd7be1bf49c103d09a82fbd4bcbb6"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Service Fulfillment 3</comment>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <generation_source/>
+        <order>1.3.1</order>
+        <parent_ui_id>d46ea4b3-b0de-4f8a-a70d-0aa9b9600c0f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>df9fd7be1bf49c103d09a82fbd4bcbe3</sys_id>
+        <sys_mod_count>312</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2021-06-08 14:51:53</sys_updated_on>
+        <ui_id>80e29288-66c3-416d-a97a-0df4d8480290</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=df9fd7be1bf49c103d09a82fbd4bcbe3"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 16:44:18</sys_created_on>
+        <sys_id>109cd28edb01545083e73e0439961917</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-02 18:28:27</sys_updated_on>
+        <value>assignment_group={"display":"MDM - APAC","value":"abbada531bc5d4103d09a82fbd4bcb5f"}</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:21:55</sys_created_on>
+        <sys_id>1f6f3e8bdb61941083e73e0439961911</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:08</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Wait">f751fd0e73141300612c273ffff6a7b2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>3bbf9bbe1bf49c103d09a82fbd4bcb70</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-25 21:58:59</sys_updated_on>
+        <value>Service Fulfillment</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>5b9fd7be1bf49c103d09a82fbd4bcbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">d829401473081300612c273ffff6a751</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>77bf9bbe1bf49c103d09a82fbd4bcb70</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-24 17:33:35</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f,f1bee20bdb81985083e73e0439961945,1c3435bb1b7cd0503d09a82fbd4bcb91</value>
+        <variable display_value="Catalog Variables">7b51fd0e73141300612c273ffff6a7be</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>979fd7be1bf49c103d09a82fbd4bcbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>Service Fulfillmant</value>
+        <variable display_value="Short Description">7b19401473081300612c273ffff6a72c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>d39fd7be1bf49c103d09a82fbd4bcbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f</value>
+        <variable display_value="Catalog Variables">4e8a8c1473081300612c273ffff6a775</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>df9fd7be1bf49c103d09a82fbd4bcbe3</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>fbbf9bbe1bf49c103d09a82fbd4bcb70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:34</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">f751fd0e73141300612c273ffff6a7b8</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=df9fd7be1bf49c103d09a82fbd4bcbe3"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 16:44:18</sys_created_on>
+        <sys_id>889cd28edb01545083e73e0439961916</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-29 16:44:18</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>33bf9bbe1bf49c103d09a82fbd4bcb70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:34</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>9f9fd7be1bf49c103d09a82fbd4bcbe5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>7fbf9bbe1bf49c103d09a82fbd4bcb6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:34</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>db9fd7be1bf49c103d09a82fbd4bcbe5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_wait</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:21:55</sys_created_on>
+        <sys_id>9b6f3e8bdb61941083e73e0439961911</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 18:21:55</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>bbbf9bbe1bf49c103d09a82fbd4bcb6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:34</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>1b9fd7be1bf49c103d09a82fbd4bcbe5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:34</sys_created_on>
+        <sys_id>f3bf9bbe1bf49c103d09a82fbd4bcb70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:34</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>df9fd7be1bf49c103d09a82fbd4bcbe3</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:16:58</sys_created_on>
+        <sys_id>539fd7be1bf49c103d09a82fbd4bcbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:16:58</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=df9fd7be1bf49c103d09a82fbd4bcbe3"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=df9fd7be1bf49c103d09a82fbd4bcbe3"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=912997721bf49c103d09a82fbd4bcb07^sys_idNOT IN0bc9df03db25941083e73e0439961913,47c9df03db25941083e73e0439961911,84a88682dbcd145083e73e0439961993,8ca88682dbcd145083e73e0439961994,c8a88682dbcd145083e73e043996198c,dd0a1383db25941083e73e04399619ea,f06f126d1b9d14103d09a82fbd4bcb88"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">43c9df03db25941083e73e0439961913</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0bc9df03db25941083e73e0439961913</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+        <ui_id>ac65618a-42aa-449c-8985-e83337617338</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=0bc9df03db25941083e73e0439961913"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=0bc9df03db25941083e73e0439961913"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0bc9df03db25941083e73e0439961913"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8bc9df03db25941083e73e0439961910</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>1.4.3</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>ac65618a-42aa-449c-8985-e83337617338</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>47c9df03db25941083e73e0439961911</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+        <ui_id>868446ac-95ac-475f-9acc-4ce8d14450dc</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=47c9df03db25941083e73e0439961911"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>47c9df03db25941083e73e0439961911</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:17:09</sys_created_on>
+        <sys_id>cbc9df03db25941083e73e0439961912</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:17:09</sys_updated_on>
+        <value>{{19c557ba-4544-43ce-9227-18edd24b3dc1.Records}}</value>
+        <variable display_value="Items">19df9109c32632002841b63b12d3aed6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_098e1dc5c3e232002841b63b12d3ae33^id=47c9df03db25941083e73e0439961911"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=47c9df03db25941083e73e0439961911"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=47c9df03db25941083e73e0439961911"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cca88682dbcd145083e73e0439961992</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.3</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 15:17:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>84a88682dbcd145083e73e0439961993</sys_id>
+        <sys_mod_count>104</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+        <ui_id>d46ea4b3-b0de-4f8a-a70d-0aa9b9600c0f</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=84a88682dbcd145083e73e0439961993"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=84a88682dbcd145083e73e0439961993"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=84a88682dbcd145083e73e0439961993"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c4a88682dbcd145083e73e0439961994</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Do the following in Parallel">5d31e5dedfe50300b61ecae83df26326</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 15:17:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8ca88682dbcd145083e73e0439961994</sys_id>
+        <sys_mod_count>104</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:45</sys_updated_on>
+        <ui_id>6735dd59-0110-4409-9973-503a0bb668b4</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8ca88682dbcd145083e73e0439961994"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8ca88682dbcd145083e73e0439961994"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8ca88682dbcd145083e73e0439961994"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">00a88682dbcd145083e73e043996198c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 15:17:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c8a88682dbcd145083e73e043996198c</sys_id>
+        <sys_mod_count>104</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+        <ui_id>fc5b86d5-1d02-4705-b688-fcdcb23a1ab3</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c8a88682dbcd145083e73e043996198c"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c8a88682dbcd145083e73e043996198c"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8a88682dbcd145083e73e043996198c"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">190a1383db25941083e73e04399619ea</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>1.4.1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>ac65618a-42aa-449c-8985-e83337617338</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:18:07</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>dd0a1383db25941083e73e04399619ea</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+        <ui_id>ee350bc5-e416-4f79-9397-b28472a9ac54</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=dd0a1383db25941083e73e04399619ea"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>dd0a1383db25941083e73e04399619ea</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:18:07</sys_created_on>
+        <sys_id>a90a1383db25941083e73e04399619ee</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-29 17:01:41</sys_updated_on>
+        <value>1970-01-01 00:00:31</value>
+        <variable display_value="Duration">ef145c1473031300b61e66476bf6a7be</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>dd0a1383db25941083e73e04399619ea</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:18:07</sys_created_on>
+        <sys_id>e50a1383db25941083e73e04399619ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:18:07</sys_updated_on>
+        <value/>
+        <variable display_value="Timer relative duration operator">dca4105473031300b61e66476bf6a726</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_fdb2541473031300b61e66476bf6a70e^id=dd0a1383db25941083e73e04399619ea"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=dd0a1383db25941083e73e04399619ea"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=dd0a1383db25941083e73e04399619ea"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">386f126d1b9d14103d09a82fbd4bcb87</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-09 13:55:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f06f126d1b9d14103d09a82fbd4bcb88</sys_id>
+        <sys_mod_count>73</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+        <ui_id>92d809a1-82cb-4dd3-90a7-c89e4e3bd49f</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f06f126d1b9d14103d09a82fbd4bcb88"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f06f126d1b9d14103d09a82fbd4bcb88"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f06f126d1b9d14103d09a82fbd4bcb88"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_912997721bf49c103d09a82fbd4bcb07^sys_idNOT INc78f52ad1b9d14103d09a82fbd4bcb4c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ritm</element>
+        <help/>
+        <hint/>
+        <label>ritm</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_912997721bf49c103d09a82fbd4bcb07</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-09 13:56:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c78f52ad1b9d14103d09a82fbd4bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ritm</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_912997721bf49c103d09a82fbd4bcb07_ritm_en</sys_update_name>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-09 13:56:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation>Assignment Group
+</annotation>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>byod_subflow</internal_name>
+        <label_cache>[{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item.assignment_group.name","label":"1.4.3➛Catalog Task Record➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item.number","label":"1.4.3➛Catalog Task Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"number"},{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item.short_description","label":"1.4.3➛Catalog Task Record➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"c405f061-178e-4353-8839-231b63880eac.table_name","label":"1.4.3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"c405f061-178e-4353-8839-231b63880eac.record","label":"1.4.3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"868446ac-95ac-475f-9acc-4ce8d14450dc.item","label":"1.4.3➛Catalog Task Record","reference":"sc_task","reference_display":"Catalog Task","type":"reference","base_type":"reference"},{"name":"19c557ba-4544-43ce-9227-18edd24b3dc1.Count","label":"1.4.2➛Count","reference_display":"Count","type":"integer","base_type":"integer"},{"name":"19c557ba-4544-43ce-9227-18edd24b3dc1.Table","label":"1.4.2➛Catalog Task Table","reference":"sc_task","reference_display":"Catalog Task","type":"table_name","base_type":"table_name"},{"name":"19c557ba-4544-43ce-9227-18edd24b3dc1.Records","label":"1.4.2➛Catalog Task Records","reference":"sc_task","reference_display":"Catalog Task","type":"records","base_type":"records"},{"name":"be1d9133-c565-4a77-8d56-e88ab8a208c4.Table","label":"2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"be1d9133-c565-4a77-8d56-e88ab8a208c4.Record","label":"2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"c8b5ed9d-21e0-4d7f-8e48-de23034ca42d.table_name","label":"1.3.3.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"c8b5ed9d-21e0-4d7f-8e48-de23034ca42d.record","label":"1.3.3.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task.assignment_group.name","label":"1.3.1➛Catalog Task➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task.short_description","label":"1.3.1➛Catalog Task➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"e329e2a4-ee8f-44e0-8fd5-846252f689f0.table_name","label":"1.3.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"e329e2a4-ee8f-44e0-8fd5-846252f689f0.record","label":"1.3.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.assignment_group.name","label":"1.2.2➛Catalog Task➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.assignment_group","label":"1.2.2➛Catalog Task➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"assignment_group"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.short_description","label":"1.2.2➛Catalog Task➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"6811757b-9fcb-4da9-9268-b768ce7663e3.table_name","label":"1.2.3➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"6811757b-9fcb-4da9-9268-b768ce7663e3.record","label":"1.2.3➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.assignment_group.name","label":"1.1.1➛Catalog Task➛Assignment group➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user_group","column_name":"name"},{"name":"bd5afb32-596c-47f8-bb38-08519b0292b7.table_name","label":"1.1.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"bd5afb32-596c-47f8-bb38-08519b0292b7.record","label":"1.1.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"31adf168-124a-4376-b7e8-4c94e1bf20ea.table_name","label":"1.1.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"31adf168-124a-4376-b7e8-4c94e1bf20ea.record","label":"1.1.2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"subflow.ritm.request.requested_for.location.name","label":"Input➛ritm➛Request➛Requested for➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"485fa2ff-f69e-4c27-82ce-59a883f525c8.group2","label":"2➛Group2","reference_display":"Group2","type":"string","base_type":"string"},{"name":"485fa2ff-f69e-4c27-82ce-59a883f525c8.group1","label":"2➛Group1","reference_display":"Group1","type":"string","base_type":"string"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task.state","label":"1.3.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"80e29288-66c3-416d-a97a-0df4d8480290.Catalog Task","label":"1.3.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task.state","label":"1.2.2➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"1245dd02-9aef-41eb-a9e1-1adffe8c88f1.Catalog Task","label":"1.2.2➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.state","label":"1.1.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task","label":"1.1.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"86cc8594-d001-4759-a83d-7d5d853939db.record","label":"2.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"86cc8594-d001-4759-a83d-7d5d853939db.table_name","label":"2.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"b8e9f7c1-2fe5-4625-8934-56ad7c17a200.Record","label":"2.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"b8e9f7c1-2fe5-4625-8934-56ad7c17a200.Table","label":"2.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"1aad0056-ffcf-4fb8-a6f9-1e60eb90aa86.record","label":"2.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"1aad0056-ffcf-4fb8-a6f9-1e60eb90aa86.table_name","label":"2.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"eba1371d-f6c9-4aa8-a0b5-16050de7e3d7.record","label":"2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"eba1371d-f6c9-4aa8-a0b5-16050de7e3d7.table_name","label":"2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"4c4d5a15-b38c-40ec-9f00-80aadd6a3fe5.Records","label":"2➛Catalog Task Records","reference":"sc_task","reference_display":"Catalog Task","type":"records","base_type":"records"},{"name":"4c4d5a15-b38c-40ec-9f00-80aadd6a3fe5.Table","label":"2➛Catalog Task Table","reference":"sc_task","reference_display":"Catalog Task","type":"table_name","base_type":"table_name"},{"name":"4c4d5a15-b38c-40ec-9f00-80aadd6a3fe5.Count","label":"2➛Count","reference_display":"Count","type":"integer","base_type":"integer"},{"name":"aa4b33ff-935c-4841-9a18-10499a576bb0.item","label":"2➛Catalog Task Record","reference":"sc_task","reference_display":"Catalog Task","type":"reference","base_type":"reference"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.request_item","label":"1.1.1➛Catalog Task➛Request item","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"request_item"},{"name":"0ea1f2f2-69be-4e9d-879f-2f76f5d9c596.record","label":"2.2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"0ea1f2f2-69be-4e9d-879f-2f76f5d9c596.table_name","label":"2.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"aa4b33ff-935c-4841-9a18-10499a576bb0.item.request_item.number","label":"2➛Catalog Task Record➛Request item➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"number"},{"name":"aa4b33ff-935c-4841-9a18-10499a576bb0.item.request_item","label":"2➛Catalog Task Record➛Request item","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"request_item"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.group_name","label":"1.2.1➛Group Name","type":"string","base_type":"string"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.group_sysid","label":"1.2.1➛Group sysid","type":"string","base_type":"string"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.group_email","label":"1.2.1➛Group Email","reference_display":"Group Email","type":"string","base_type":"string"},{"name":"45a47005-aafd-4f53-8d16-5d4cf0027011.nda_status","label":"1.2.1➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string"},{"name":"subflow.ritm","label":"Input➛ritm","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","column_name":""},{"name":"subflow.ritm.request.requested_for","label":"Input➛RITM➛Request➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_request","column_name":"requested_for"},{"name":"subflow.ritm.request.requested_for.location","label":"Input➛ritm➛Request➛Requested for➛Location","reference":"cmn_location","reference_display":"Location","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"location"},{"name":"subflow.ritm.request.requested_for.u_floor","label":"Input➛ritm➛Request➛Requested for➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.group_id","label":"1.2.1➛Group ID","reference_display":"Group ID","type":"string","base_type":"string"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.group_email","label":"1.2.1➛Group Email","reference_display":"Group Email","type":"string","base_type":"string"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.group_name","label":"1.2.1➛Group Name","type":"string","base_type":"string"},{"name":"d298e4d4-6497-4c56-9aac-977da7b6d45e.nda_status","label":"1.2.1➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.group_name","label":"1.2.1➛Group Name","reference_display":"Group Name","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.group_sysid","label":"1.2.1➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.group_email","label":"1.2.1➛Group Email","reference_display":"Group Email","type":"string","base_type":"string"},{"name":"c0524010-d2a5-4980-ae4f-af299c403faa.nda_status","label":"1.2.1➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string"},{"name":"aa5bc7be-55a1-4d90-be13-faa3277abd67.record","label":"2.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"aa5bc7be-55a1-4d90-be13-faa3277abd67.table_name","label":"2.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"2c4cd2c6-cd0c-480e-9f16-f824fb590756.record","label":"2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"2c4cd2c6-cd0c-480e-9f16-f824fb590756.table_name","label":"2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.short_description","label":"1.1.1➛Catalog Task➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"sc_task","column_name":"short_description"},{"name":"9a062975-91a3-4560-8007-94a75431be57.Catalog Task.assignment_group","label":"1.1.1➛Catalog Task➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"assignment_group"},{"name":"ee350bc5-e416-4f79-9397-b28472a9ac54.total_duration","label":"1.4.1➛Total Duration","reference_display":"Total Duration","type":"glide_duration","base_type":"glide_duration"},{"name":"ee350bc5-e416-4f79-9397-b28472a9ac54.scheduled_end_date_time","label":"1.4.1➛Scheduled End date/time","reference_display":"Scheduled End date/time","type":"glide_date_time","base_type":"glide_date_time"}]</label_cache>
+        <master>true</master>
+        <name>Byod Task Assignments</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:35</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>94cf9bbe1bf49c103d09a82fbd4bcbd2</sys_id>
+        <sys_mod_count>33</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <type>subflow</type>
+        <version>1</version>
+    </sys_hub_flow_snapshot>
+    <sys_variable_value action="delete_multiple" query="document_key=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=94cf9bbe1bf49c103d09a82fbd4bcbd2^sys_idNOT IN58cf9bbe1bf49c103d09a82fbd4bcbd3"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>94cf9bbe1bf49c103d09a82fbd4bcbd2</id>
+        <name>Byod Subflow</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:35</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>58cf9bbe1bf49c103d09a82fbd4bcbd3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:35</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=58cf9bbe1bf49c103d09a82fbd4bcbd3"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=94cf9bbe1bf49c103d09a82fbd4bcbd2^sys_idNOT IN499f56ad1b9d14103d09a82fbd4bcbe9"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sc_req_item</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ritm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>ritm</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</model>
+        <model_id>94cf9bbe1bf49c103d09a82fbd4bcbd2</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_94cf9bbe1bf49c103d09a82fbd4bcbd2</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-09 13:56:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>499f56ad1b9d14103d09a82fbd4bcbe9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-09 13:56:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=499f56ad1b9d14103d09a82fbd4bcbe9"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=94cf9bbe1bf49c103d09a82fbd4bcbd2^sys_idNOT IN17fb1787db25941083e73e043996193d,1bfb1787db25941083e73e0439961939,50cfdbbe1bf49c103d09a82fbd4bcb1a,5ccfdbbe1bf49c103d09a82fbd4bcb24,9a127aa91bd154103d09a82fbd4bcb86,d4cfdbbe1bf49c103d09a82fbd4bcb1f"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <generation_source/>
+        <order>1.4.3.1</order>
+        <parent_ui_id>868446ac-95ac-475f-9acc-4ce8d14450dc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>17fb1787db25941083e73e043996193d</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>c405f061-178e-4353-8839-231b63880eac</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=17fb1787db25941083e73e043996193d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>17fb1787db25941083e73e043996193d</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>5ffb1787db25941083e73e043996193e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=17fb1787db25941083e73e043996193d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>17fb1787db25941083e73e043996193d</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>1bfb1787db25941083e73e043996193e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>17fb1787db25941083e73e043996193d</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>57fb1787db25941083e73e043996193e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>17fb1787db25941083e73e043996193d</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>dbfb1787db25941083e73e043996193e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-29 17:08:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>comments={{868446ac-95ac-475f-9acc-4ce8d14450dc.item.short_description}}Task created for Group {{868446ac-95ac-475f-9acc-4ce8d14450dc.item.assignment_group.name}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=17fb1787db25941083e73e043996193d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=17fb1787db25941083e73e043996193d"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <generation_source/>
+        <order>1.4.2</order>
+        <parent_ui_id>ac65618a-42aa-449c-8985-e83337617338</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>1bfb1787db25941083e73e0439961939</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>19c557ba-4544-43ce-9227-18edd24b3dc1</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=1bfb1787db25941083e73e0439961939"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1bfb1787db25941083e73e0439961939</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>97fb1787db25941083e73e043996193b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">8f400a1587003300663ca1bb36cb0b4b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=1bfb1787db25941083e73e0439961939"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>1bfb1787db25941083e73e0439961939</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>53fb1787db25941083e73e043996193b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value>request_item={{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>1bfb1787db25941083e73e0439961939</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>17fb1787db25941083e73e043996193b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1bfb1787db25941083e73e0439961939"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1bfb1787db25941083e73e0439961939"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment>Service Fulfillment1</comment>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <generation_source/>
+        <order>1.1.1</order>
+        <parent_ui_id>fc5b86d5-1d02-4705-b688-fcdcb23a1ab3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:35</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>50cfdbbe1bf49c103d09a82fbd4bcb1a</sys_id>
+        <sys_mod_count>134</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:41</sys_updated_on>
+        <ui_id>9a062975-91a3-4560-8007-94a75431be57</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=50cfdbbe1bf49c103d09a82fbd4bcb1a"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>50cfdbbe1bf49c103d09a82fbd4bcb1a</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>18cfdbbe1bf49c103d09a82fbd4bcb1c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-24 17:26:01</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f,f1bee20bdb81985083e73e0439961945,1c3435bb1b7cd0503d09a82fbd4bcb91</value>
+        <variable display_value="Catalog Variables">7b51fd0e73141300612c273ffff6a7be</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>50cfdbbe1bf49c103d09a82fbd4bcb1a</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:39:47</sys_created_on>
+        <sys_id>348307cfdb61941083e73e0439961982</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Wait">f751fd0e73141300612c273ffff6a7b2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>50cfdbbe1bf49c103d09a82fbd4bcb1a</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>50cfdbbe1bf49c103d09a82fbd4bcb1d</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:41</sys_updated_on>
+        <value>assignment_group={"display":"GSOC_Operators","value":"d961f0d11b03a454918942a6bc4bcb49"}^state=1</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>50cfdbbe1bf49c103d09a82fbd4bcb1a</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>9ccfdbbe1bf49c103d09a82fbd4bcb1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">f751fd0e73141300612c273ffff6a7b8</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>50cfdbbe1bf49c103d09a82fbd4bcb1a</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>d8cfdbbe1bf49c103d09a82fbd4bcb1c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-29 17:08:28</sys_updated_on>
+        <value>Cost Approval</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=50cfdbbe1bf49c103d09a82fbd4bcb1a"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>50cfdbbe1bf49c103d09a82fbd4bcb1a</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>94cfdbbe1bf49c103d09a82fbd4bcb1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>50cfdbbe1bf49c103d09a82fbd4bcb1a</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>10cfdbbe1bf49c103d09a82fbd4bcb1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>50cfdbbe1bf49c103d09a82fbd4bcb1a</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>5ccfdbbe1bf49c103d09a82fbd4bcb1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_wait</field>
+        <id>50cfdbbe1bf49c103d09a82fbd4bcb1a</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:39:47</sys_created_on>
+        <sys_id>308307cfdb61941083e73e0439961982</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 18:39:47</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>50cfdbbe1bf49c103d09a82fbd4bcb1a</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>98cfdbbe1bf49c103d09a82fbd4bcb1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>50cfdbbe1bf49c103d09a82fbd4bcb1a</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>d0cfdbbe1bf49c103d09a82fbd4bcb1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=50cfdbbe1bf49c103d09a82fbd4bcb1a"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=50cfdbbe1bf49c103d09a82fbd4bcb1a"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment>Service Fulfillment 3</comment>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <generation_source/>
+        <order>1.3.1</order>
+        <parent_ui_id>d46ea4b3-b0de-4f8a-a70d-0aa9b9600c0f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5ccfdbbe1bf49c103d09a82fbd4bcb24</sys_id>
+        <sys_mod_count>134</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>80e29288-66c3-416d-a97a-0df4d8480290</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=5ccfdbbe1bf49c103d09a82fbd4bcb24"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5ccfdbbe1bf49c103d09a82fbd4bcb24</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>14cfdbbe1bf49c103d09a82fbd4bcb27</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-25 21:59:11</sys_updated_on>
+        <value>Service Fulfillment</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5ccfdbbe1bf49c103d09a82fbd4bcb24</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>50cfdbbe1bf49c103d09a82fbd4bcb27</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-24 17:33:50</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f,f1bee20bdb81985083e73e0439961945,1c3435bb1b7cd0503d09a82fbd4bcb91</value>
+        <variable display_value="Catalog Variables">7b51fd0e73141300612c273ffff6a7be</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5ccfdbbe1bf49c103d09a82fbd4bcb24</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 16:44:28</sys_created_on>
+        <sys_id>769c568edb01545083e73e0439961937</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-02 20:58:18</sys_updated_on>
+        <value>assignment_group={"display":"MDM - APAC","value":"abbada531bc5d4103d09a82fbd4bcb5f"}</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5ccfdbbe1bf49c103d09a82fbd4bcb24</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:39:47</sys_created_on>
+        <sys_id>c58307cfdb61941083e73e0439961991</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Wait">f751fd0e73141300612c273ffff6a7b2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5ccfdbbe1bf49c103d09a82fbd4bcb24</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>d4cfdbbe1bf49c103d09a82fbd4bcb27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">f751fd0e73141300612c273ffff6a7b8</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=5ccfdbbe1bf49c103d09a82fbd4bcb24"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>5ccfdbbe1bf49c103d09a82fbd4bcb24</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 16:44:28</sys_created_on>
+        <sys_id>f29c568edb01545083e73e0439961937</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-29 16:44:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>5ccfdbbe1bf49c103d09a82fbd4bcb24</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>1ccfdbbe1bf49c103d09a82fbd4bcb26</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>5ccfdbbe1bf49c103d09a82fbd4bcb24</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>58cfdbbe1bf49c103d09a82fbd4bcb26</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_wait</field>
+        <id>5ccfdbbe1bf49c103d09a82fbd4bcb24</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:39:47</sys_created_on>
+        <sys_id>458307cfdb61941083e73e0439961991</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 18:39:47</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>5ccfdbbe1bf49c103d09a82fbd4bcb24</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>94cfdbbe1bf49c103d09a82fbd4bcb26</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>5ccfdbbe1bf49c103d09a82fbd4bcb24</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>dccfdbbe1bf49c103d09a82fbd4bcb26</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5ccfdbbe1bf49c103d09a82fbd4bcb24"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5ccfdbbe1bf49c103d09a82fbd4bcb24"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Get Support SpecialistByLocation">31dffb72db81585083e73e0439961912</action_type>
+        <action_type_parent display_value="Get Support SpecialistByLocation">14e3c10adb49145083e73e0439961946</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <generation_source/>
+        <order>1.2.1</order>
+        <parent_ui_id>92d809a1-82cb-4dd3-90a7-c89e4e3bd49f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:17:07</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9a127aa91bd154103d09a82fbd4bcb86</sys_id>
+        <sys_mod_count>68</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>c0524010-d2a5-4980-ae4f-af299c403faa</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=9a127aa91bd154103d09a82fbd4bcb86"/>
+    <sys_element_mapping action="delete_multiple" query="id=9a127aa91bd154103d09a82fbd4bcb86"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location</field>
+        <id>9a127aa91bd154103d09a82fbd4bcb86</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:17:07</sys_created_on>
+        <sys_id>6e127aa91bd154103d09a82fbd4bcb87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:17:07</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{subflow.ritm.request.requested_for.location.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location_floor</field>
+        <id>9a127aa91bd154103d09a82fbd4bcb86</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2020-06-09 15:17:07</sys_created_on>
+        <sys_id>22127aa91bd154103d09a82fbd4bcb88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:17:07</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{subflow.ritm.request.requested_for.u_floor}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9a127aa91bd154103d09a82fbd4bcb86"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9a127aa91bd154103d09a82fbd4bcb86"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment>Service Fulfillment2</comment>
+        <display_text/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <generation_source/>
+        <order>1.2.2</order>
+        <parent_ui_id>92d809a1-82cb-4dd3-90a7-c89e4e3bd49f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</sys_id>
+        <sys_mod_count>134</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>1245dd02-9aef-41eb-a9e1-1adffe8c88f1</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=d4cfdbbe1bf49c103d09a82fbd4bcb1f"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d4cfdbbe1bf49c103d09a82fbd4bcb1f</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>14cfdbbe1bf49c103d09a82fbd4bcb22</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <value>ee284bd61ba014d03d09a82fbd4bcb08</value>
+        <variable display_value="Template Catalog Item">f751fd0e73141300612c273ffff6a7b8</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d4cfdbbe1bf49c103d09a82fbd4bcb1f</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:39:47</sys_created_on>
+        <sys_id>4d8307cfdb61941083e73e043996198a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Wait">f751fd0e73141300612c273ffff6a7b2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d4cfdbbe1bf49c103d09a82fbd4bcb1f</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>50cfdbbe1bf49c103d09a82fbd4bcb22</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-25 21:59:11</sys_updated_on>
+        <value>Support Specialist</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d4cfdbbe1bf49c103d09a82fbd4bcb1f</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>9ccfdbbe1bf49c103d09a82fbd4bcb21</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-24 17:33:50</sys_updated_on>
+        <value>f7516fa51bb418103d09a82fbd4bcb58,3a64e8d41b430c103d09a82fbd4bcb86,c06f95c81bec54903d09a82fbd4bcb01,725c0ca21b6814d03d09a82fbd4bcb91,cb0e1c01db70541083e73e043996193b,df921845db30541083e73e04399619e8,e8b1b7e4dbb8d01083e73e04399619a1,3823341e0a0a0b27003118193596953f,f1bee20bdb81985083e73e0439961945,1c3435bb1b7cd0503d09a82fbd4bcb91</value>
+        <variable display_value="Catalog Variables">7b51fd0e73141300612c273ffff6a7be</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d4cfdbbe1bf49c103d09a82fbd4bcb1f</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>d4cfdbbe1bf49c103d09a82fbd4bcb22</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-09 13:56:12</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=d4cfdbbe1bf49c103d09a82fbd4bcb1f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>1ccfdbbe1bf49c103d09a82fbd4bcb21</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2020-06-22 15:12:03</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>assignment_group={{c0524010-d2a5-4980-ae4f-af299c403faa.group_sysid}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>94cfdbbe1bf49c103d09a82fbd4bcb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>d0cfdbbe1bf49c103d09a82fbd4bcb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_wait</field>
+        <id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 18:39:47</sys_created_on>
+        <sys_id>c98307cfdb61941083e73e043996198a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 18:39:47</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>catalog_variables</field>
+        <id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>10cfdbbe1bf49c103d09a82fbd4bcb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>template_catalog_item</field>
+        <id>d4cfdbbe1bf49c103d09a82fbd4bcb1f</id>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_id>58cfdbbe1bf49c103d09a82fbd4bcb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-05-19 19:17:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d4cfdbbe1bf49c103d09a82fbd4bcb1f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d4cfdbbe1bf49c103d09a82fbd4bcb1f"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=94cf9bbe1bf49c103d09a82fbd4bcbd2^sys_idNOT IN13a80a82dbcd145083e73e0439961985,23fb1787db25941083e73e043996196e,5ba80a82dbcd145083e73e0439961986,67fb1787db25941083e73e0439961967,6ffb1787db25941083e73e043996196b,8d9f96ad1b9d14103d09a82fbd4bcb81,9fa80a82dbcd145083e73e0439961981"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cca88682dbcd145083e73e0439961992</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.3</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 15:17:24</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>13a80a82dbcd145083e73e0439961985</sys_id>
+        <sys_mod_count>56</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>d46ea4b3-b0de-4f8a-a70d-0aa9b9600c0f</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=13a80a82dbcd145083e73e0439961985"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=13a80a82dbcd145083e73e0439961985"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=13a80a82dbcd145083e73e0439961985"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">43c9df03db25941083e73e0439961913</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>23fb1787db25941083e73e043996196e</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>ac65618a-42aa-449c-8985-e83337617338</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=23fb1787db25941083e73e043996196e"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=23fb1787db25941083e73e043996196e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=23fb1787db25941083e73e043996196e"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c4a88682dbcd145083e73e0439961994</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Do the following in Parallel">5d31e5dedfe50300b61ecae83df26326</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 15:17:24</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5ba80a82dbcd145083e73e0439961986</sys_id>
+        <sys_mod_count>56</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>6735dd59-0110-4409-9973-503a0bb668b4</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=5ba80a82dbcd145083e73e0439961986"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=5ba80a82dbcd145083e73e0439961986"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5ba80a82dbcd145083e73e0439961986"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">190a1383db25941083e73e04399619ea</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>1.4.1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>ac65618a-42aa-449c-8985-e83337617338</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>67fb1787db25941083e73e0439961967</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>ee350bc5-e416-4f79-9397-b28472a9ac54</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=67fb1787db25941083e73e0439961967"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>67fb1787db25941083e73e0439961967</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>2ffb1787db25941083e73e043996196a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value/>
+        <variable display_value="Timer relative duration operator">dca4105473031300b61e66476bf6a726</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>67fb1787db25941083e73e0439961967</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>effb1787db25941083e73e043996196a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-29 17:08:29</sys_updated_on>
+        <value>1970-01-01 00:00:31</value>
+        <variable display_value="Duration">ef145c1473031300b61e66476bf6a7be</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_fdb2541473031300b61e66476bf6a70e^id=67fb1787db25941083e73e0439961967"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=67fb1787db25941083e73e0439961967"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=67fb1787db25941083e73e0439961967"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8bc9df03db25941083e73e0439961910</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>1.4.3</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>ac65618a-42aa-449c-8985-e83337617338</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6ffb1787db25941083e73e043996196b</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>868446ac-95ac-475f-9acc-4ce8d14450dc</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=6ffb1787db25941083e73e043996196b"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>6ffb1787db25941083e73e043996196b</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-26 20:26:43</sys_created_on>
+        <sys_id>a3fb1787db25941083e73e043996196d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-26 20:26:43</sys_updated_on>
+        <value>{{19c557ba-4544-43ce-9227-18edd24b3dc1.Records}}</value>
+        <variable display_value="Items">19df9109c32632002841b63b12d3aed6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_098e1dc5c3e232002841b63b12d3ae33^id=6ffb1787db25941083e73e043996196b"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=6ffb1787db25941083e73e043996196b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=6ffb1787db25941083e73e043996196b"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">386f126d1b9d14103d09a82fbd4bcb87</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-09 13:56:12</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8d9f96ad1b9d14103d09a82fbd4bcb81</sys_id>
+        <sys_mod_count>38</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:42</sys_updated_on>
+        <ui_id>92d809a1-82cb-4dd3-90a7-c89e4e3bd49f</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8d9f96ad1b9d14103d09a82fbd4bcb81"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8d9f96ad1b9d14103d09a82fbd4bcb81"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8d9f96ad1b9d14103d09a82fbd4bcb81"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">00a88682dbcd145083e73e043996198c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Byod Task Assignments">94cf9bbe1bf49c103d09a82fbd4bcbd2</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>1.1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6735dd59-0110-4409-9973-503a0bb668b4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-29 15:17:24</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9fa80a82dbcd145083e73e0439961981</sys_id>
+        <sys_mod_count>56</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:41</sys_updated_on>
+        <ui_id>fc5b86d5-1d02-4705-b688-fcdcb23a1ab3</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=9fa80a82dbcd145083e73e0439961981"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=9fa80a82dbcd145083e73e0439961981"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9fa80a82dbcd145083e73e0439961981"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_94cf9bbe1bf49c103d09a82fbd4bcbd2^sys_idNOT INc99f56ad1b9d14103d09a82fbd4bcbfc"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ritm</element>
+        <help/>
+        <hint/>
+        <label>ritm</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_94cf9bbe1bf49c103d09a82fbd4bcbd2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-06-09 13:56:11</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c99f56ad1b9d14103d09a82fbd4bcbfc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ritm</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_94cf9bbe1bf49c103d09a82fbd4bcbd2_ritm_en</sys_update_name>
+        <sys_updated_by>rjatot</sys_updated_by>
+        <sys_updated_on>2020-06-09 13:56:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_94cf9bbe1bf49c103d09a82fbd4bcbd2"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>912997721bf49c103d09a82fbd4bcb07</sys_id>
+        <latest_snapshot>94cf9bbe1bf49c103d09a82fbd4bcbd2</latest_snapshot>
+        <compiler_build>glide-paris-06-24-2020__patch7b-04-26-2021</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=912997721bf49c103d09a82fbd4bcb07"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=912997721bf49c103d09a82fbd4bcb07^sys_idNOT IN20cfdbbe1bf49c103d09a82fbd4bcb52"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_subflow_plan","id":"20cfdbbe1bf49c103d09a82fbd4bcb52","name":"plan"}}</plan>
+        <plan_id display_value="Byod Task Assignments">912997721bf49c103d09a82fbd4bcb07</plan_id>
+        <snapshot>950f49fa876cf010ede4ca68cebb3505</snapshot>
+        <sys_class_name>sys_flow_subflow_plan</sys_class_name>
+        <sys_created_by>rjatot</sys_created_by>
+        <sys_created_on>2020-05-19 19:17:36</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>20cfdbbe1bf49c103d09a82fbd4bcb52</sys_id>
+        <sys_mod_count>33</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>aawadh</sys_updated_by>
+        <sys_updated_on>2021-01-21 06:16:44</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>

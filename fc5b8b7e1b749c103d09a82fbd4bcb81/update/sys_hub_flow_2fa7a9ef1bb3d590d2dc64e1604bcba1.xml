@@ -1,0 +1,1458 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>clearwater_analytics_custom_email</internal_name>
+        <label_cache>[{"name":"b6c5a9bd-0872-4106-a06f-6fba73e9c43d.__dont_treat_as_error__","label":"10 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b6c5a9bd-0872-4106-a06f-6fba73e9c43d.__action_status__","label":"10 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f2750b15-5a53-47c0-abf1-b16b32cfb3bb.__dont_treat_as_error__","label":"9 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f2750b15-5a53-47c0-abf1-b16b32cfb3bb.__action_status__","label":"9 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4ec7fe4a-85e0-4ec0-bb8c-604466a0fb74.__dont_treat_as_error__","label":"7 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4ec7fe4a-85e0-4ec0-bb8c-604466a0fb74.__action_status__","label":"7 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f44def2-6d05-497b-93c1-88c26cf88e3d.__dont_treat_as_error__","label":"5 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f44def2-6d05-497b-93c1-88c26cf88e3d.__action_status__","label":"5 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c8c6a57b-9b24-4f57-beec-35b3b50babeb.__dont_treat_as_error__","label":"2 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c8c6a57b-9b24-4f57-beec-35b3b50babeb.__action_status__","label":"2 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"subflow.additional_info","label":"Input➛Additional_Info","reference":"","reference_display":"","type":"multi_small","base_type":"multi_small","attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"511eaec6-1b8b-43a9-88b9-ea0755b6b642"}},{"name":"subflow.ritm.requested_for.user_name","label":"Input➛RITM➛Requested for➛NT Login","reference":"","reference_display":"NT Login","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"user_name"},{"name":"subflow.ritm.requested_for.email","label":"Input➛RITM➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email"},{"name":"subflow.ritm.requested_for.last_name","label":"Input➛RITM➛Requested for➛Last name","reference":"","reference_display":"Last name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"last_name"},{"name":"subflow.ritm.requested_for.first_name","label":"Input➛RITM➛Requested for➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name"},{"name":"fdcdc6c8-4e4e-4348-a27d-d7cd4d259af4.__dont_treat_as_error__","label":"18 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fdcdc6c8-4e4e-4348-a27d-d7cd4d259af4.__action_status__","label":"18 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"06c8d52f-d821-42f4-9a67-c89cdebe2d21.__dont_treat_as_error__","label":"16 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"06c8d52f-d821-42f4-9a67-c89cdebe2d21.__action_status__","label":"16 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.returnval","label":"5 - Call a Workflow➛Return Value","reference_display":"Return Value","type":"string","base_type":"string","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.result","label":"5 - Call a Workflow➛Result","reference_display":"Result","type":"string","base_type":"string","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.context","label":"5 - Call a Workflow➛Context","reference":"wf_context","reference_display":"Workflow Context","type":"reference","base_type":"reference","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.state","label":"5 - Call a Workflow➛State","reference_display":"State","type":"string","base_type":"string","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"489157ee-a757-45d5-92f8-9cb764b93c99.__dont_treat_as_error__","label":"8 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"489157ee-a757-45d5-92f8-9cb764b93c99.__action_status__","label":"8 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"subflow.selected_entitlement","label":"Input➛Selected Entitlement","reference":"","reference_display":"","type":"multi_small","base_type":"multi_small","column_name":"","attributes":{"uiType":"multi_small","uiTypeLabel":"Multiple Line Small Text Area","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"7a7f2eb5-a778-4851-bb72-9f803be815c0","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.ritm","label":"Input➛RITM","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","column_name":"","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"17f5cfbb-32b0-4977-8f14-0e65867a51bc","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"d0391085-a0f2-425b-89af-c2146d873215.__dont_treat_as_error__","label":"4 - Send Email➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0391085-a0f2-425b-89af-c2146d873215.__action_status__","label":"4 - Send Email➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0391085-a0f2-425b-89af-c2146d873215.email","label":"4 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"subflow.ritm.cat_item","label":"Input➛RITM➛Item","reference":"sc_cat_item","reference_display":"Catalog Item","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"cat_item"},{"name":"subflow.ritm.requested_for","label":"Input➛RITM➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for"},{"name":"f1919fc0-acd3-4e21-a53c-27880dd71619.email","label":"5 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f1919fc0-acd3-4e21-a53c-27880dd71619.__action_status__","label":"5 - Send Email➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f1919fc0-acd3-4e21-a53c-27880dd71619.__dont_treat_as_error__","label":"5 - Send Email➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"98f10cbe-cf80-452b-bc62-3ba6c259b627.__action_status__","label":"11 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"98f10cbe-cf80-452b-bc62-3ba6c259b627.__dont_treat_as_error__","label":"11 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>bd8071e71bf3d590d2dc64e1604bcb98</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Clearwater Analytics Custom Email</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:21:24</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>2fa7a9ef1bb3d590d2dc64e1604bcba1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Clearwater Analytics Custom Email</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_2fa7a9ef1bb3d590d2dc64e1604bcba1</sys_update_name>
+        <sys_updated_by>adash2</sys_updated_by>
+        <sys_updated_on>2023-02-28 04:40:05</sys_updated_on>
+        <type>subflow</type>
+        <version>1</version>
+    </sys_hub_flow>
+    <sys_variable_value action="delete_multiple" query="document_key=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2fa7a9ef1bb3d590d2dc64e1604bcba1^sys_idNOT IN27a7a9ef1bb3d590d2dc64e1604bcba2"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2fa7a9ef1bb3d590d2dc64e1604bcba1</id>
+        <name>Clearwater Analytics Custom Email</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:21:24</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>27a7a9ef1bb3d590d2dc64e1604bcba2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2022-12-22 06:21:24</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=27a7a9ef1bb3d590d2dc64e1604bcba2"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2fa7a9ef1bb3d590d2dc64e1604bcba1^sys_idNOT IN5df8ed231bf3d590d2dc64e1604bcb76,99f8e9ef1bb3d590d2dc64e1604bcb45,eafa075c1b54e914d2dc64e1604bcbb4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=multi_small,uiTypeLabel=Multiple Line Small Text Area,uiUniqueId=7a7f2eb5-a778-4851-bb72-9f803be815c0</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>selected_entitlement</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">multi_small</internal_type>
+        <label>Selected Entitlement</label>
+        <mandatory>true</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</model>
+        <model_id>2fa7a9ef1bb3d590d2dc64e1604bcba1</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:26:59</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5df8ed231bf3d590d2dc64e1604bcb76</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-20 06:03:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5df8ed231bf3d590d2dc64e1604bcb76"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=17f5cfbb-32b0-4977-8f14-0e65867a51bc</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sc_req_item</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ritm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>RITM</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</model>
+        <model_id>2fa7a9ef1bb3d590d2dc64e1604bcba1</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:26:58</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>99f8e9ef1bb3d590d2dc64e1604bcb45</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-20 06:03:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=99f8e9ef1bb3d590d2dc64e1604bcb45"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=multi_small,uiTypeLabel=Multiple Line Small Text Area,uiUniqueId=511eaec6-1b8b-43a9-88b9-ea0755b6b642</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>additional_info</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">multi_small</internal_type>
+        <label>Additional_Info</label>
+        <mandatory>true</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</model>
+        <model_id>2fa7a9ef1bb3d590d2dc64e1604bcba1</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-06 07:46:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>eafa075c1b54e914d2dc64e1604bcbb4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-20 06:03:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=eafa075c1b54e914d2dc64e1604bcbb4"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=2fa7a9ef1bb3d590d2dc64e1604bcba1^sys_idNOT IN0c7d1a921b546d14fad08556cc4bcb3f"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Trigger Event">4d3870df1b94e0103d09a82fbd4bcbed</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>c14f5994-0f1e-4c69-b01d-92c2d8b4e233</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:15</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0c7d1a921b546d14fad08556cc4bcb3f</sys_id>
+        <sys_mod_count>131</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-09-09 19:02:34</sys_updated_on>
+        <ui_id>c8c6a57b-9b24-4f57-beec-35b3b50babeb</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=0c7d1a921b546d14fad08556cc4bcb3f"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>0c7d1a921b546d14fad08556cc4bcb3f</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>887d1a921b546d14fad08556cc4bcb44</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <value>ppandey@clearwateranalytics.com, dnetherton@clearwateranalytics.com, moseland@clearwateranalytics.com</value>
+        <variable display_value="param1">4d3870df1b94e0103d09a82fbd4bcbf3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>0c7d1a921b546d14fad08556cc4bcb3f</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>c47d1a921b546d14fad08556cc4bcb44</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="table_name">0d3870df1b94e0103d09a82fbd4bcbee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>0c7d1a921b546d14fad08556cc4bcb3f</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>cc7d1a921b546d14fad08556cc4bcb43</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <value>ab.clearwater.custom.email</value>
+        <variable display_value="event_name">c938b0df1b94e0103d09a82fbd4bcb01</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=0c7d1a921b546d14fad08556cc4bcb3f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>event_name</field>
+        <id>0c7d1a921b546d14fad08556cc4bcb3f</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>047d1a921b546d14fad08556cc4bcb43</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>param1</field>
+        <id>0c7d1a921b546d14fad08556cc4bcb3f</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>887d1a921b546d14fad08556cc4bcb43</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>param2</field>
+        <id>0c7d1a921b546d14fad08556cc4bcb3f</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>4c7d1a921b546d14fad08556cc4bcb43</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 13:00:19</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value>{{subflow.selected_entitlement}},﻿
+{{subflow.ritm.requested_for.user_name}}
+{{subflow.ritm.requested_for.email}}
+{{subflow.ritm.requested_for.first_name}}
+{{subflow.ritm.requested_for.last_name}}
+{{subflow.additional_info}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>rec_sys_id</field>
+        <id>0c7d1a921b546d14fad08556cc4bcb3f</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>4c7d1a921b546d14fad08556cc4bcb42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>0c7d1a921b546d14fad08556cc4bcb3f</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>c47d1a921b546d14fad08556cc4bcb43</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0c7d1a921b546d14fad08556cc4bcb3f^sys_idNOT IN047d1a921b546d14fad08556cc4bcb42,887d1a921b546d14fad08556cc4bcb41"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>event_name</input_name>
+        <instance>0c7d1a921b546d14fad08556cc4bcb3f</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"event_name":{"scriptActive":false}}</script>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>047d1a921b546d14fad08556cc4bcb42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>rec_sys_id</input_name>
+        <instance>0c7d1a921b546d14fad08556cc4bcb3f</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"rec_sys_id":{"scriptActive":false}}</script>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:35:16</sys_created_on>
+        <sys_id>887d1a921b546d14fad08556cc4bcb41</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:35:16</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0c7d1a921b546d14fad08556cc4bcb3f"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=2fa7a9ef1bb3d590d2dc64e1604bcba1^sys_idNOT IN5fbc68611bcc6d90fad08556cc4bcbe7,8a99fa741be42d10fad08556cc4bcbb5,9c2fad671bf3d590d2dc64e1604bcb21"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">97bc68611bcc6d90fad08556cc4bcbe7</block>
+        <comment/>
+        <connected_to>c14f5994-0f1e-4c69-b01d-92c2d8b4e233</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-28 07:11:44</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5fbc68611bcc6d90fad08556cc4bcbe7</sys_id>
+        <sys_mod_count>63</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:48</sys_updated_on>
+        <ui_id>2c1a56c6-6663-490f-a361-28047a2b8582</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=5fbc68611bcc6d90fad08556cc4bcbe7"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=5fbc68611bcc6d90fad08556cc4bcbe7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5fbc68611bcc6d90fad08556cc4bcbe7"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c299fa741be42d10fad08556cc4bcbb5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>2c1a56c6-6663-490f-a361-28047a2b8582</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-20 06:03:06</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8a99fa741be42d10fad08556cc4bcbb5</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:48</sys_updated_on>
+        <ui_id>7e46d42e-32df-4b53-afd1-16e4364de099</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8a99fa741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8a99fa741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8a99fa741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d02fad671bf3d590d2dc64e1604bcb21</block>
+        <comment>If Requested Item is  Clearwater Analytics</comment>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:53:57</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9c2fad671bf3d590d2dc64e1604bcb21</sys_id>
+        <sys_mod_count>91</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:48</sys_updated_on>
+        <ui_id>c14f5994-0f1e-4c69-b01d-92c2d8b4e233</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=9c2fad671bf3d590d2dc64e1604bcb21"/>
+    <sys_element_mapping action="delete_multiple" query="id=9c2fad671bf3d590d2dc64e1604bcb21"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>9c2fad671bf3d590d2dc64e1604bcb21</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:53:57</sys_created_on>
+        <sys_id>d42fad671bf3d590d2dc64e1604bcb25</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-05 05:51:53</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{subflow.ritm.cat_item}}=46e23e0d1ba0d510fad08556cc4bcb57</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=9c2fad671bf3d590d2dc64e1604bcb21"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9c2fad671bf3d590d2dc64e1604bcb21"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1^sys_idNOT INa2fa075c1b54e914d2dc64e1604bcbb8,d1f8e9ef1bb3d590d2dc64e1604bcb4c,d5f8ed231bf3d590d2dc64e1604bcb78"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>additional_info</element>
+        <help/>
+        <hint/>
+        <label>Additional_Info</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-06 07:46:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a2fa075c1b54e914d2dc64e1604bcbb8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Additional_Info</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1_additional_info_en</sys_update_name>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-06 07:46:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ritm</element>
+        <help/>
+        <hint/>
+        <label>RITM</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:26:59</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d1f8e9ef1bb3d590d2dc64e1604bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RITM</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1_ritm_en</sys_update_name>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2022-12-22 06:26:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>selected_entitlement</element>
+        <help/>
+        <hint/>
+        <label>Selected Entitlement</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 06:26:59</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d5f8ed231bf3d590d2dc64e1604bcb78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Selected Entitlement</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1_selected_entitlement_en</sys_update_name>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2022-12-22 06:26:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>clearwater_analytics_custom_email</internal_name>
+        <label_cache>[{"name":"b6c5a9bd-0872-4106-a06f-6fba73e9c43d.__dont_treat_as_error__","label":"10 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b6c5a9bd-0872-4106-a06f-6fba73e9c43d.__action_status__","label":"10 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f2750b15-5a53-47c0-abf1-b16b32cfb3bb.__dont_treat_as_error__","label":"9 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f2750b15-5a53-47c0-abf1-b16b32cfb3bb.__action_status__","label":"9 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4ec7fe4a-85e0-4ec0-bb8c-604466a0fb74.__dont_treat_as_error__","label":"7 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4ec7fe4a-85e0-4ec0-bb8c-604466a0fb74.__action_status__","label":"7 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f44def2-6d05-497b-93c1-88c26cf88e3d.__dont_treat_as_error__","label":"5 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6f44def2-6d05-497b-93c1-88c26cf88e3d.__action_status__","label":"5 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c8c6a57b-9b24-4f57-beec-35b3b50babeb.__dont_treat_as_error__","label":"2 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c8c6a57b-9b24-4f57-beec-35b3b50babeb.__action_status__","label":"2 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"subflow.additional_info","label":"Input➛Additional_Info","reference":"","reference_display":"","type":"multi_small","base_type":"multi_small","attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"511eaec6-1b8b-43a9-88b9-ea0755b6b642"}},{"name":"subflow.ritm.requested_for.user_name","label":"Input➛RITM➛Requested for➛NT Login","reference":"","reference_display":"NT Login","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"user_name"},{"name":"subflow.ritm.requested_for.email","label":"Input➛RITM➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email"},{"name":"subflow.ritm.requested_for.last_name","label":"Input➛RITM➛Requested for➛Last name","reference":"","reference_display":"Last name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"last_name"},{"name":"subflow.ritm.requested_for.first_name","label":"Input➛RITM➛Requested for➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name"},{"name":"fdcdc6c8-4e4e-4348-a27d-d7cd4d259af4.__dont_treat_as_error__","label":"18 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fdcdc6c8-4e4e-4348-a27d-d7cd4d259af4.__action_status__","label":"18 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"06c8d52f-d821-42f4-9a67-c89cdebe2d21.__dont_treat_as_error__","label":"16 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"06c8d52f-d821-42f4-9a67-c89cdebe2d21.__action_status__","label":"16 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.returnval","label":"5 - Call a Workflow➛Return Value","reference_display":"Return Value","type":"string","base_type":"string","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.result","label":"5 - Call a Workflow➛Result","reference_display":"Result","type":"string","base_type":"string","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.context","label":"5 - Call a Workflow➛Context","reference":"wf_context","reference_display":"Workflow Context","type":"reference","base_type":"reference","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"b090cf09-217b-49aa-987b-5487e785c940.state","label":"5 - Call a Workflow➛State","reference_display":"State","type":"string","base_type":"string","attributes":{"pills_draggable_inside_block":"false","pills_draggable_outside_block":"true"}},{"name":"489157ee-a757-45d5-92f8-9cb764b93c99.__dont_treat_as_error__","label":"8 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"489157ee-a757-45d5-92f8-9cb764b93c99.__action_status__","label":"8 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"subflow.selected_entitlement","label":"Input➛Selected Entitlement","reference":"","reference_display":"","type":"multi_small","base_type":"multi_small","column_name":"","attributes":{"uiType":"multi_small","uiTypeLabel":"Multiple Line Small Text Area","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"7a7f2eb5-a778-4851-bb72-9f803be815c0","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.ritm","label":"Input➛RITM","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","column_name":"","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"17f5cfbb-32b0-4977-8f14-0e65867a51bc","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"d0391085-a0f2-425b-89af-c2146d873215.__dont_treat_as_error__","label":"4 - Send Email➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0391085-a0f2-425b-89af-c2146d873215.__action_status__","label":"4 - Send Email➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0391085-a0f2-425b-89af-c2146d873215.email","label":"4 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"subflow.ritm.cat_item","label":"Input➛RITM➛Item","reference":"sc_cat_item","reference_display":"Catalog Item","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"cat_item"},{"name":"subflow.ritm.requested_for","label":"Input➛RITM➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for"},{"name":"f1919fc0-acd3-4e21-a53c-27880dd71619.email","label":"5 - Send Email➛email","reference":"sys_email","reference_display":"Email","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f1919fc0-acd3-4e21-a53c-27880dd71619.__action_status__","label":"5 - Send Email➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f1919fc0-acd3-4e21-a53c-27880dd71619.__dont_treat_as_error__","label":"5 - Send Email➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"98f10cbe-cf80-452b-bc62-3ba6c259b627.__action_status__","label":"11 - Trigger Event➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"98f10cbe-cf80-452b-bc62-3ba6c259b627.__dont_treat_as_error__","label":"11 - Trigger Event➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Clearwater Analytics Custom Email</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>bd8071e71bf3d590d2dc64e1604bcb98</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:47</sys_updated_on>
+        <type>subflow</type>
+        <version>1</version>
+    </sys_hub_flow_snapshot>
+    <sys_variable_value action="delete_multiple" query="document_key=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=bd8071e71bf3d590d2dc64e1604bcb98^sys_idNOT INf18071e71bf3d590d2dc64e1604bcba6"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>bd8071e71bf3d590d2dc64e1604bcb98</id>
+        <name>Clearwater Analytics Custom Email</name>
+        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f18071e71bf3d590d2dc64e1604bcba6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2022-12-22 07:00:03</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f18071e71bf3d590d2dc64e1604bcba6"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=bd8071e71bf3d590d2dc64e1604bcb98^sys_idNOT INb29d43101b94e914d2dc64e1604bcb1e,c280b1e71bf3d590d2dc64e1604bcb36,f98071e71bf3d590d2dc64e1604bcba7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=multi_small,uiTypeLabel=Multiple Line Small Text Area,uiUniqueId=511eaec6-1b8b-43a9-88b9-ea0755b6b642</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>additional_info</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">multi_small</internal_type>
+        <label>Additional_Info</label>
+        <mandatory>true</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</model>
+        <model_id>bd8071e71bf3d590d2dc64e1604bcb98</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-06 07:57:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b29d43101b94e914d2dc64e1604bcb1e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-20 06:03:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b29d43101b94e914d2dc64e1604bcb1e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=multi_small,uiTypeLabel=Multiple Line Small Text Area,uiUniqueId=7a7f2eb5-a778-4851-bb72-9f803be815c0</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>selected_entitlement</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">multi_small</internal_type>
+        <label>Selected Entitlement</label>
+        <mandatory>true</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</model>
+        <model_id>bd8071e71bf3d590d2dc64e1604bcb98</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c280b1e71bf3d590d2dc64e1604bcb36</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-20 06:03:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c280b1e71bf3d590d2dc64e1604bcb36"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=17f5cfbb-32b0-4977-8f14-0e65867a51bc</attributes>
+        <audit>false</audit>
+        <calculation>(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);</calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sc_req_item</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ritm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>RITM</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</model>
+        <model_id>bd8071e71bf3d590d2dc64e1604bcb98</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f98071e71bf3d590d2dc64e1604bcba7</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-20 06:03:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f98071e71bf3d590d2dc64e1604bcba7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=bd8071e71bf3d590d2dc64e1604bcb98^sys_idNOT INa6cf1a161b546d14fad08556cc4bcb91"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Trigger Event">4d3870df1b94e0103d09a82fbd4bcbed</action_type>
+        <action_type_parent display_value="Trigger Event">de2830df1b94e0103d09a82fbd4bcb59</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>c14f5994-0f1e-4c69-b01d-92c2d8b4e233</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a6cf1a161b546d14fad08556cc4bcb91</sys_id>
+        <sys_mod_count>40</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:47</sys_updated_on>
+        <ui_id>c8c6a57b-9b24-4f57-beec-35b3b50babeb</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=a6cf1a161b546d14fad08556cc4bcb91"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>a6cf1a161b546d14fad08556cc4bcb91</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>6acf1a161b546d14fad08556cc4bcb95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <value>ppandey@clearwateranalytics.com, dnetherton@clearwateranalytics.com, moseland@clearwateranalytics.com</value>
+        <variable display_value="param1">4d3870df1b94e0103d09a82fbd4bcbf3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>a6cf1a161b546d14fad08556cc4bcb91</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>a6cf1a161b546d14fad08556cc4bcb95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="table_name">0d3870df1b94e0103d09a82fbd4bcbee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>a6cf1a161b546d14fad08556cc4bcb91</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>eecf1a161b546d14fad08556cc4bcb94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <value>ab.clearwater.custom.email</value>
+        <variable display_value="event_name">c938b0df1b94e0103d09a82fbd4bcb01</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=a6cf1a161b546d14fad08556cc4bcb91"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>event_name</field>
+        <id>a6cf1a161b546d14fad08556cc4bcb91</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>26cf1a161b546d14fad08556cc4bcb94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>param1</field>
+        <id>a6cf1a161b546d14fad08556cc4bcb91</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>aacf1a161b546d14fad08556cc4bcb94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>param2</field>
+        <id>a6cf1a161b546d14fad08556cc4bcb91</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>6ecf1a161b546d14fad08556cc4bcb94</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 13:00:35</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value>{{subflow.selected_entitlement}},﻿
+{{subflow.ritm.requested_for.user_name}}
+{{subflow.ritm.requested_for.email}}
+{{subflow.ritm.requested_for.first_name}}
+{{subflow.ritm.requested_for.last_name}}
+{{subflow.additional_info}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>rec_sys_id</field>
+        <id>a6cf1a161b546d14fad08556cc4bcb91</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>6ecf1a161b546d14fad08556cc4bcb93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value>{{subflow.ritm}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>a6cf1a161b546d14fad08556cc4bcb91</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>e6cf1a161b546d14fad08556cc4bcb94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+        <table>var__m_sys_hub_action_input_4d3870df1b94e0103d09a82fbd4bcbed</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a6cf1a161b546d14fad08556cc4bcb91^sys_idNOT IN66cf1a161b546d14fad08556cc4bcb93,6ecf1a161b546d14fad08556cc4bcb92"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>event_name</input_name>
+        <instance>a6cf1a161b546d14fad08556cc4bcb91</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"event_name":{"scriptActive":false}}</script>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>66cf1a161b546d14fad08556cc4bcb93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>rec_sys_id</input_name>
+        <instance>a6cf1a161b546d14fad08556cc4bcb91</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"rec_sys_id":{"scriptActive":false}}</script>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-12 09:45:31</sys_created_on>
+        <sys_id>6ecf1a161b546d14fad08556cc4bcb92</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-12 09:45:31</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a6cf1a161b546d14fad08556cc4bcb91"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=bd8071e71bf3d590d2dc64e1604bcb98^sys_idNOT IN7bcc2c611bcc6d90fad08556cc4bcb1b,8e80b1e71bf3d590d2dc64e1604bcb59,b4a97e741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">97bc68611bcc6d90fad08556cc4bcbe7</block>
+        <comment/>
+        <connected_to>c14f5994-0f1e-4c69-b01d-92c2d8b4e233</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-28 07:12:02</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7bcc2c611bcc6d90fad08556cc4bcb1b</sys_id>
+        <sys_mod_count>41</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:47</sys_updated_on>
+        <ui_id>2c1a56c6-6663-490f-a361-28047a2b8582</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=7bcc2c611bcc6d90fad08556cc4bcb1b"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=7bcc2c611bcc6d90fad08556cc4bcb1b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7bcc2c611bcc6d90fad08556cc4bcb1b"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d02fad671bf3d590d2dc64e1604bcb21</block>
+        <comment>If Requested Item is  Clearwater Analytics</comment>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8e80b1e71bf3d590d2dc64e1604bcb59</sys_id>
+        <sys_mod_count>56</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:47</sys_updated_on>
+        <ui_id>c14f5994-0f1e-4c69-b01d-92c2d8b4e233</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8e80b1e71bf3d590d2dc64e1604bcb59"/>
+    <sys_element_mapping action="delete_multiple" query="id=8e80b1e71bf3d590d2dc64e1604bcb59"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>8e80b1e71bf3d590d2dc64e1604bcb59</id>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:04</sys_created_on>
+        <sys_id>4680b1e71bf3d590d2dc64e1604bcb5d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-05 05:52:03</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{subflow.ritm.cat_item}}=46e23e0d1ba0d510fad08556cc4bcb57</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8e80b1e71bf3d590d2dc64e1604bcb59"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8e80b1e71bf3d590d2dc64e1604bcb59"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c299fa741be42d10fad08556cc4bcbb5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Clearwater Analytics Custom Email">bd8071e71bf3d590d2dc64e1604bcb98</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>2c1a56c6-6663-490f-a361-28047a2b8582</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-20 06:03:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b4a97e741be42d10fad08556cc4bcbb5</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:47</sys_updated_on>
+        <ui_id>7e46d42e-32df-4b53-afd1-16e4364de099</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=b4a97e741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=b4a97e741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b4a97e741be42d10fad08556cc4bcbb5"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98^sys_idNOT IN8a80b1e71bf3d590d2dc64e1604bcb32,8f9d43101b94e914d2dc64e1604bcb35,ce80b1e71bf3d590d2dc64e1604bcb39"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ritm</element>
+        <help/>
+        <hint/>
+        <label>RITM</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8a80b1e71bf3d590d2dc64e1604bcb32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RITM</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98_ritm_en</sys_update_name>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2022-12-22 07:00:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>additional_info</element>
+        <help/>
+        <hint/>
+        <label>Additional_Info</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2023-01-06 07:57:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8f9d43101b94e914d2dc64e1604bcb35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Additional_Info</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98_additional_info_en</sys_update_name>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-01-06 07:57:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>selected_entitlement</element>
+        <help/>
+        <hint/>
+        <label>Selected Entitlement</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ce80b1e71bf3d590d2dc64e1604bcb39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Selected Entitlement</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98_selected_entitlement_en</sys_update_name>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2022-12-22 07:00:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_bd8071e71bf3d590d2dc64e1604bcb98"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2fa7a9ef1bb3d590d2dc64e1604bcba1</sys_id>
+        <latest_snapshot>bd8071e71bf3d590d2dc64e1604bcb98</latest_snapshot>
+        <compiler_build>glide-xanadu-07-02-2024__patch9b-07-28-2025_08-07-2025_0908.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2fa7a9ef1bb3d590d2dc64e1604bcba1"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2fa7a9ef1bb3d590d2dc64e1604bcba1^sys_idNOT IN1280b1e71bf3d590d2dc64e1604bcbf6"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_subflow_plan","id":"1280b1e71bf3d590d2dc64e1604bcbf6","name":"plan","plan_signature":null}}</plan>
+        <plan_id display_value="Clearwater Analytics Custom Email">2fa7a9ef1bb3d590d2dc64e1604bcba1</plan_id>
+        <snapshot>950fb40b3bbbee108aceedfa16e45af6</snapshot>
+        <sys_class_name>sys_flow_subflow_plan</sys_class_name>
+        <sys_created_by>ahanga</sys_created_by>
+        <sys_created_on>2022-12-22 07:00:05</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>1280b1e71bf3d590d2dc64e1604bcbf6</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2023-02-24 07:17:48</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>
