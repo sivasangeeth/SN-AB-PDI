@@ -33,32 +33,34 @@
         <sys_class_name>sys_hub_flow</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:13:20</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>ac363eed87f9b590345bed783cbb35dc</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Twilio Call - (Do not use)</sys_name>
         <sys_overrides/>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name>sys_hub_flow_ac363eed87f9b590345bed783cbb35dc</sys_update_name>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2023-10-10 13:23:06</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-18 07:49:47</sys_updated_on>
         <type>flow</type>
+        <updation_source/>
         <version>1</version>
     </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=ac363eed87f9b590345bed783cbb35dc"/>
     <sys_variable_value action="delete_multiple" query="document_key=ac363eed87f9b590345bed783cbb35dc"/>
     <sys_flow_record_trigger action="INSERT_OR_UPDATE">
         <active>true</active>
-        <condition table="incident">caller_id=b3d3a4750a0a3c500140196b4bbca361^cmdb_ci=13a7ea9a1bbf2550fad08556cc4bcb29<item display_table="sys_user" display_value="Padmanabhannair, Ajait" endquery="false" field="caller_id" goto="false" newquery="false" operator="=" or="false" value="b3d3a4750a0a3c500140196b4bbca361"/>
-            <item display_table="cmdb_ci" display_value="NDA - New Data Authority" endquery="false" field="cmdb_ci" goto="false" newquery="false" operator="=" or="false" value="13a7ea9a1bbf2550fad08556cc4bcb29"/>
+        <condition table="incident">caller_id=b3d3a4750a0a3c500140196b4bbca361^cmdb_ci=13a7ea9a1bbf2550fad08556cc4bcb29<item endquery="false" field="caller_id" goto="false" newquery="false" operator="=" or="false" value="b3d3a4750a0a3c500140196b4bbca361"/>
+            <item endquery="false" field="cmdb_ci" goto="false" newquery="false" operator="=" or="false" value="13a7ea9a1bbf2550fad08556cc4bcb29"/>
         </condition>
         <name/>
         <on_delete>false</on_delete>
         <on_insert>false</on_insert>
         <on_update>true</on_update>
+        <published_version/>
         <run_flow_in>background</run_flow_in>
         <run_on_extended>false</run_on_extended>
         <run_when_setting>both</run_when_setting>
@@ -67,20 +69,16 @@
         <sys_class_name>sys_flow_record_trigger</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:19:16</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>67873e65873db590345bed783cbb353e</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
         <sys_overrides/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:16</sys_updated_on>
         <table>incident</table>
+        <trigger_definition/>
     </sys_flow_record_trigger>
     <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
         <active>false</active>
@@ -101,18 +99,11 @@
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
         <id>ac363eed87f9b590345bed783cbb35dc</id>
         <name>Twilio Call - (Do not use)</name>
-        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:13:20</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>20363eed87f9b590345bed783cbb35de</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:13:20</sys_updated_on>
     </sys_flow_cat_variable_model>
@@ -124,12 +115,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -180,13 +171,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:17:54</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>6737b2e1873db590345bed783cbb359c</sys_id>
         <sys_mod_count>3</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -210,12 +199,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -266,13 +255,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:19:11</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>d687f665873db590345bed783cbb356d</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -296,12 +283,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -352,13 +339,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:17:54</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e337b2e1873db590345bed783cbb3598</sys_id>
         <sys_mod_count>3</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -383,26 +368,21 @@
         <comment/>
         <display_text/>
         <flow display_value="Twilio Call - (Do not use)">ac363eed87f9b590345bed783cbb35dc</flow>
+        <generation_source/>
         <name>Updated</name>
         <remote_sys_id/>
-        <sys_class_name>sys_hub_trigger_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:19:11</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>5a873a65873db590345bed783cbb357a</sys_id>
         <sys_mod_count>2</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:16</sys_updated_on>
         <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
         <trigger_inputs/>
         <trigger_outputs/>
         <trigger_type>record_update</trigger_type>
+        <updation_source/>
     </sys_hub_trigger_instance>
     <sys_variable_value action="delete_multiple" query="document_key=5a873a65873db590345bed783cbb357a"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -437,7 +417,7 @@
     <sys_hub_action_instance action="delete_multiple" query="flow=ac363eed87f9b590345bed783cbb35dc^sys_idNOT IN3b37b2e1873db590345bed783cbb35c0"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_type display_value="Make a Call Without Recording">f43eb5f07307730021704a2214f6a72e</action_type>
+        <action_type display_value="">f43eb5f07307730021704a2214f6a72e</action_type>
         <action_type_parent/>
         <attributes/>
         <comment/>
@@ -449,18 +429,13 @@
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:17:55</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>3b37b2e1873db590345bed783cbb35c0</sys_id>
         <sys_mod_count>12</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2023-10-10 13:20:11</sys_updated_on>
         <ui_id>c695d7da-a3ba-467a-b0b4-f4fc96ffc613</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=3b37b2e1873db590345bed783cbb35c0"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -475,7 +450,7 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:17:55</sys_updated_on>
         <value>+16156746848</value>
-        <variable display_value="To">f83eb5f07307730021704a2214f6a734</variable>
+        <variable display_value="">f83eb5f07307730021704a2214f6a734</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -489,7 +464,7 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:17:55</sys_updated_on>
         <value>+16292056511</value>
-        <variable display_value="From">383eb5f07307730021704a2214f6a72f</variable>
+        <variable display_value="">383eb5f07307730021704a2214f6a72f</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -503,7 +478,7 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:17:55</sys_updated_on>
         <value>http://w10xdclfr80973.ac.lp.acml.com/twilioxml/twilio_file.xml</value>
-        <variable display_value="TwiML Instructions URL">f43eb5f07307730021704a2214f6a739</variable>
+        <variable display_value="">f43eb5f07307730021704a2214f6a739</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -517,16 +492,14 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:17:55</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewCall</value>
-        <variable display_value="Voice Status Callback URL">164fc51c731b330021704a2214f6a7ff</variable>
+        <variable display_value="">164fc51c731b330021704a2214f6a7ff</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_input_f43eb5f07307730021704a2214f6a72e^id=3b37b2e1873db590345bed783cbb35c0"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=3b37b2e1873db590345bed783cbb35c0"/>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=3b37b2e1873db590345bed783cbb35c0"/>
     <sys_hub_flow_logic action="delete_multiple" query="flow=ac363eed87f9b590345bed783cbb35dc"/>
     <sys_hub_sub_flow_instance action="delete_multiple" query="flow=ac363eed87f9b590345bed783cbb35dc"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=ac363eed87f9b590345bed783cbb35dc"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=ac363eed87f9b590345bed783cbb35dc"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_ac363eed87f9b590345bed783cbb35dc^sys_idNOT IN6737b2e1873db590345bed783cbb359b,de87f665873db590345bed783cbb356f,e337b2e1873db590345bed783cbb359e"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>current</element>
         <help/>
@@ -538,15 +511,13 @@
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:17:54</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>6737b2e1873db590345bed783cbb359b</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_ac363eed87f9b590345bed783cbb35dc_current_en</sys_update_name>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:17:54</sys_updated_on>
         <url/>
@@ -563,15 +534,13 @@
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:19:11</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>de87f665873db590345bed783cbb356f</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_ac363eed87f9b590345bed783cbb35dc_changed_fields_en</sys_update_name>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:11</sys_updated_on>
         <url/>
@@ -588,22 +557,19 @@
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:17:54</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e337b2e1873db590345bed783cbb359e</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_ac363eed87f9b590345bed783cbb35dc_table_name_en</sys_update_name>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:17:54</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ac363eed87f9b590345bed783cbb35dc"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_ac363eed87f9b590345bed783cbb35dc"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ac363eed87f9b590345bed783cbb35dc"/>
     <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -633,15 +599,14 @@
         <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:03</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>7d473ee1873db590345bed783cbb35c2</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -649,24 +614,18 @@
         <type>flow</type>
         <version>1</version>
     </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=7d473ee1873db590345bed783cbb35c2"/>
     <sys_variable_value action="delete_multiple" query="document_key=7d473ee1873db590345bed783cbb35c2"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=7d473ee1873db590345bed783cbb35c2"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=7d473ee1873db590345bed783cbb35c2^sys_idNOT IN3d473ee1873db590345bed783cbb35c3"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
         <id>7d473ee1873db590345bed783cbb35c2</id>
         <name>Twilio Call - (Do not use)</name>
-        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:03</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>3d473ee1873db590345bed783cbb35c3</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:03</sys_updated_on>
     </sys_flow_cat_variable_model>
@@ -678,12 +637,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -734,13 +693,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>4647bee1873db590345bed783cbb3502</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -764,12 +721,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -820,13 +777,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:03</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>79473ee1873db590345bed783cbb35d1</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -850,12 +805,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -906,13 +861,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:19:13</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>fe877a65873db590345bed783cbb3593</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -937,26 +890,21 @@
         <comment/>
         <display_text/>
         <flow display_value="Twilio Call - (Do not use)">7d473ee1873db590345bed783cbb35c2</flow>
+        <generation_source/>
         <name>Updated</name>
         <remote_sys_id/>
-        <sys_class_name>sys_hub_trigger_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:05</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>8a47bee1873db590345bed783cbb3532</sys_id>
         <sys_mod_count>6</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:16</sys_updated_on>
         <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
         <trigger_inputs/>
         <trigger_outputs/>
         <trigger_type>record_update</trigger_type>
+        <updation_source/>
     </sys_hub_trigger_instance>
     <sys_variable_value action="delete_multiple" query="document_key=8a47bee1873db590345bed783cbb3532"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1019,8 +967,8 @@
     <sys_hub_action_instance action="delete_multiple" query="flow=7d473ee1873db590345bed783cbb35c2^sys_idNOT INca47bee1873db590345bed783cbb352f"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_type display_value="Make a Call Without Recording">f43eb5f07307730021704a2214f6a72e</action_type>
-        <action_type_parent display_value="Make a Call Without Recording">d8cf04a87303730021704a2214f6a704</action_type_parent>
+        <action_type display_value="">f43eb5f07307730021704a2214f6a72e</action_type>
+        <action_type_parent display_value="">d8cf04a87303730021704a2214f6a704</action_type_parent>
         <attributes/>
         <comment/>
         <display_text/>
@@ -1031,18 +979,13 @@
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>ca47bee1873db590345bed783cbb352f</sys_id>
         <sys_mod_count>6</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:13</sys_updated_on>
         <ui_id>c695d7da-a3ba-467a-b0b4-f4fc96ffc613</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=ca47bee1873db590345bed783cbb352f"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1057,7 +1000,7 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:04</sys_updated_on>
         <value>+16156746848</value>
-        <variable display_value="To">f83eb5f07307730021704a2214f6a734</variable>
+        <variable display_value="">f83eb5f07307730021704a2214f6a734</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -1071,7 +1014,7 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:04</sys_updated_on>
         <value>+16292056511</value>
-        <variable display_value="From">383eb5f07307730021704a2214f6a72f</variable>
+        <variable display_value="">383eb5f07307730021704a2214f6a72f</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -1085,7 +1028,7 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:05</sys_updated_on>
         <value>http://w10xdclfr80973.ac.lp.acml.com/twilioxml/twilio_file.xml</value>
-        <variable display_value="TwiML Instructions URL">f43eb5f07307730021704a2214f6a739</variable>
+        <variable display_value="">f43eb5f07307730021704a2214f6a739</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -1099,16 +1042,14 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:05</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewCall</value>
-        <variable display_value="Voice Status Callback URL">164fc51c731b330021704a2214f6a7ff</variable>
+        <variable display_value="">164fc51c731b330021704a2214f6a7ff</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_input_f43eb5f07307730021704a2214f6a72e^id=ca47bee1873db590345bed783cbb352f"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=ca47bee1873db590345bed783cbb352f"/>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=ca47bee1873db590345bed783cbb352f"/>
     <sys_hub_flow_logic action="delete_multiple" query="flow=7d473ee1873db590345bed783cbb35c2"/>
     <sys_hub_sub_flow_instance action="delete_multiple" query="flow=7d473ee1873db590345bed783cbb35c2"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=7d473ee1873db590345bed783cbb35c2"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=7d473ee1873db590345bed783cbb35c2"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_7d473ee1873db590345bed783cbb35c2^sys_idNOT IN0e477ee1873db590345bed783cbb35fe,76877a65873db590345bed783cbb35a4,ce47bee1873db590345bed783cbb3505"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>current</element>
         <help/>
@@ -1120,15 +1061,13 @@
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>0e477ee1873db590345bed783cbb35fe</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_7d473ee1873db590345bed783cbb35c2_current_en</sys_update_name>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:04</sys_updated_on>
         <url/>
@@ -1145,15 +1084,13 @@
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:19:13</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>76877a65873db590345bed783cbb35a4</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_7d473ee1873db590345bed783cbb35c2_changed_fields_en</sys_update_name>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:13</sys_updated_on>
         <url/>
@@ -1170,22 +1107,19 @@
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>ce47bee1873db590345bed783cbb3505</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_7d473ee1873db590345bed783cbb35c2_table_name_en</sys_update_name>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:18:04</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7d473ee1873db590345bed783cbb35c2"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_7d473ee1873db590345bed783cbb35c2"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7d473ee1873db590345bed783cbb35c2"/>
     <sys_hub_flow action="UPDATE">
         <sys_id>ac363eed87f9b590345bed783cbb35dc</sys_id>
@@ -1198,20 +1132,14 @@
         <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"aa47bee1873db590345bed783cbb35e7","name":"plan","plan_signature":null}}</plan>
         <plan_id>ac363eed87f9b590345bed783cbb35dc</plan_id>
         <snapshot>89c7f229873db590345bed783cbb35ab</snapshot>
-        <sys_class_name>sys_flow_trigger_plan</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2023-10-10 13:18:06</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>aa47bee1873db590345bed783cbb35e7</sys_id>
         <sys_mod_count>1</sys_mod_count>
-        <sys_name/>
         <sys_overrides/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2023-10-10 13:19:16</sys_updated_on>
         <trigger display_value="">67873e65873db590345bed783cbb353e</trigger>

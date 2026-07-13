@@ -33,33 +33,35 @@
         <sys_class_name>sys_hub_flow</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-27 21:39:55</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>cf0dc9691b815c503d09a82fbd4bcbc4</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Twilio Push SMS</sys_name>
         <sys_overrides/>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name>sys_hub_flow_cf0dc9691b815c503d09a82fbd4bcbc4</sys_update_name>
-        <sys_updated_by>ahanga</sys_updated_by>
-        <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-18 07:50:30</sys_updated_on>
         <type>flow</type>
+        <updation_source/>
         <version>1</version>
     </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=cf0dc9691b815c503d09a82fbd4bcbc4"/>
     <sys_variable_value action="delete_multiple" query="document_key=cf0dc9691b815c503d09a82fbd4bcbc4"/>
     <sys_flow_record_trigger action="INSERT_OR_UPDATE">
         <active>true</active>
         <condition table="incident">urgencyIN1,2^opened_by=d4f84dd449ec028014459af44d823654^contact_type=Web service integration<item display_value="1,2" endquery="false" field="urgency" goto="false" newquery="false" operator="IN" or="false" value="1,2"/>
-            <item display_table="sys_user" display_value="System, PCS" endquery="false" field="opened_by" goto="false" newquery="false" operator="=" or="false" value="d4f84dd449ec028014459af44d823654"/>
+            <item endquery="false" field="opened_by" goto="false" newquery="false" operator="=" or="false" value="d4f84dd449ec028014459af44d823654"/>
             <item display_value="Web service integration" endquery="false" field="contact_type" goto="false" newquery="false" operator="=" or="false" value="Web service integration"/>
         </condition>
         <name/>
         <on_delete>false</on_delete>
         <on_insert>true</on_insert>
         <on_update>true</on_update>
+        <published_version/>
         <run_flow_in>background</run_flow_in>
         <run_on_extended>false</run_on_extended>
         <run_when_setting>both</run_when_setting>
@@ -68,20 +70,16 @@
         <sys_class_name>sys_flow_record_trigger</sys_class_name>
         <sys_created_by>ahanga</sys_created_by>
         <sys_created_on>2023-09-25 17:42:16</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>06e3a23c97e57950c08353b00153af58</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
         <sys_overrides/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:16</sys_updated_on>
         <table>incident</table>
+        <trigger_definition/>
     </sys_flow_record_trigger>
     <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -102,18 +100,11 @@
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
         <id>cf0dc9691b815c503d09a82fbd4bcbc4</id>
         <name>Twilio Push SMS</name>
-        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-27 21:39:55</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>c70dc9691b815c503d09a82fbd4bcbc7</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-27 21:39:55</sys_updated_on>
     </sys_flow_cat_variable_model>
@@ -125,12 +116,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -181,13 +172,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 18:20:24</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>12f82d311b8190903d09a82fbd4bcb98</sys_id>
         <sys_mod_count>63</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
@@ -211,12 +200,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -267,13 +256,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 18:20:24</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>5ef82d311b8190903d09a82fbd4bcb8f</sys_id>
         <sys_mod_count>63</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
@@ -297,12 +284,12 @@
         <array_denormalized>false</array_denormalized>
         <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -353,13 +340,11 @@
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>aawadh</sys_created_by>
         <sys_created_on>2021-03-03 06:45:05</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>816d3b1bdb6e6c107658a573059619a5</sys_id>
         <sys_mod_count>31</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -384,26 +369,21 @@
         <comment/>
         <display_text/>
         <flow display_value="Twilio Push SMS">cf0dc9691b815c503d09a82fbd4bcbc4</flow>
+        <generation_source/>
         <name>Created or Updated</name>
         <remote_sys_id/>
-        <sys_class_name>sys_hub_trigger_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 18:20:24</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>92f82d311b8190903d09a82fbd4bcb9e</sys_id>
         <sys_mod_count>137</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:16</sys_updated_on>
         <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
         <trigger_inputs/>
         <trigger_outputs/>
         <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
     </sys_hub_trigger_instance>
     <sys_variable_value action="delete_multiple" query="document_key=92f82d311b8190903d09a82fbd4bcb9e"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -465,18 +445,13 @@
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:07:52</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>168949801ba2d0943d09a82fbd4bcb41</sys_id>
         <sys_mod_count>240</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>ac568a2a-9020-4825-a43c-0cafde974375</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=168949801ba2d0943d09a82fbd4bcb41"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -653,18 +628,13 @@
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:10:56</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>5c009afd1b0590903d09a82fbd4bcbb6</sys_id>
         <sys_mod_count>332</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>fa0dddec-a62a-4b8c-bcb9-ea3f5653f613</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=5c009afd1b0590903d09a82fbd4bcbb6"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -722,8 +692,7 @@
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=5c009afd1b0590903d09a82fbd4bcbb6"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_inputs/>
-        <action_type display_value="Send SMS">6d67c7c0736633004b134a2214f6a76d</action_type>
+        <action_type display_value="">6d67c7c0736633004b134a2214f6a76d</action_type>
         <action_type_parent/>
         <attributes/>
         <comment/>
@@ -735,18 +704,13 @@
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 17:31:41</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>6983fcc81bee90943d09a82fbd4bcb91</sys_id>
         <sys_mod_count>250</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>7ae458da-61fe-4a68-a856-84f07b70b305</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=6983fcc81bee90943d09a82fbd4bcb91"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -761,102 +725,8 @@
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2021-01-26 22:46:49</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewSms</value>
-        <variable display_value="SMS Status Callback URL">e167c7c0736633004b134a2214f6a791</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a791</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="id=6983fcc81bee90943d09a82fbd4bcb91"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 18:29:29</sys_created_on>
-        <sys_id>d0c049801b62d0943d09a82fbd4bcb92</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 18:29:29</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{316b5c2f-7792-4d32-a3d3-f7251f5cb57c.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 19:07:59</sys_created_on>
-        <sys_id>549989801ba2d0943d09a82fbd4bcbb6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 19:07:59</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{316b5c2f-7792-4d32-a3d3-f7251f5cb57c.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>sms_status_callback_url</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2021-01-26 22:46:49</sys_created_on>
-        <sys_id>4e404608dbce64107658a57305961945</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-01-26 22:46:49</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 18:29:29</sys_created_on>
-        <sys_id>0cc049801b62d0943d09a82fbd4bcb91</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 18:34:31</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>This is a test message for Group Manager, Please ignore!!
-A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
- 
-To acknowledge and be assigned to this issue, reply "yes". To escalate to the next available contact, reply "no".</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 19:07:59</sys_created_on>
-        <sys_id>909989801ba2d0943d09a82fbd4bcbb6</sys_id>
-        <sys_mod_count>4</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-03-05 03:35:17</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
- 
-Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 18:29:29</sys_created_on>
-        <sys_id>94c049801b62d0943d09a82fbd4bcb92</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 18:29:29</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{316b5c2f-7792-4d32-a3d3-f7251f5cb57c.to}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>6983fcc81bee90943d09a82fbd4bcb91</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 19:07:59</sys_created_on>
-        <sys_id>189989801ba2d0943d09a82fbd4bcbb6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 19:07:59</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{316b5c2f-7792-4d32-a3d3-f7251f5cb57c.to}}</value>
-    </sys_element_mapping>
     <sys_hub_input_scripts action="delete_multiple" query="instance=6983fcc81bee90943d09a82fbd4bcb91"/>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=6983fcc81bee90943d09a82fbd4bcb91"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
@@ -873,18 +743,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2022-02-08 21:06:26</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>9d425cf18725c55c5063b8c9cebb35f8</sys_id>
         <sys_mod_count>48</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>4cccae14-1d01-4dfc-aa64-9a74323556fd</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=9d425cf18725c55c5063b8c9cebb35f8"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -920,8 +785,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=9d425cf18725c55c5063b8c9cebb35f8"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_inputs/>
-        <action_type display_value="Send SMS">6d67c7c0736633004b134a2214f6a76d</action_type>
+        <action_type display_value="">6d67c7c0736633004b134a2214f6a76d</action_type>
         <action_type_parent/>
         <attributes/>
         <comment/>
@@ -933,18 +797,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:10:56</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>a8009afd1b0590903d09a82fbd4bcbbb</sys_id>
         <sys_mod_count>332</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>b822857e-efb6-4557-a0a2-3517d9d2d3cd</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=a8009afd1b0590903d09a82fbd4bcbbb"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -959,7 +818,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2020-10-06 20:07:14</sys_updated_on>
         <value/>
-        <variable display_value="To">e167c7c0736633004b134a2214f6a774</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a774</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -973,7 +832,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-06-25 14:33:00</sys_updated_on>
         <value/>
-        <variable display_value="Text Message">ed67c7c0736633004b134a2214f6a778</variable>
+        <variable display_value="">ed67c7c0736633004b134a2214f6a778</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -987,7 +846,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-06-25 14:33:00</sys_updated_on>
         <value/>
-        <variable display_value="From">ed67c7c0736633004b134a2214f6a76e</variable>
+        <variable display_value="">ed67c7c0736633004b134a2214f6a76e</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -1001,7 +860,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2021-03-15 20:38:20</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewSms</value>
-        <variable display_value="SMS Status Callback URL">e167c7c0736633004b134a2214f6a791</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a791</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -1015,109 +874,8 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 22:34:33</sys_updated_on>
         <value>600</value>
-        <variable display_value="Validity Period">a167c7c0736633004b134a2214f6a78a</variable>
+        <variable display_value="">a167c7c0736633004b134a2214f6a78a</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="id=a8009afd1b0590903d09a82fbd4bcbbb"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:10:56</sys_created_on>
-        <sys_id>24009afd1b0590903d09a82fbd4bcbbe</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-05-28 21:10:56</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{fa0dddec-a62a-4b8c-bcb9-ea3f5653f613.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:12:01</sys_created_on>
-        <sys_id>104052311b4590903d09a82fbd4bcb17</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-06-25 14:33:00</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{fa0dddec-a62a-4b8c-bcb9-ea3f5653f613.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>sms_status_callback_url</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-09-21 20:38:20</sys_created_on>
-        <sys_id>35f0e30f1bdf9c50f1378487dc4bcb2d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-09-21 20:38:20</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:10:56</sys_created_on>
-        <sys_id>60009afd1b0590903d09a82fbd4bcbbe</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-05-28 21:10:56</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{Created or Updated_1.current.short_description}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:12:01</sys_created_on>
-        <sys_id>5c4052311b4590903d09a82fbd4bcb16</sys_id>
-        <sys_mod_count>15</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-03-05 03:35:16</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
-
-Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:10:56</sys_created_on>
-        <sys_id>e4009afd1b0590903d09a82fbd4bcbbe</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-05-28 21:10:56</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{fa0dddec-a62a-4b8c-bcb9-ea3f5653f613.to}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:12:01</sys_created_on>
-        <sys_id>d04052311b4590903d09a82fbd4bcb17</sys_id>
-        <sys_mod_count>6</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-10-06 20:07:14</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{fa0dddec-a62a-4b8c-bcb9-ea3f5653f613.to}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>validity_period</field>
-        <id>a8009afd1b0590903d09a82fbd4bcbbb</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 22:34:33</sys_created_on>
-        <sys_id>5123eef11b8590903d09a82fbd4bcb4f</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-05-28 22:34:33</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
     <sys_hub_input_scripts action="delete_multiple" query="instance=a8009afd1b0590903d09a82fbd4bcbbb^sys_idNOT IN2c009afd1b0590903d09a82fbd4bcbbc"/>
     <sys_hub_input_scripts action="INSERT_OR_UPDATE">
         <active>false</active>
@@ -1135,8 +893,7 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=a8009afd1b0590903d09a82fbd4bcbbb"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_inputs/>
-        <action_type display_value="Send SMS">6d67c7c0736633004b134a2214f6a76d</action_type>
+        <action_type display_value="">6d67c7c0736633004b134a2214f6a76d</action_type>
         <action_type_parent/>
         <attributes/>
         <comment/>
@@ -1148,18 +905,13 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-07-24 18:58:14</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>ac445fc41b5294143d09a82fbd4bcb88</sys_id>
         <sys_mod_count>278</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>c74f83f8-8868-4cb7-b422-9cc335f19130</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=ac445fc41b5294143d09a82fbd4bcb88"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1174,7 +926,7 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2020-08-03 04:33:59</sys_updated_on>
         <value/>
-        <variable display_value="To">e167c7c0736633004b134a2214f6a774</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a774</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -1188,104 +940,8 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2021-01-26 22:46:49</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewSms</value>
-        <variable display_value="SMS Status Callback URL">e167c7c0736633004b134a2214f6a791</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a791</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="id=ac445fc41b5294143d09a82fbd4bcb88"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-07-24 18:58:15</sys_created_on>
-        <sys_id>e0445fc41b5294143d09a82fbd4bcb8b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-07-24 18:58:15</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{d4d3261b-554e-40db-831e-c701fb2e562f.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-03 04:17:43</sys_created_on>
-        <sys_id>e39a6bc71bd6585007c8fd98cc4bcb76</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-03 04:17:43</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{d4d3261b-554e-40db-831e-c701fb2e562f.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>sms_status_callback_url</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2021-01-26 22:46:49</sys_created_on>
-        <sys_id>ce404608dbce64107658a5730596192a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-01-26 22:46:49</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-07-24 18:58:15</sys_created_on>
-        <sys_id>20445fc41b5294143d09a82fbd4bcb8b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-07-24 18:58:15</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>This is a test message, Please ignore!!
-An Incident has been opened for {{Created or Updated_1.current.cmdb_ci.name}}
-
-Incident #{{Created or Updated_1.current.number}}
-Short Description :
-{{Created or Updated_1.current.short_description}}
-Prority: {{Created or Updated_1.current.priority}}
-Environment: DEV</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-03 04:17:43</sys_created_on>
-        <sys_id>239a6bc71bd6585007c8fd98cc4bcb76</sys_id>
-        <sys_mod_count>7</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-03-05 03:35:16</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
- 
-Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-07-24 18:58:15</sys_created_on>
-        <sys_id>a4445fc41b5294143d09a82fbd4bcb8b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-07-24 18:58:15</sys_updated_on>
-        <table>var__m_sys_hub_action_input_10154780736633004b134a2214f6a731</table>
-        <value>{{d4d3261b-554e-40db-831e-c701fb2e562f.to}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>ac445fc41b5294143d09a82fbd4bcb88</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-03 04:17:43</sys_created_on>
-        <sys_id>a79a6bc71bd6585007c8fd98cc4bcb76</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-03 04:33:59</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{d4d3261b-554e-40db-831e-c701fb2e562f.to}}</value>
-    </sys_element_mapping>
     <sys_hub_input_scripts action="delete_multiple" query="instance=ac445fc41b5294143d09a82fbd4bcb88"/>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=ac445fc41b5294143d09a82fbd4bcb88"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
@@ -1303,18 +959,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-07-24 18:55:40</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>aea353c41b5294143d09a82fbd4bcbdc</sys_id>
         <sys_mod_count>280</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>d4d3261b-554e-40db-831e-c701fb2e562f</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=aea353c41b5294143d09a82fbd4bcbdc"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1411,18 +1062,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 17:31:41</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e183fcc81bee90943d09a82fbd4bcb8c</sys_id>
         <sys_mod_count>250</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>system</sys_updated_by>
         <sys_updated_on>2024-08-04 13:33:27</sys_updated_on>
         <ui_id>316b5c2f-7792-4d32-a3d3-f7251f5cb57c</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=e183fcc81bee90943d09a82fbd4bcb8c"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1540,18 +1186,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2022-02-08 21:06:26</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>15425cf18725c55c5063b8c9cebb35d8</sys_id>
         <sys_mod_count>12</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
         <ui_id>f0183fd8-4976-462a-8348-b23bd5c6e2b8</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1609,18 +1250,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-07-24 18:55:40</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>22a353c41b5294143d09a82fbd4bcbca</sys_id>
         <sys_mod_count>116</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
         <ui_id>3c91e986-4ad3-40c5-86f5-970ff4c1d52c</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1678,18 +1314,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 17:31:42</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>2983fcc81bee90943d09a82fbd4bcb93</sys_id>
         <sys_mod_count>104</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
         <ui_id>4c710ac3-4ace-4107-939d-cc58baa0cd1f</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1733,18 +1364,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-07-24 18:55:40</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>2aa353c41b5294143d09a82fbd4bcbde</sys_id>
         <sys_mod_count>118</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
         <ui_id>b249a2d2-2560-4cde-aa16-d27f1f42eb01</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1788,18 +1414,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2022-02-08 21:06:25</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>c1421cf18725c55c5063b8c9cebb35db</sys_id>
         <sys_mod_count>12</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:16</sys_updated_on>
         <ui_id>4af080bf-ca23-4c76-a602-22e0bb8f12d6</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1828,18 +1449,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 17:31:42</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e983fcc81bee90943d09a82fbd4bcb97</sys_id>
         <sys_mod_count>104</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
         <ui_id>87d12c06-feab-4ea1-b26f-2ee4a3a06cfd</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1883,18 +1499,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 17:31:41</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>ed83fcc81bee90943d09a82fbd4bcb85</sys_id>
         <sys_mod_count>104</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:17</sys_updated_on>
         <ui_id>f2f16d48-cdcd-4f81-ab02-49726ed15165</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -1933,7 +1544,6 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
     <sys_hub_sub_flow_instance action="delete_multiple" query="flow=cf0dc9691b815c503d09a82fbd4bcbc4"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=cf0dc9691b815c503d09a82fbd4bcbc4"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=cf0dc9691b815c503d09a82fbd4bcbc4"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_cf0dc9691b815c503d09a82fbd4bcbc4^sys_idNOT IN12f82d311b8190903d09a82fbd4bcb9c,5ef82d311b8190903d09a82fbd4bcb96,856d3b1bdb6e6c107658a573059619a9"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>table_name</element>
         <help/>
@@ -1945,15 +1555,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 18:20:24</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>12f82d311b8190903d09a82fbd4bcb9c</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_cf0dc9691b815c503d09a82fbd4bcbc4_table_name_en</sys_update_name>
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 18:20:24</sys_updated_on>
         <url/>
@@ -1970,15 +1578,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 18:20:24</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>5ef82d311b8190903d09a82fbd4bcb96</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_cf0dc9691b815c503d09a82fbd4bcbc4_current_en</sys_update_name>
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 18:20:24</sys_updated_on>
         <url/>
@@ -1995,22 +1601,19 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>aawadh</sys_created_by>
         <sys_created_on>2021-03-03 06:45:05</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>856d3b1bdb6e6c107658a573059619a9</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_cf0dc9691b815c503d09a82fbd4bcbc4_changed_fields_en</sys_update_name>
         <sys_updated_by>aawadh</sys_updated_by>
         <sys_updated_on>2021-03-03 06:45:05</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cf0dc9691b815c503d09a82fbd4bcbc4"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_cf0dc9691b815c503d09a82fbd4bcbc4"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cf0dc9691b815c503d09a82fbd4bcbc4"/>
     <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -2040,15 +1643,14 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>544052311b4590903d09a82fbd4bcb6d</sys_id>
         <sys_mod_count>31</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
@@ -2056,24 +1658,18 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <type>flow</type>
         <version>1</version>
     </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=544052311b4590903d09a82fbd4bcb6d"/>
     <sys_variable_value action="delete_multiple" query="document_key=544052311b4590903d09a82fbd4bcb6d"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=544052311b4590903d09a82fbd4bcb6d"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=544052311b4590903d09a82fbd4bcb6d^sys_idNOT INe44052311b4590903d09a82fbd4bcb6e"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
         <id>544052311b4590903d09a82fbd4bcb6d</id>
         <name>Twilio Push SMS</name>
-        <sys_class_name>sys_flow_cat_variable_model</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e44052311b4590903d09a82fbd4bcb6e</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 21:12:02</sys_updated_on>
     </sys_flow_cat_variable_model>
@@ -2085,12 +1681,12 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -2141,13 +1737,11 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>604052311b4590903d09a82fbd4bcbce</sys_id>
         <sys_mod_count>61</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
@@ -2171,12 +1765,12 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <array_denormalized>false</array_denormalized>
         <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -2227,13 +1821,11 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>aawadh</sys_created_by>
         <sys_created_on>2021-03-03 06:45:26</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>da7dff1bdb6e6c107658a57305961967</sys_id>
         <sys_mod_count>18</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>apadma</sys_updated_by>
@@ -2257,12 +1849,12 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <array_denormalized>false</array_denormalized>
         <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
         <audit>false</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
+})(current);]]></calculation>
         <choice/>
         <choice_field/>
         <choice_table/>
@@ -2313,13 +1905,11 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_input</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e84052311b4590903d09a82fbd4bcb6f</sys_id>
         <sys_mod_count>62</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
         <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
@@ -2344,26 +1934,21 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <comment/>
         <display_text/>
         <flow display_value="Twilio Push SMS">544052311b4590903d09a82fbd4bcb6d</flow>
+        <generation_source/>
         <name>Created or Updated</name>
         <remote_sys_id/>
-        <sys_class_name>sys_hub_trigger_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e44052311b4590903d09a82fbd4bcbeb</sys_id>
         <sys_mod_count>95</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:16</sys_updated_on>
         <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
         <trigger_inputs/>
         <trigger_outputs/>
         <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
     </sys_hub_trigger_instance>
     <sys_variable_value action="delete_multiple" query="document_key=e44052311b4590903d09a82fbd4bcbeb"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2425,18 +2010,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>1599c9801ba2d0943d09a82fbd4bcbcf</sys_id>
         <sys_mod_count>92</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>316b5c2f-7792-4d32-a3d3-f7251f5cb57c</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=1599c9801ba2d0943d09a82fbd4bcbcf"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2495,9 +2075,8 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=1599c9801ba2d0943d09a82fbd4bcbcf"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_inputs/>
-        <action_type display_value="Send SMS">6d67c7c0736633004b134a2214f6a76d</action_type>
-        <action_type_parent display_value="Send SMS">10154780736633004b134a2214f6a731</action_type_parent>
+        <action_type display_value="">6d67c7c0736633004b134a2214f6a76d</action_type>
+        <action_type_parent display_value="">10154780736633004b134a2214f6a731</action_type_parent>
         <attributes/>
         <comment/>
         <display_text/>
@@ -2508,18 +2087,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>1d99c9801ba2d0943d09a82fbd4bcbd3</sys_id>
         <sys_mod_count>92</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>7ae458da-61fe-4a68-a856-84f07b70b305</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=1d99c9801ba2d0943d09a82fbd4bcbd3"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2534,68 +2108,14 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>aawadh</sys_updated_by>
         <sys_updated_on>2021-03-03 06:45:27</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewSms</value>
-        <variable display_value="SMS Status Callback URL">e167c7c0736633004b134a2214f6a791</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a791</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="id=1d99c9801ba2d0943d09a82fbd4bcbd3"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>1d99c9801ba2d0943d09a82fbd4bcbd3</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_id>9599c9801ba2d0943d09a82fbd4bcbd5</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 19:08:04</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{316b5c2f-7792-4d32-a3d3-f7251f5cb57c.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>sms_status_callback_url</field>
-        <id>1d99c9801ba2d0943d09a82fbd4bcbd3</id>
-        <sys_created_by>aawadh</sys_created_by>
-        <sys_created_on>2021-03-03 06:45:27</sys_created_on>
-        <sys_id>6e7dff1bdb6e6c107658a573059619b3</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>aawadh</sys_updated_by>
-        <sys_updated_on>2021-03-03 06:45:27</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>1d99c9801ba2d0943d09a82fbd4bcbd3</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_id>d199c9801ba2d0943d09a82fbd4bcbd5</sys_id>
-        <sys_mod_count>4</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-03-11 03:13:47</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
- 
-Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>1d99c9801ba2d0943d09a82fbd4bcbd3</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_id>5999c9801ba2d0943d09a82fbd4bcbd5</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-05 19:08:04</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{316b5c2f-7792-4d32-a3d3-f7251f5cb57c.to}}</value>
-    </sys_element_mapping>
     <sys_hub_input_scripts action="delete_multiple" query="instance=1d99c9801ba2d0943d09a82fbd4bcbd3"/>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=1d99c9801ba2d0943d09a82fbd4bcbd3"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_inputs/>
-        <action_type display_value="Send SMS">6d67c7c0736633004b134a2214f6a76d</action_type>
-        <action_type_parent display_value="Send SMS">10154780736633004b134a2214f6a731</action_type_parent>
+        <action_type display_value="">6d67c7c0736633004b134a2214f6a76d</action_type>
+        <action_type_parent display_value="">10154780736633004b134a2214f6a731</action_type_parent>
         <attributes/>
         <comment/>
         <display_text/>
@@ -2606,18 +2126,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>244052311b4590903d09a82fbd4bcbe9</sys_id>
         <sys_mod_count>126</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>b822857e-efb6-4557-a0a2-3517d9d2d3cd</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=244052311b4590903d09a82fbd4bcbe9"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2632,7 +2147,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2020-07-01 18:16:53</sys_updated_on>
         <value/>
-        <variable display_value="To">e167c7c0736633004b134a2214f6a774</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a774</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -2646,7 +2161,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2021-03-15 20:38:48</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewSms</value>
-        <variable display_value="SMS Status Callback URL">e167c7c0736633004b134a2214f6a791</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a791</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -2660,7 +2175,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2020-07-01 18:16:53</sys_updated_on>
         <value/>
-        <variable display_value="From">ed67c7c0736633004b134a2214f6a76e</variable>
+        <variable display_value="">ed67c7c0736633004b134a2214f6a76e</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -2674,7 +2189,7 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>apadma</sys_updated_by>
         <sys_updated_on>2020-07-01 18:16:53</sys_updated_on>
         <value/>
-        <variable display_value="Text Message">ed67c7c0736633004b134a2214f6a778</variable>
+        <variable display_value="">ed67c7c0736633004b134a2214f6a778</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_instance</document>
@@ -2688,73 +2203,8 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 22:43:54</sys_updated_on>
         <value>600</value>
-        <variable display_value="Validity Period">a167c7c0736633004b134a2214f6a78a</variable>
+        <variable display_value="">a167c7c0736633004b134a2214f6a78a</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="id=244052311b4590903d09a82fbd4bcbe9"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>244052311b4590903d09a82fbd4bcbe9</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_id>604052311b4590903d09a82fbd4bcbeb</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-07-01 18:16:53</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{fa0dddec-a62a-4b8c-bcb9-ea3f5653f613.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>sms_status_callback_url</field>
-        <id>244052311b4590903d09a82fbd4bcbe9</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-11-06 19:25:00</sys_created_on>
-        <sys_id>c4598cc21bdc28103d09a82fbd4bcba3</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-11-06 19:25:00</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>244052311b4590903d09a82fbd4bcbe9</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_id>ac4052311b4590903d09a82fbd4bcbea</sys_id>
-        <sys_mod_count>8</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-03-11 03:13:47</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
-
-Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>244052311b4590903d09a82fbd4bcbe9</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_id>244052311b4590903d09a82fbd4bcbeb</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-07-01 18:16:53</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{fa0dddec-a62a-4b8c-bcb9-ea3f5653f613.to}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>validity_period</field>
-        <id>244052311b4590903d09a82fbd4bcbe9</id>
-        <sys_created_by>rjatot</sys_created_by>
-        <sys_created_on>2020-05-28 22:43:54</sys_created_on>
-        <sys_id>4a45ee751b8590903d09a82fbd4bcbd6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>rjatot</sys_updated_by>
-        <sys_updated_on>2020-05-28 22:43:54</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
     <sys_hub_input_scripts action="delete_multiple" query="instance=244052311b4590903d09a82fbd4bcbe9^sys_idNOT IN644052311b4590903d09a82fbd4bcbea"/>
     <sys_hub_input_scripts action="INSERT_OR_UPDATE">
         <active>false</active>
@@ -2785,18 +2235,13 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>5d99c9801ba2d0943d09a82fbd4bcbe3</sys_id>
         <sys_mod_count>92</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>ac568a2a-9020-4825-a43c-0cafde974375</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=5d99c9801ba2d0943d09a82fbd4bcbe3"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2894,18 +2339,13 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2022-02-08 21:09:27</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>a5f29cf98725c55c5063b8c9cebb356e</sys_id>
         <sys_mod_count>16</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>4cccae14-1d01-4dfc-aa64-9a74323556fd</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=a5f29cf98725c55c5063b8c9cebb356e"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2954,18 +2394,13 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-03 04:17:44</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>b79aabc71bd6585007c8fd98cc4bcb05</sys_id>
         <sys_mod_count>104</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>d4d3261b-554e-40db-831e-c701fb2e562f</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=b79aabc71bd6585007c8fd98cc4bcb05"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3024,18 +2459,13 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>ec4052311b4590903d09a82fbd4bcbe4</sys_id>
         <sys_mod_count>126</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>fa0dddec-a62a-4b8c-bcb9-ea3f5653f613</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=ec4052311b4590903d09a82fbd4bcbe4"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3081,9 +2511,8 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=ec4052311b4590903d09a82fbd4bcbe4"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
-        <action_inputs/>
-        <action_type display_value="Send SMS">6d67c7c0736633004b134a2214f6a76d</action_type>
-        <action_type_parent display_value="Send SMS">10154780736633004b134a2214f6a731</action_type_parent>
+        <action_type display_value="">6d67c7c0736633004b134a2214f6a76d</action_type>
+        <action_type_parent display_value="">10154780736633004b134a2214f6a731</action_type_parent>
         <attributes/>
         <comment/>
         <display_text/>
@@ -3094,18 +2523,13 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_class_name>sys_hub_action_instance</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-03 04:17:45</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>f79aabc71bd6585007c8fd98cc4bcb09</sys_id>
         <sys_mod_count>104</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>c74f83f8-8868-4cb7-b422-9cc335f19130</ui_id>
+        <updation_source/>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=f79aabc71bd6585007c8fd98cc4bcb09"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3120,61 +2544,8 @@ Reply {{Created or Updated_1.current.number}} to acknowledge the ticket .</value
         <sys_updated_by>aawadh</sys_updated_by>
         <sys_updated_on>2021-03-03 06:45:27</sys_updated_on>
         <value>https://alliancebernstein.service-now.com/api/sn_twilio_direct/twilio_callbacks/process/twiml/getTwimlOnNewSms</value>
-        <variable display_value="SMS Status Callback URL">e167c7c0736633004b134a2214f6a791</variable>
+        <variable display_value="">e167c7c0736633004b134a2214f6a791</variable>
     </sys_variable_value>
-    <sys_element_mapping action="delete_multiple" query="id=f79aabc71bd6585007c8fd98cc4bcb09"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>from</field>
-        <id>f79aabc71bd6585007c8fd98cc4bcb09</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-03 04:17:45</sys_created_on>
-        <sys_id>739aabc71bd6585007c8fd98cc4bcb0b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-03 04:17:45</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{d4d3261b-554e-40db-831e-c701fb2e562f.from}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>sms_status_callback_url</field>
-        <id>f79aabc71bd6585007c8fd98cc4bcb09</id>
-        <sys_created_by>aawadh</sys_created_by>
-        <sys_created_on>2021-03-03 06:45:27</sys_created_on>
-        <sys_id>227dff1bdb6e6c107658a573059619b0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>aawadh</sys_updated_by>
-        <sys_updated_on>2021-03-03 06:45:27</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>text_message</field>
-        <id>f79aabc71bd6585007c8fd98cc4bcb09</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-03 04:17:45</sys_created_on>
-        <sys_id>bf9aabc71bd6585007c8fd98cc4bcb0a</sys_id>
-        <sys_mod_count>6</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2021-03-11 03:13:47</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>A {{Created or Updated_1.current.priority}} incident has been reported for {{Created or Updated_1.current.cmdb_ci.name}} ({{Created or Updated_1.current.number}})
-
-Short Description : {{Created or Updated_1.current.short_description}}
- 
-Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>to</field>
-        <id>f79aabc71bd6585007c8fd98cc4bcb09</id>
-        <sys_created_by>apadma</sys_created_by>
-        <sys_created_on>2020-08-03 04:17:45</sys_created_on>
-        <sys_id>379aabc71bd6585007c8fd98cc4bcb0b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>apadma</sys_updated_by>
-        <sys_updated_on>2020-08-03 04:17:45</sys_updated_on>
-        <table>var__m_sys_hub_action_input_6d67c7c0736633004b134a2214f6a76d</table>
-        <value>{{d4d3261b-554e-40db-831e-c701fb2e562f.to}}</value>
-    </sys_element_mapping>
     <sys_hub_input_scripts action="delete_multiple" query="instance=f79aabc71bd6585007c8fd98cc4bcb09"/>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=f79aabc71bd6585007c8fd98cc4bcb09"/>
     <sys_hub_flow_logic action="delete_multiple" query="flow=544052311b4590903d09a82fbd4bcb6d^sys_idNOT IN44aaabc71bd6585007c8fd98cc4bcb15,c8aaabc71bd6585007c8fd98cc4bcb10,d599c9801ba2d0943d09a82fbd4bcbf2,dd99c9801ba2d0943d09a82fbd4bcbf6,dd99c9801ba2d0943d09a82fbd4bcbf8,e9f29cf98725c55c5063b8c9cebb3571,f1f29cf98725c55c5063b8c9cebb35f5"/>
@@ -3200,18 +2571,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-03 04:17:45</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>44aaabc71bd6585007c8fd98cc4bcb15</sys_id>
         <sys_mod_count>56</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>b249a2d2-2560-4cde-aa16-d27f1f42eb01</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3255,18 +2621,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-03 04:17:45</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>c8aaabc71bd6585007c8fd98cc4bcb10</sys_id>
         <sys_mod_count>54</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>3c91e986-4ad3-40c5-86f5-970ff4c1d52c</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3324,18 +2685,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>d599c9801ba2d0943d09a82fbd4bcbf2</sys_id>
         <sys_mod_count>50</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>f2f16d48-cdcd-4f81-ab02-49726ed15165</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3393,18 +2749,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>dd99c9801ba2d0943d09a82fbd4bcbf6</sys_id>
         <sys_mod_count>50</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>4c710ac3-4ace-4107-939d-cc58baa0cd1f</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3448,18 +2799,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2020-08-05 19:08:04</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>dd99c9801ba2d0943d09a82fbd4bcbf8</sys_id>
         <sys_mod_count>50</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>87d12c06-feab-4ea1-b26f-2ee4a3a06cfd</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3503,18 +2849,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2022-02-08 21:09:27</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>e9f29cf98725c55c5063b8c9cebb3571</sys_id>
         <sys_mod_count>8</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:11</sys_updated_on>
         <ui_id>4af080bf-ca23-4c76-a602-22e0bb8f12d6</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3543,18 +2884,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_hub_flow_logic</sys_class_name>
         <sys_created_by>apadma</sys_created_by>
         <sys_created_on>2022-02-08 21:09:28</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>f1f29cf98725c55c5063b8c9cebb35f5</sys_id>
         <sys_mod_count>8</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:12</sys_updated_on>
         <ui_id>f0183fd8-4976-462a-8348-b23bd5c6e2b8</ui_id>
+        <updation_source/>
         <workflow_inputs/>
         <workflow_reference/>
     </sys_hub_flow_logic>
@@ -3593,7 +2929,6 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
     <sys_hub_sub_flow_instance action="delete_multiple" query="flow=544052311b4590903d09a82fbd4bcb6d"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=544052311b4590903d09a82fbd4bcb6d"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=544052311b4590903d09a82fbd4bcb6d"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_544052311b4590903d09a82fbd4bcb6d^sys_idNOT IN284052311b4590903d09a82fbd4bcb99,a44052311b4590903d09a82fbd4bcbd2,d27dff1bdb6e6c107658a5730596196d"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>current</element>
         <help/>
@@ -3605,15 +2940,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>284052311b4590903d09a82fbd4bcb99</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_544052311b4590903d09a82fbd4bcb6d_current_en</sys_update_name>
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 21:12:02</sys_updated_on>
         <url/>
@@ -3630,15 +2963,13 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:02</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>a44052311b4590903d09a82fbd4bcbd2</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_544052311b4590903d09a82fbd4bcb6d_table_name_en</sys_update_name>
         <sys_updated_by>rjatot</sys_updated_by>
         <sys_updated_on>2020-05-28 21:12:02</sys_updated_on>
         <url/>
@@ -3655,22 +2986,19 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>aawadh</sys_created_by>
         <sys_created_on>2021-03-03 06:45:26</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_id>d27dff1bdb6e6c107658a5730596196d</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
         <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_544052311b4590903d09a82fbd4bcb6d_changed_fields_en</sys_update_name>
         <sys_updated_by>aawadh</sys_updated_by>
         <sys_updated_on>2021-03-03 06:45:26</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_544052311b4590903d09a82fbd4bcb6d"/>
-    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_544052311b4590903d09a82fbd4bcb6d"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_544052311b4590903d09a82fbd4bcb6d"/>
     <sys_hub_flow action="UPDATE">
         <sys_id>cf0dc9691b815c503d09a82fbd4bcbc4</sys_id>
@@ -3683,20 +3011,14 @@ Reply '{{Created or Updated_1.current.number}}'  to acknowledge the ticket .</va
         <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"f44092311b4590903d09a82fbd4bcb40","name":"plan","plan_signature":null}}</plan>
         <plan_id>cf0dc9691b815c503d09a82fbd4bcbc4</plan_id>
         <snapshot>462ee23d1b374ed0409b43b3cd4bcbb2</snapshot>
-        <sys_class_name>sys_flow_trigger_plan</sys_class_name>
         <sys_created_by>rjatot</sys_created_by>
         <sys_created_on>2020-05-28 21:12:03</sys_created_on>
-        <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>f44092311b4590903d09a82fbd4bcb40</sys_id>
         <sys_mod_count>23</sys_mod_count>
-        <sys_name/>
         <sys_overrides/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
         <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
-        <sys_update_name/>
         <sys_updated_by>ahanga</sys_updated_by>
         <sys_updated_on>2023-09-25 17:42:16</sys_updated_on>
         <trigger display_value="">06e3a23c97e57950c08353b00153af58</trigger>
