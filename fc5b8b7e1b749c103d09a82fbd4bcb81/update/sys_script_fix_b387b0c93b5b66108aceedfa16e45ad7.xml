@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description/>
+        <name>Officespace sample script</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[(function process( /*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    var requestArray = [];
+    try {
+        var data = request.body.data;
+        var error = '';
+        for (var i = 0; i < data.length; i++) {
+            var person_id = data[i].requested_for.toString();
+            var location_id = data[i].u_intergration_building_id.toString();
+            var user = new GlideRecord('sys_user');
+            user.addEncodedQuery('u_person_id=' + person_id);
+            user.query();
+            if (!user.next()) {
+                error += 'Person ID not found in ServiceNow' + ",";
+            }
+            var building = new GlideRecord('cmn_building');
+            building.addEncodedQuery('u_intergration_building_id=' + location_id);
+            building.query();
+            if (!building.next()) {
+                error += 'Location not found in ServiceNow.';
+            }
+            if (error) {
+                createFacilitiesReq(user,'Location change', building);
+            } else {
+                requestArray.push({
+                    u_status: "Failed",
+                    u_message: error.toString(),
+
+                });
+            }
+        }
+    } catch (ex) {
+
+        var incident = new Ic_incident_creation();
+        incident.incident('Error while parsing to creating Facilities and Services request: ', ex);
+        var errorEx = ex.toString();
+        var logTable = new GlideRecord("u_sn_external_integration");
+        logTable.initialize();
+        logTable.u_input_data = JSON.stringify(request.body.data);
+        logTable.u_error_message = errorEx.toString();
+        logid = logTable.insert();
+
+        requestArray.push({
+            u_status: "Failed",
+            u_message: errorEx.toString(),
+
+        });
+
+    }
+    response.setBody(requestArray);
+
+})(request, response);
+
+function createFacilitiesReq(user, type,location) {
+    try {
+       
+
+
+        var isRecentRequestFound = checkRecentRequests(user.sys_id, type);
+
+        if (!isRecentRequestFound || type === 'User termination') {
+            var cartId = GlideGuid.generate(null);
+            var cart = new Cart(cartId);
+            var item = cart.addItem("8770d353db5ba4102a513423e2961998");
+
+            var classification, altDescription, details;
+            if (type === 'New Hire') {
+                if (!isEligibleLocation(user.building.u_intergration_building_id)) {
+                    gs.log(user.name + " skipped for " + type);
+                    return;
+                };
+                classification = 'Workspace - Inspection on New Hire';
+                altDescription = 'Facilities-NewHireSetup team need to provide location for ' + user.u_space;
+                details = 'RequestedFor ' + user.name + '(' + user.user_name + '), Start Date : ' + user.u_hire_date;
+            } else if (type === 'Location change') {
+                classification = 'Workspace - Change of Location';
+                altDescription = 'Space Management team needs to update location for ' + user.name;
+                details = user.name + ', Change of location: ' + location.name + ', Floor : ' + user.u_floor + ' Space :' + user.u_space;
+            } else if (type === 'User termination') {
+                classification = 'Workspace - Inspection on Termination';
+                altDescription = 'Effective Date: ' + user.u_termination_date + ', ' + user.name + ', Location: ' + user.building.name + ', Seat/Room : ' + user.u_space;
+                details = altDescription;
+            } else {
+                return;
+            }
+
+            setCartVariables(cart, item, user, classification, altDescription, details,location);
+            var scRequest = cart.placeOrder();
+            updateRequest(scRequest.sys_id, user.sys_id);
+        }
+    } catch (ex) {
+        var incident = new Ic_incident_creation();
+        incident.incident('Error while creating Facilities and Services request: ', ex.message);
+    }
+}
+
+function checkRecentRequests(userId, type) {
+    var grRITM = new GlideRecord("sc_req_item");
+    grRITM.addEncodedQuery("requested_for.sys_id=" + userId + "^opened_by=ef04b7d5db2401102a513423e29619e0^variables.89439b53db5ba4102a513423e29619d4=Workspace - Inspection on New Hire^ORvariables.89439b53db5ba4102a513423e29619d4=Workspace - Change of Location^sys_created_onONThis month@javascript:gs.beginningOfThisMonth()@javascript:gs.endOfThisMonth()");
+    grRITM.query();
+    return grRITM.hasNext();
+}
+
+function isEligibleLocation(locationId) {
+    return ['2', '112', '15'].includes(locationId);
+}
+
+function setCartVariables(cart, item, user, classification, altDescription, details,location) {
+
+    cart.setVariable(item, 'requested_for', user.sys_id);
+    cart.setVariable(item, 'location', location.sys_id);
+    cart.setVariable(item, 'v_classification', classification);
+    cart.setVariable(item, 'v_problem_location', 'Other');
+    cart.setVariable(item, 'v_alt_description', altDescription);
+    cart.setVariable(item, 'v_contact_type', 'Email');
+    cart.setVariable(item, 'v_details', details);
+}
+
+function updateRequest(requestId, userId) {
+    var gr = new GlideRecord('sc_request');
+    gr.addQuery('sys_id', requestId);
+    gr.query();
+    if (gr.next()) {
+        gr.opened_by = userId;
+        gr.update();
+    }
+
+    var grRITM = new GlideRecord("sc_req_item");
+    grRITM.addQuery("request", requestId);
+    grRITM.query();
+    if (grRITM.next()) {
+        grRITM.requested_for = userId;
+        grRITM.opened_by = 'ef04b7d5db2401102a513423e29619e0'; // AB System user
+        grRITM.u_source = "SN System";
+        grRITM.update();
+    }
+}]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-09 16:51:02</sys_created_on>
+        <sys_id>b387b0c93b5b66108aceedfa16e45ad7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Officespace sample script</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_script_fix_b387b0c93b5b66108aceedfa16e45ad7</sys_update_name>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-09 16:51:02</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>b387b0c93b5b66108aceedfa16e45ad7</id>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-09 16:51:02</sys_created_on>
+        <sys_id>aca734c13b5b66108aceedfa16e45ae5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-09 16:51:02</sys_updated_on>
+        <table>sys_script_fix</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

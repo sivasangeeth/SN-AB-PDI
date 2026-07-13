@@ -1,0 +1,1557 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,timeFromCreateToActivate=150357276000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>c28dc30d1b53dc103d09a82fbd4bcb58</copied_from>
+        <copied_from_name>Network Drive and Folder Access</copied_from_name>
+        <description>Flow for Printer Request</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>printer_request</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item.requested_for.location.name","label":"Trigger➛Requested Item Record➛Requested For➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"Service Catalog_1.request_item.order_guide","label":"Trigger➛Requested Item Record➛Order Guide","reference":"sc_cat_item_guide","reference_display":"Order guide","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"order_guide"},{"name":"{{static.e379df12131a7e407fd276666144b02f}}","label":"GSOC Operators","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"0baa9ad8-a3d4-48a8-9563-808332781b74.approval_state","label":"3.3.2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.0b4097c54561e8001e601239527d9e21}}","label":"Chan, Alan","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.b0fb1b321389f2008dc37e776144b0c9}}","label":"Seepersaud, Stephan","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.499ccdca136266007fd236666144b00c}}","label":"Gomez, Omar","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.4dfcf5be3912c90466f6a759a737ab87}}","label":"Trevino, Bianica","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.49664203db221b405eb47b6b8c9619fd}}","label":"bogle","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"6860a9a6-33d3-4d09-8f8f-62fd848776e2.approval_state","label":"4➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7d8b541-d879-47d3-ab96-9178f9a138e0.table_name","label":"6.3➛Request Table","reference":"sc_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7d8b541-d879-47d3-ab96-9178f9a138e0.record","label":"6.3➛Request Record","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c13d7537-852e-477c-a6f3-535201c99725.table_name","label":"6.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c13d7537-852e-477c-a6f3-535201c99725.record","label":"6.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.sys_id","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id"},{"name":"Service Catalog_1.request_item.request.requested_for.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"82e55cb7-a39f-4f4c-b3c2-7197825d1017.Catalog Task","label":"6.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Record.approval_user.user_name","label":"5➛Group approval Record➛Approval user➛User ID","reference":"","reference_display":"User ID","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"user_name"},{"name":"b352f041-9650-4e27-a388-c4c11b4d17b3.table_name","label":"3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"b352f041-9650-4e27-a388-c4c11b4d17b3.record","label":"3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"2427f472-adfb-43fc-a888-54588cc653ae.table_name","label":"2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2427f472-adfb-43fc-a888-54588cc653ae.record","label":"2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Table","label":"5➛Group approval Table","reference":"sysapproval_group","reference_display":"Group approval","type":"table_name","base_type":"table_name"},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Record","label":"5➛Group approval Record","reference":"sysapproval_group","reference_display":"Group approval","type":"reference","base_type":"reference"},{"name":"a104e5e2-661d-4bce-9e0d-63057a01d4c0.approval_state","label":"3➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice"},{"name":"Service Catalog_1.run_start_time","label":"Trigger➛Run Start Time","type":"glide_date_time","base_type":"glide_date_time"},{"name":"Service Catalog_1.request_item.additional_assignee_list","label":"Trigger➛Requested Item Record➛Additional assignee list","reference":"sys_user","reference_display":"User","type":"glide_list","base_type":"glide_list","parent_table_name":"sc_req_item","column_name":"additional_assignee_list"},{"name":"57bfd6bd-933b-41a7-8ab7-4028b31e1f48.Catalog Task.state","label":"5.2.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"label":"Pending","used":false,"image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"label":"Open","used":false,"image":"","reference":false,"rawLabel":"Open","selected":false,"missing":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"label":"Work in Progress","used":false,"image":"","reference":false,"rawLabel":"Work in Progress","selected":false,"missing":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"label":"Closed Complete","used":false,"image":"","reference":false,"rawLabel":"Closed Complete","selected":false,"missing":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"label":"Closed Incomplete","used":false,"image":"","reference":false,"rawLabel":"Closed Incomplete","selected":false,"missing":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"f1ac8d1f-6da3-4839-9d4e-9fc1bce8c026.item.user_name","label":"7.7➛User Record➛User ID","reference":"","reference_display":"User ID","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"user_name"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.error_message","label":"7.3.5.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.status","label":"7.3.5.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.table_name","label":"7.3.5.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.record","label":"7.3.5.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"f1ac8d1f-6da3-4839-9d4e-9fc1bce8c026.item","label":"7.7➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"d5b23e33-992d-4e82-af5f-5f773f6a1347.table_name","label":"7.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"d5b23e33-992d-4e82-af5f-5f773f6a1347.record","label":"7.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"Service Catalog_1.request_item.sys_id","label":"Trigger➛Requested Item Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_req_item","column_name":"sys_id"},{"name":"9bff0183-ee40-446c-9349-b4a042a36923.Table","label":"6.6➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"9bff0183-ee40-446c-9349-b4a042a36923.Record","label":"6.6➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"Service Catalog_1.request_item.request","label":"Trigger➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.error_message","label":"6.3.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.status","label":"6.3.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.table_name","label":"6.3.1➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.record","label":"6.3.1➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"ac7e86b0-29f5-46df-bdf3-fe7ec2bb714f.table_name","label":"5.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"ac7e86b0-29f5-46df-bdf3-fe7ec2bb714f.record","label":"5.2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"a372bd6d-aea1-467f-93b4-87331de58931.Count","label":"7.3.1➛Count","reference_display":"Count","type":"integer","base_type":"integer"},{"name":"a372bd6d-aea1-467f-93b4-87331de58931.Table","label":"7.3.1➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"a372bd6d-aea1-467f-93b4-87331de58931.Records","label":"7.3.1➛People Relationship Records","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"records","base_type":"records"},{"name":"Service Catalog_1.request_item.state","label":"Trigger➛Requested Item Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_req_item","column_name":"state","choices":[{"label":"Open","used":false,"image":"","reference":false,"rawLabel":"Open","selected":false,"missing":false,"value":"1","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Sent for Approval","used":false,"image":"","reference":false,"rawLabel":"Sent for Approval","selected":false,"missing":false,"value":"0","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Work in Progress","used":false,"image":"","reference":false,"rawLabel":"Work in Progress","selected":false,"missing":false,"value":"2","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Pending","used":false,"image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"-5","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Closed Complete","used":false,"image":"","reference":false,"rawLabel":"Closed Complete","selected":false,"missing":false,"value":"3","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Closed Incomplete","used":false,"image":"","reference":false,"rawLabel":"Closed Incomplete","selected":false,"missing":false,"value":"4","parameters":{"name":"sc_req_item","dependent_values":[""]}}]},{"name":"57bfd6bd-933b-41a7-8ab7-4028b31e1f48.Catalog Task","label":"5.2.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.2f744ee31b7248103d09a82fbd4bcb04}}","label":"Configuration management Support Demo","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"eb9fea66-a593-4140-9b73-6c628585d85b.approval_state","label":"2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice"},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"default_search_field":"number"}},{"name":"bd889bec-da1a-4569-a3be-a884f258c314.approval_state","label":"2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.application_name","label":"7.2➛application_name","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.primary_contact","label":"7.2➛primary_contact","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.secondary_contact","label":"7.2➛secondary_contact","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.group_manager","label":"7.2➛group_manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.department_manager","label":"7.2➛department_manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.administrator","label":"7.2➛administrator","reference":"sys_user","reference_display":"User","type":"glide_list","base_type":"glide_list"},{"name":"42f235cd-74db-4877-8a8d-44539a1cc73b.record","label":"6.2.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"42f235cd-74db-4877-8a8d-44539a1cc73b.table_name","label":"6.2.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.record","label":"7.3.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.table_name","label":"7.3.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.status","label":"7.3.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.error_message","label":"7.3.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.record","label":"7.3.2➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.table_name","label":"7.3.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.status","label":"7.3.2➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.error_message","label":"7.3.2➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.record","label":"7.3.3➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.table_name","label":"7.3.3➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.status","label":"7.3.3➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.error_message","label":"7.3.3➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.record","label":"7.3.4➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.table_name","label":"7.3.4➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.status","label":"7.3.4➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.error_message","label":"7.3.4➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.record","label":"6.2.5➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.table_name","label":"6.2.5➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.status","label":"6.2.5➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.error_message","label":"6.2.5➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"00f51e63-1004-413d-a02d-bb0043710920.record","label":"6.7.1➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"00f51e63-1004-413d-a02d-bb0043710920.table_name","label":"6.7.1➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"bb26a02d-8d2c-4b9e-a2ce-5adfa9eb1e93.record","label":"6.7.2➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"bb26a02d-8d2c-4b9e-a2ce-5adfa9eb1e93.table_name","label":"6.7.2➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"41a38912-7de1-43bd-a001-7eba3471b4f5.record","label":"6.7.3➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"41a38912-7de1-43bd-a001-7eba3471b4f5.table_name","label":"6.7.3➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"ee58e321-960f-47fe-90ef-43b36b9f0427.record","label":"6.7.4➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"ee58e321-960f-47fe-90ef-43b36b9f0427.table_name","label":"6.7.4➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.record","label":"6.6.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.table_name","label":"6.6.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.status","label":"6.6.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.error_message","label":"6.6.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"dce5826d-62d3-4b6f-b8a8-3ccb30860f77.item","label":"6.6➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.record","label":"6.7.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.table_name","label":"6.7.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.status","label":"6.7.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.error_message","label":"6.7.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.administrator.name","label":"7.2➛administrator➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"9eff4e9e-979e-45ce-b06d-a2fe51ebbeb9.record","label":"3➛Catalog Task Record","reference":"sc_task","reference_display":"Catalog Task","type":"reference","base_type":"reference"},{"name":"9eff4e9e-979e-45ce-b06d-a2fe51ebbeb9.table_name","label":"3➛Catalog Task Table","reference":"sc_task","reference_display":"Catalog Task","type":"table_name","base_type":"table_name"},{"name":"1d1190ea-52f8-4c3e-b091-3ddc463ac4ba.item","label":"7.3.5➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"{{static.5f29e40f0a0a3c1f00257ed5a881a11e}}","label":"ServiceNow Engineering","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"299b7e7f-7e65-47ad-824c-65b157de0deb.record","label":"1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"299b7e7f-7e65-47ad-824c-65b157de0deb.table_name","label":"1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Record.approval_user","label":"5➛Group approval Record➛Approval user","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sysapproval_group","column_name":"approval_user"},{"name":"ac31ed38-82fd-4b9f-bdac-690a507c44ac.record","label":"1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ac31ed38-82fd-4b9f-bdac-690a507c44ac.table_name","label":"1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b925c9c7-5140-4eed-8fc5-33b52498fa97.record","label":"1➛Request Record","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b925c9c7-5140-4eed-8fc5-33b52498fa97.table_name","label":"1➛Request Table","reference":"sc_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c19a14-9020-425e-a22e-3cdea58d612f.record","label":"13➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c19a14-9020-425e-a22e-3cdea58d612f.table_name","label":"13➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"adb7358b-7237-48d1-a6bd-3b020aac5d46.record","label":"3.3.5.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"adb7358b-7237-48d1-a6bd-3b020aac5d46.table_name","label":"3.3.5.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.order_guide.sys_id","label":"Trigger➛Requested Item Record➛Order Guide➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_cat_item_guide","column_name":"sys_id"},{"name":"a52d6fa1-f390-4716-8365-660026f41c73.Record","label":"3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a52d6fa1-f390-4716-8365-660026f41c73.Table","label":"3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.number","label":"Trigger➛Requested Item Record➛Request➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_request","column_name":"number"},{"name":"b4c6a932-c760-4ddf-b9b9-c2fd08a576f7.record","label":"16➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b4c6a932-c760-4ddf-b9b9-c2fd08a576f7.table_name","label":"16➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.88d510111bc36454918942a6bc4bcb2b}}","label":"eRequest Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.group_name","label":"4 - Get Support SpecialistByLocation➛Group Name","reference_display":"Group Name","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"b175711f-4104-4b1e-bd90-61ef3508d053"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.group_sysid","label":"4 - Get Support SpecialistByLocation➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"72a00a97-ee4b-4bba-aad6-263f90fc9a65"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.group_email","label":"4 - Get Support SpecialistByLocation➛Group Email","reference_display":"Group Email","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"fc37b0dd-c28e-49c2-81a4-32d43cfbf062"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.nda_status","label":"4 - Get Support SpecialistByLocation➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"c6bd08ad-9539-4fee-90d1-ca7063c44277"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.error","label":"4 - Get Support SpecialistByLocation➛SN Error","reference_display":"SN Error","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"6530528e-2c86-4d95-9ccb-0b9a82d861be"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.nda_error_message","label":"4 - Get Support SpecialistByLocation➛NDA Error Message","reference_display":"NDA Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"df6f2c99-d98f-41f0-a193-c83c49ccd48c"}},{"name":"Service Catalog_1.request_item.request.requested_for.u_floor","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"30cda577-fee0-40b6-9948-ee657c0a46e2.Catalog Task","label":"5.1.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.support_local","label":"4 - Get Support SpecialistByLocation➛Support Local","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"1de0a1fc-9c7c-4dfb-9e54-3ed4a59edb9d"}},{"name":"18b6d92c-0b25-4090-a558-e11c8abb7d4c.sub_flow_output","label":"2 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"c3d46a11-dcfe-4d1a-81ed-0f6ce5ee3ecd.sub_flow_output","label":"5 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"cd78ac19-a284-461e-86f7-773f414108d1.record","label":"8➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"cd78ac19-a284-461e-86f7-773f414108d1.table_name","label":"8➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"18b6d92c-0b25-4090-a558-e11c8abb7d4c.context","label":"2 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.__action_status__","label":"4 - Get Support SpecialistByLocation➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true","uiUniqueId":"7528f122-fed5-4be3-9365-857db250534f"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.__dont_treat_as_error__","label":"4 - Get Support SpecialistByLocation➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true","uiUniqueId":"7b1225a5-82fe-4fdf-ace2-c6fb1336c1af"}},{"name":"c3d46a11-dcfe-4d1a-81ed-0f6ce5ee3ecd.context","label":"5 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"35c3fa20-210d-4264-a1ed-5745e6735ccc.__action_status__","label":"1 - Check user manager Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true","uiUniqueId":"4ba2404a-aa8d-48ba-a3c6-3a3d369301fe"}},{"name":"35c3fa20-210d-4264-a1ed-5745e6735ccc.__dont_treat_as_error__","label":"1 - Check user manager Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true","uiUniqueId":"10f1c3cd-d205-40a9-a1d1-201c2d315d9d"}},{"name":"35c3fa20-210d-4264-a1ed-5745e6735ccc.variable","label":"1 - Check user manager Approval➛Approver","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d9bbfb2d-9df8-4072-9865-d56d2d9bdb8d"}},{"name":"Service Catalog_1.request_item.requested_for.manager","label":"Trigger➛Requested Item Record➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item.opened_by","label":"Trigger➛Requested Item Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"opened_by"},{"name":"be1ff7b8-cf32-472c-a279-adc7b681a070.__status__","label":"12 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33c8c135-4a2e-4df6-a0d7-b64261837627.context","label":"12 - Error Handler➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"be1ff7b8-cf32-472c-a279-adc7b681a070.__status__.message","label":"12➛Error Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","attributes":{}}]</label_cache>
+        <master_snapshot>628c9f261b4c2c903d09a82fbd4bcbfd</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Printer Request</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>d38c13661b4c2c903d09a82fbd4bcb07</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c672072e1bc82c903d09a82fbd4bcb12</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Printer Request</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_c672072e1bc82c903d09a82fbd4bcb12</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-18 07:50:21</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_variable_value action="delete_multiple" query="document_key=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in>foreground</run_flow_in>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d38c13661b4c2c903d09a82fbd4bcb07</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>vmp111</sys_updated_by>
+        <sys_updated_on>2021-03-29 13:00:05</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT IN2272072e1bc82c903d09a82fbd4bcba1,2a72072e1bc82c903d09a82fbd4bcba1,a672072e1bc82c903d09a82fbd4bcba1,ae72072e1bc82c903d09a82fbd4bcba1"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>7</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <label>Completed</label>
+        <order>2</order>
+        <stage_id>5df6d920-06de-4678-8fe2-d69fab7821b3</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:16</sys_created_on>
+        <sys_id>2272072e1bc82c903d09a82fbd4bcba1</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:47:13</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>2</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <label>User Manager Approval</label>
+        <order>0</order>
+        <stage_id>834a5ced-74f9-4e7a-818e-a0ad29a75d32</stage_id>
+        <states>{"pending":"Not Yet Requested","skipped":"Skipped","complete":"Approved","error":"Rejected","in_progress":"Open"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:16</sys_created_on>
+        <sys_id>2a72072e1bc82c903d09a82fbd4bcba1</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-01-12 09:12:34</sys_updated_on>
+        <type>standard</type>
+        <value>user_manager_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <label>Service Fulfillment</label>
+        <order>1</order>
+        <stage_id>e5f9a7fc-b24c-4e24-9157-4961383b91ec</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:16</sys_created_on>
+        <sys_id>a672072e1bc82c903d09a82fbd4bcba1</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:47:13</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>9,11</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <label>Request Cancelled</label>
+        <order>3</order>
+        <stage_id>9f5d9a61-1942-44be-914e-f0708ba06be6</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:16</sys_created_on>
+        <sys_id>ae72072e1bc82c903d09a82fbd4bcba1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:47:13</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT INce72072e1bc82c903d09a82fbd4bcb13"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>c672072e1bc82c903d09a82fbd4bcb12</id>
+        <name>Printer Request</name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:13</sys_created_on>
+        <sys_id>ce72072e1bc82c903d09a82fbd4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-27 11:55:13</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ce72072e1bc82c903d09a82fbd4bcb13"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT INce72072e1bc82c903d09a82fbd4bcb1a,da72072e1bc82c903d09a82fbd4bcb20"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</model>
+        <model_id>c672072e1bc82c903d09a82fbd4bcb12</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:14</sys_created_on>
+        <sys_id>ce72072e1bc82c903d09a82fbd4bcb1a</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ce72072e1bc82c903d09a82fbd4bcb1a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</model>
+        <model_id>c672072e1bc82c903d09a82fbd4bcb12</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:14</sys_created_on>
+        <sys_id>da72072e1bc82c903d09a82fbd4bcb20</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=da72072e1bc82c903d09a82fbd4bcb20"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT IN49f101b22bc32294eacef1ffbe91bf94"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:47</sys_created_on>
+        <sys_id>49f101b22bc32294eacef1ffbe91bf94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:47</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/81U32vbMBD+V4yeNkhAcdomztsoFAJdO5ptL6EYWTolYorkSXLaLOR/3ym286N1y2AvfbNOp7vvu/s+z7ckOLVYgJsaH5jhMNv4qSATksIopaMUBgUfpzyjQ0EzNk5lIS4KXowz0iOaFaAx9aEyyY22T8nUYFSZAM4w/X1TAl7ypVUcMF5/3CofyGS+JfIn01VMwCt521Tq95M7ayDp92N0umKLNmMGGngARCaZ9oCRH/709FV5r8yiCex6Jw0Kxn8tnK2MOG0VQcsIWpnkmJF8EiBZpcPnlwC+McdWgNQ8mWyJwW+88BufxyK5A26dyJtZYr6AEowAE/J1hIGP5oQ87v6PibQO3mdynvER8D/2yIoZwYJ1m0MS9sIukwGlvRaKq0wNRUURrbsYC+VLzTbtNN7kXbZUI1O+VFo4MEgAoQQUZd7q9rqVpoqCv6IZ5aM0G6Huh0NK5WUhueR8NB7Qq8Hl24LvJBBeqP+UMTyHONvjzF4PyAET90YfA0u0Vb3JFXv26g8Wv6AxTwKS482WD8e8mVUdrlH4ve/0v+t/3WWglkgUZlets010rrGpkEZpNN2uPyzAenT3ZVAWJUSGcbWs0O+bh1tdrcxdly4a9Cc/v8rjtlq3HW00W9qnh3adN8rsITWX2nKmDycWsHNRBdg7m4l1/I1HRQeHPXZ7VeS/q/iCnDl7zygmeO5UGb7woNZw8O1fHUWBQBsGAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT IN45f101b22bc32294eacef1ffbe91bfaf,cdf101b22bc32294eacef1ffbe91bfa7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Support SpecialistByLocation">31dffb72db81585083e73e0439961912</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>31dffb72db81585083e73e0439961912</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>45f101b22bc32294eacef1ffbe91bfaf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-05 11:16:08</sys_updated_on>
+        <ui_id>5791ec4c-0e41-401d-bc1c-9621ce3ef1a3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UW0/bMBTHvwrycxvlfunbBEJCYkNaBy+AIsc+aS25SbCdQlflu+84SQvqBuMm7WWPPjef87PP/3pLKDOirs4qbWjFYL7RZ5zMSBx6jJfge0XIfJa5AXczmvplwcOCFW5MJkTYuKQI0iD2OS8456HnpgEkAbhhkGWxlwWAcRVdAUa2GlSuc1kzai9Ex5rK1nq22zmotWBwdEwNlfUi9xwFdy1okwsDq90BeF7WytlVcGzhrsNCXOhG0s3VZ9VjSyG5gorMrm8npKEKHQYUmW0PXK9FIGkBEkMvkcFN67p+oo/OH0E8S8hsGuvQRolqMZ7Px1rznbFW3PbmTQg8GKg4YFMllRomZEUrTk2tNmRmVIsGBZRfVHKzj1iKymCx86cMiE180OIn3h34NqkEHJnZVsiTYz5yH8zlCcLGplpmWjWGsmWNz6AHWBxK2kpz/NQ2BFw0/bx9iqGF3GXXsl1V3wY4ZF9g98xoQWI5h8YObccYZyrny/r++67LU1H1fEanpSv3J2qQYtEa28+WtOLHAfDB8htykLDCG/MVbRq05I2q16K/BZteOQuJB6eU9T12p8WicoYlc/AxqHOK9pPefEWVsON+xTKYbK+7rAT+zX4FUwZplCTRtPRYOA1LyqYpxOE041HCwIviuEhINyF6o48l1foRFL5QftfaMQdsI6B8YGxTmBKN+YJNrWHPYjD2HA4+Ipr+kNF13eSj8hFEvCyLxOdF6kVpdLA7XvrscuRIt1bvEJGD5W+HQh+RkRcqvk1IXgHjJSE5Oh2R/IXYW0TFf5eo7NUjdV33v378I/3gfhy6ceJN4yzwUT88Oi24D1PwaARpGHCg/ufpR3f7C+9qz2JMCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="">3edf4282db38c1502a513423e29619b1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>3edf4282db38c1502a513423e29619b1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:47</sys_created_on>
+        <sys_id>cdf101b22bc32294eacef1ffbe91bfa7</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-05 11:16:08</sys_updated_on>
+        <ui_id>35c3fa20-210d-4264-a1ed-5745e6735ccc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TyW7bMBD9lYBnSdBuybcgQYAAbQPUTS5BIIzIkU2AWkJRTlTD/97REsfIAiRobu1Rj0POW/Rudwy4kXV1WbUGKo6rvr0UbMmEW+S+n7te7kY8ilzhCx6H6MVumPM84sxicpiLPOEBJCDygnMvcn2IvCD0A/TT2EvzkOYqKJEmoWl0vUVNyBZUN0C73Qr1VnI8OQMDql5nnqPxvsPWZNJg+fSBIitq7ZRQwRr1fk9PCNk2Cvqb+SVC+EYqobFiy9s7izWgaa2hdcvdi6OP8laQo6LR02fir6WYvhkQjQXSAo4z9G2++/MIr7UY6HgWw0eDlUDiUYBq0WKkTICpdc+WRncEaARxVan+MLGRlZl0lvDYyt+0NPCto71L1vZt1rUjqwOczT7R8fV0VJyT1Svawk2nD9bVFEI72SOwgE6Zs2NsGrhqhj9lumIgVy+W8lp1ZfVjsogdHjqKiAYzgc2gfVAzSytWm/rhYNSFrEab5kNVc1BHowiaby4kqiHEMQ6LgTFa5p0Z2O5YJ3+9zmQC30oFFZbEJispVFmtsyFZOTIgQaWzVvThFKp+IOatXFfO1BeH8gLngvDzEb4BLQdLvtMzoxudvK4k/b1jm5I8TJM09e0EktQO4zi0U3AT2+VhCmkQFQWEbG8Nbp4paNtnE0lEdt8NFkyWzuZlUw7DFa5lY06J1BZnn/bW37Y6SIWH77ZjkTxXoSZCVM+8/0ytD5e+pMofIPtU5Wnxycj2DQGfL7P/v8z/XJlR+MnCixI7XgShHRZeYOc8SO2k8AoRBnm8EOILy3z3B7lv4t2kBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT IN41f101b22bc32294eacef1ffbe91bfaa,41f101b22bc32294eacef1ffbe91bfb0,c1f101b22bc32294eacef1ffbe91bfc5"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1Y227bSAz9FUPPHndGmrGkvBUpUgTYtEAufQkCgZqhHGFlSdElbTbIvy9lSY7t2M7V9WLRp0ScCw8555CEL++tsg6PkuzncVpWkGo8NtaB5XLfRd/2RIiIWkjPcyMEbY+5DHVotDW04mafJ8YCMTIi9AC4z5f3jTntS2GKtLOC8u9g9v/QuoWkbmwXJRaDE0hhQn8/53mR0Qqtm7jME7j78cw2fR0npsDUOri8Glo5FHR7hYV1cL+yVN3lGCQQYkK3nVVFnE5eEUB/8JwiGHxrI1gTVOOETGV/fVaYBosYWvirwtQguYsgKXFoTSE1UGXFnXVQFTUZCgTzPU3u5juu47Siy6xm768y/odu9jjnzc4IKS6N7er8M+hy1pr1dRZr/J5XcZa2lgrCpDujs6Sept/aCJpsYwR1UvXZJktd0n2YN6AbGB2m6Ow6+3naOzyK01l83WKSaXqT/gsqykJYV1g2j1HH5yu5aS1/rb4IJjglj8EU8pwsQfPS8cwLgZ6OJgl9jCLiKqEr40k6At1EOKJkwqjh8JeZ+QcUcRPuCV1Dhxt3F2l8U7fUlq5r254JGZFbMonSZb52bAYeRCiEZ0sE62GW2uCmboJqk9SlI2gzShtKXcR59Zkg3GIX+cPwfXLS/jY2ev4j84q4mgYFamLZgqDu78+wuKWnHxxSSpJsEohRgRR5WQVxhdOHh6fqerOQ5lR4Bfr52ePzk8FpD39tTJ2eigUvnaTsj5KUYy8LqtTk/maWqQ3aOm2TiWZw3G7arLTly/YnusUELutu8QF/i/T8UBtvzA1zQ+kwKYXHwBYu0ypyPIyU0pG3L+lJtY28vvNIU+g6UKA7jTVdYEGEmxvZu3vX4Yxtr4DcH+w9f+rqwuC8xfxMSJ0Gde+2E6CzKwE+19GI2Zf3T4Jan/u+/zbEmOdvOfr+1Iq5LzMPV3OdHu7J/Up5cV7VyReJ2K582cjHXVWfOXWWS8+cyL+l7ijpSx0pYBGgYjLSyEJqVozzUCLnxvEF31vd2do0QTyKNKqTKE4SLIJJkdX5AoF22dRfgK8/e9QDHHztAG5Evrm5y+21pbO8qbvflQHR/BHEulLTI9/S11ev+dPaG4kpV3FXU0NXypDElMsAOTLXc7gSrtEg9L4kxs02CofuOqI2L7w0WDtKOxHYnNmCBhhpjyUDgYYpVyocu7Ss9ei2y9Fu5+wXxPNUkhdtQJsC3SxItXNBbpBih/h5Jf7RYKuHKDTS5QDM42rMpAkV8yJfMIQwEp7yDTjhvjQotv7Oohd+U5mV1VX9dVxY88PQB83SL8DXH5y1iE/LeloCvWFqHv83puavK8ND/71uYL1Y+wovnI8/1tG7JuHe9foxuF/9X8/AjnBtz0gqCa6ymaRiwMChadgf87ELtoNo/DcXh6t/AWSmCmNHFgAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:47</sys_created_on>
+        <sys_id>41f101b22bc32294eacef1ffbe91bfaa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:47</sys_updated_on>
+        <ui_id>18b6d92c-0b25-4090-a558-e11c8abb7d4c</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1Y227bOBD9FUPPpktKlCX5rUiRIkAvQJr0JQgEihwlQmVJ0SVt1vC/71AXR1Js59bUi0XfrOGQc85wznDgi5VRVMFxnP48SYpSJBJOlLEwuO054JkuCwBAMu66TghCmnPKAxkAN6ZGpP1cNmcAoWKBKwT16NBvTtEvEUtAz1IUP/z699S4FXGlbd8gv40kTI6rOIzieAlJiasqKrJY3H3f6ySvo1jlkBiLi8upkYkcTy4hNxar0VJ5l4EfiwBifVaZR8nVM8B3G88Q/eRLg34LIR0ETUV3fJorjYVNDfhVQqIAw4UiLmBqLEWiRJnmd8aizCs05CDU1yS+23hcR8hwYRja91cR/YMnu5RS7RkC8pLQrG4+/TZjjVlep5iur1kZpUljKUUQt3tkGlfL5EvDQOcaQlHFZZdrtFQFngeZBq1htJjCb9fpz9Mu4HGU1PzaxTiVIt58iRKzEFQlFPoyquhslJvG8ml8IxCDvlp/KbIMLX6Wp7dRHQVBL2dXMX7MQqxTRFdEV8lMSM1whskUM12/H2rzd5FHmu5nPAY363DnSXRTtWXtOKbpqoBgYXPCgTvEk5ZJhCtCYMw1OQhjXafWv6k0qSZJbTr8JqPoUMg8ysr3COEWWubr6eukJL191eh695WXR+XSz0FilfXEtFp1SjnClMTplc9mOSDzovSjEpbr9UNtvVhIm1J4BvrN3pOzz5PTDv5WTq2e8l6UVlLm75KUZQ4FVUgMf1Nnaoe2TptkgpqcNE67lTY87HCi6ydwqLv+Bf4R6XmBVO6cKuIE3CKcM5cIkzlE2qHlQmjbMnQPJT1u7ytez7ovU6SGyRGxL1uN6VegJ8JWepOzxjyS22j1ZdI7qqvuGdC7je9b7O9GMB6h1mpRdmFbIVpvJcTHXjas8IvVA1K9O+iZundYF8gmf0P2O26uazfry41ejw4UftRmrGe96D007cqHYU32HN6qC21KZ9iCNoX8R/qPzT0uQ1uQUIBNeCiBBPhoEUoDDpQqy2P0YP1n7+Mp2L1Iw2YIhty/ytMqGzz/tuMxkFwSCpwRTplChkwSb24yCRaETFizosqyNC/9+uLediR4Aqtu73FHa/KxpbWT7+7RgO/vSK3lRbPBXeGjOO5BbGtQHfI9U8H4mL+DgRam7djUkTgO2LZCYdoOEUCBOK5FbeYoKZg8lDCp2lfCgbOtUPUN93T5lgp7AryHCjtv8O3CvVtf9pvra4eyWsSPC+uvpJryDgPFHSoEcak9J1wFNnFDjxEQQchc21PCCg4lKbb3TxfZ+4Ol7pJjOXVddqSp++b7+pH6CQi7jXXYd0NFDWDvGJ7n/43h+eNohui+t82t58N7aD+fOCb/3kCvGog3BbR1Gu5W/9ejsMUc01Ucm4Jjm4RjOyDCwqHYm9O5I0wLQHkvbg+X/wJou4/uUhYAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>41f101b22bc32294eacef1ffbe91bfb0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>c3d46a11-dcfe-4d1a-81ed-0f6ce5ee3ecd</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>be1ff7b8-cf32-472c-a279-adc7b681a070</parent_ui_id>
+        <subflow display_value="">acffd3261b7c8d10d2f12025604bcbb8</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/8WTW0/bMBTHvwrKcxPFaW70bdqGVGkMaTBeEIp8OW4tORdsp8CqfvcdJ6ErAyYB0/Z4js/15/O/2ga2Zye6vV021tGGw1IEi4ByyfKExYTFGc+yWCSC5ymQPE4ZZ5QGs0D5OCilFPMkJ6zgpSAYJ0kSJ9kYxxjGNbQGjDTK1WhtqO69ud2eg9koDkcfqaO6XVUkMnDTg3WVclDvdhgslO00vb+cctDD10oLA02wuLqeBR01WNyBCRbb357cfQeVpgw0Jn4DCfjC4RVj73OXF6dPtvDVvXVQtzXCz0FmAdw5aARgH0m1hVlQ00ZQ15r7vccAFWeN/uVYq8aNG9b0zqofWH2ezA4aLALLKwQ0wAkOXqoJ0rDmwA/E0XIM4usWCZ91TrXNWN1Rpp8W463u6+bruKLnDpL22h1w7y02gs7v5Qedppbn6/Z2D/dENQOC6VG3nOq9RZ0zivUOrP+rXl08JTg6vzzzZ6Chxr5VTbtONauqM+1GDb1w9DpaaTQiiTeMM1q1aiLK/coRUqeRv+1Pg/uSGuX3P8UymOw7fm8UMhtOPklSkefpPARI8zCVWRmyIibhPCMxSUohCgLBbiBf3fR+tRHVBKUaEWOA5UZ17gOOsIFp/93sfTKbcylJ8dK9FgcyA2NaU9VgLV3BI70xIFIWrAy5nCdhWiQ8pElxHFLBC5aXhMZFHFUVTud6W1XRVOM5Ib6v2Ns0fI7306xeAeQh8bMncnS6J/ICqEnS9qHNpOfkr+m5jOP4saJfkPEfhftf1bqH81iq+6/5JzrNCvx1grdG8lSGKSkhLI/nEKaCAqLIYnJM3qzT658uKH6JEAcAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>c1f101b22bc32294eacef1ffbe91bfc5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>33c8c135-4a2e-4df6-a0d7-b64261837627</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT IN05f101b22bc32294eacef1ffbe91bfa6,09f101b22bc32294eacef1ffbe91bfbb,41f101b22bc32294eacef1ffbe91bfbe,45f101b22bc32294eacef1ffbe91bfb3,81f101b22bc32294eacef1ffbe91bfb6,89f101b22bc32294eacef1ffbe91bfc0,c1f101b22bc32294eacef1ffbe91bfc4,c5f101b22bc32294eacef1ffbe91bfae,cdf101b22bc32294eacef1ffbe91bfb8"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c1f101b22bc32294eacef1ffbe91bf99</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Try">07223332de022010ec58424b73829721</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:47</sys_created_on>
+        <sys_id>05f101b22bc32294eacef1ffbe91bfa6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:47</sys_updated_on>
+        <ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c1f101b22bc32294eacef1ffbe91bfbb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>e99285a4-6ccc-4f48-a9a6-58c54f32752b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>09f101b22bc32294eacef1ffbe91bfbb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>1485196a-1e9b-47d9-9b2a-476a7980e81a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0df101b22bc32294eacef1ffbe91bfbd</block>
+        <comment/>
+        <connected_to>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>41f101b22bc32294eacef1ffbe91bfbe</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>25032c0f-bf16-4236-a223-bfe49e70ee07</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">01f101b22bc32294eacef1ffbe91bfb3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>45f101b22bc32294eacef1ffbe91bfb3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>fe17752d-1195-4cad-8a2c-353037fbbfcb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUBnWdDDMhLfAhcBCrQN0AS5tIGwIlc2UYpUScqOa/jfu9TDNhIHLYIccxOH2t2Z0Y52gW5d0zp7r6+tFUsVzH88hoFQHqPnXaCgxmAeMK24cEKrogPCYA2y9Rf0yIVtJGwfjghbCckNDt0aMFTj0ATz3bMrt22wkFCipMI7Z4RaUrngdKpiqJIrlrAsnWVpHKeX06ScZWWS8gwQMnpvLFyM5C6+dEj4Kms/j3A7TtKGe1pJHAb45FBxpNEVSIthUIPi4LTZHhCDwG+VPAIroVyvuIYnK/5Q7zTP/YsVkkY22HE4FoNVo0taMLxtPMEecVDK0UIt21p963V4k7GCVroTk1tL/bDxpD2LgVJ1t9Kb7+PAG6E6gcOl1Azk4QSObChbh9Z/GJRYU6OihqYhc4rG6LXoiolLHS0lHaJK6g0N9ZsSAfPEI/IIohvCP3XwAxjhVXylNlTc0yzBClZ0W0XtnCEJ+86W4nfrCfUCBylF7wa9YJkRjbumOWscWO/Dlyt5so27Hcv4dAZJMuGswsmUJzC5TJBP4mrGMEfMkPHItmXRSem3f7//2cZxxhdSW+QXC103kvb15Wq/d/v3yMkV5FWexPn5nExn53JyJiGvhyP9Rzj85/zPbMRx/BGO03AIW/RLPmjrhr85G48+CP0E2+8NRyYsEbn32Ofxr+4vtrQAgp1CG21+eQlHbP8X2zcY7B8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4df101b22bc32294eacef1ffbe91bfb5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>fe17752d-1195-4cad-8a2c-353037fbbfcb</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>81f101b22bc32294eacef1ffbe91bfb6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>28cd03e5-c14d-4f58-a8be-fa6237169456</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">45f101b22bc32294eacef1ffbe91bfc0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>25032c0f-bf16-4236-a223-bfe49e70ee07</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>89f101b22bc32294eacef1ffbe91bfc0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>965dbde8-46ba-4c2a-a813-1e5124ed362b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8df101b22bc32294eacef1ffbe91bfc3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>c1f101b22bc32294eacef1ffbe91bfc4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>be1ff7b8-cf32-472c-a279-adc7b681a070</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/jNgz+Vwajj2lm58clzVvRLkCHtQGWXF/mwpAtJtFNsXy2nLYX5H8facuKnWTXoZf1YQtQBDYpkZ/IjxTdjaNyneQ6m6nrLBOL2Bn98dRyREwyfN44MVuBM3KCINNM51kQOC1nzWROwo3vrCHNhIp9Z+Q7Xtv1nZbvRGqVSHiZhF8g0qjZkIhD+XQRrauHYtMXtmZtyeJFe6pTES8KCxfrQuc72y2+rSDL2OKd+7f7gKbRElastDGW6vkW6NyQjsa31zezu8nDdHY9+zxt4Padu1jDAlJzPg7ti7kAyYM5i0Bn5eKpIDf3LBmTsNi28X3fycXsNYHfWAiSXkf0U9nzySL+pMB4oGL5alfoNAerXopYF5o4l7K1M2pXiz17HOYslzooUmVXWTWLNGYtgDRVaVBS4Lhj2UB9Q+GoVCsWc6ZVuoM8ZzLb6VXKS0CFzqvtewkkxAu9tMqeS79b/GukG0O6y6kR/2jgjcVTxT1rmjsMu934zpDfm2i8L+qd70fdtXGnwH+nGtoXGk/97qCbVlBhiVRQmKPeYtfsld+pEqSart+oi2bsr4uU/TQtOt8hosD0lWDn4xDgCavEtcpcfI7F1xzuuFUOoQth96p/GV1duZc9NuCX4ZCzS3foMY9FLBxAWE92BqlgUnxjdMSxSleszOGv08kDLsEuz0WWSPb6eG7252Z/bvbnZn9u9v/hZh8theQpxMXMLzj2exSa2Z9aYG3qb67Gr4UsSkWiKX5r1BcnroRIHgRwYNGU948YxSUJS9GchhQFzQMUXaOgKlKWtDWeojPTj9HnkTpFPeUUu1Md3Btw9tHn4ra8PcktWhDWY1EL8gBIFaBKc1PGvJkBvW+s4JMz8loOvGiIOXCLzVLRSojKE2SyFVA5lV6Rf5n4hrZ7Lq2bAx4kMie3r4EZCKpsKRHBJKH4lRLNQlmlUsl8FT+U4GmUKAvxcRdPI7ltzhioyDN0BAkdhtAZqPPpUj3/XiEZi7g4t1FKFTFp35jGLh3mGrIyMYg/+JrTgtKvMR2UsImcb7ClvEQ+kCxZ5bDBFQtjnyr3tpgOqkvvGTR86ZyQL+7/jjFPe4kp77sqMe580GF91umHXrfjem74yQOGD93B0IsGvata4n4hIpkLZ5e9xn9aTAJV5aIqeIr6iVI4/LgUnjZTpkzr4WkWrk1MfQRBeXP4QD1IWFGCVyxJsFCCJFVrUaCgr4n2QuJLe44DE6KnialddoI2Rpu1d4PUI8NbNizGpAQ3/4Pec6xTUEcyQCEmc7x2TXqH32VF/9lvKX93Ne5zd4abfx6T24q/nA9cbziIou4nIP72+/1uOOi5jPdcznlU4+8O3gFew9tQKQks/neI+zF31dwE53j7qbQffmsdZc4TEaXkYFYmm0Mk6JN9RrK76r+6pHjFnImoLnpW6Z9E8p1s+xfobGZoHxYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">81f101b22bc32294eacef1ffbe91bfae</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>c5f101b22bc32294eacef1ffbe91bfae</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUBnWaAky7V9C1wEKNA2QBPk0gbC8iGbKEWqJOXENfzvXephG42DFkWOvYlD7e7MaEf7yLS+ab27N9fOybWOll8f40jqgOHzPtJQi2gZMaO59NLosgPiaAuqDRf4yKVrFOweTgjbSMWtGLo1YLHGCxst979d+V0jSgVUKCy881bqNZZLjqeKQJUuWMrybJZnhGTzaUpnOU0znoOAHN8bC1cjuauPHRK/yjrMQ9yNk4zlgVZK4kg8e6G5wNEVKCfiqAbNwRu7OyJWAL/V6gRspPa94hqenfyJvbOiCC9WAjWywY7jsRysGl0ykonbJhDsEQ9UjRYa1db6c68jmCwqaJU/M7l12E80gXRgMVCq7jbm6cs48EbqTuBwqQwDdTyBRxto64ULH0YoUWOjsoamQXPKxpqt7IqRS52sFR6SSpknHBo2JQEWiCfoESQ3iL/v4AewMqj4hG2wuKdJwUlWdluF7bxFCYfOlvJHGwj1AgcpZe8GvuCYlY2/xjlbMbA+xC9X8mwb9/t0Tmd8kbEJoVkxmZIFmUBRzCciTdkcKH3HpyxxLS07Kf32Hw7fWkJyvlLGCX61MnWjcF9frvZbt3+LnCygqIqUFJdzMp1dysmFhLwejuwP4Qif8y+zQQj5H47zcEhX9ks+aOuG/3M2HkMQ+gmu3xsumHRI5D5gH8a/erjY4QJIdg49Gfs9SDhhh1/wrOkPHwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">89f101b22bc32294eacef1ffbe91bfb8</block>
+        <comment/>
+        <connected_to>fe17752d-1195-4cad-8a2c-353037fbbfcb</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:48</sys_created_on>
+        <sys_id>cdf101b22bc32294eacef1ffbe91bfb8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:48</sys_updated_on>
+        <ui_id>e99285a4-6ccc-4f48-a9a6-58c54f32752b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:14</sys_created_on>
+        <sys_id>1e72072e1bc82c903d09a82fbd4bcb1f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12_request_item_en</sys_update_name>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-27 11:55:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 11:55:14</sys_created_on>
+        <sys_id>d272072e1bc82c903d09a82fbd4bcb28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12_table_name_en</sys_update_name>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-27 11:55:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_c672072e1bc82c903d09a82fbd4bcb12"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Flow for Printer Request</description>
+        <flow_priority/>
+        <internal_name>printer_request</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item.requested_for.location.name","label":"Trigger➛Requested Item Record➛Requested For➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"Service Catalog_1.request_item.order_guide","label":"Trigger➛Requested Item Record➛Order Guide","reference":"sc_cat_item_guide","reference_display":"Order guide","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"order_guide"},{"name":"{{static.e379df12131a7e407fd276666144b02f}}","label":"GSOC Operators","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"0baa9ad8-a3d4-48a8-9563-808332781b74.approval_state","label":"3.3.2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.0b4097c54561e8001e601239527d9e21}}","label":"Chan, Alan","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.b0fb1b321389f2008dc37e776144b0c9}}","label":"Seepersaud, Stephan","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.499ccdca136266007fd236666144b00c}}","label":"Gomez, Omar","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.4dfcf5be3912c90466f6a759a737ab87}}","label":"Trevino, Bianica","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"{{static.49664203db221b405eb47b6b8c9619fd}}","label":"bogle","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"6860a9a6-33d3-4d09-8f8f-62fd848776e2.approval_state","label":"4➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7d8b541-d879-47d3-ab96-9178f9a138e0.table_name","label":"6.3➛Request Table","reference":"sc_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7d8b541-d879-47d3-ab96-9178f9a138e0.record","label":"6.3➛Request Record","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c13d7537-852e-477c-a6f3-535201c99725.table_name","label":"6.2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c13d7537-852e-477c-a6f3-535201c99725.record","label":"6.2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.sys_id","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id"},{"name":"Service Catalog_1.request_item.request.requested_for.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"82e55cb7-a39f-4f4c-b3c2-7197825d1017.Catalog Task","label":"6.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Record.approval_user.user_name","label":"5➛Group approval Record➛Approval user➛User ID","reference":"","reference_display":"User ID","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"user_name"},{"name":"b352f041-9650-4e27-a388-c4c11b4d17b3.table_name","label":"3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"b352f041-9650-4e27-a388-c4c11b4d17b3.record","label":"3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"2427f472-adfb-43fc-a888-54588cc653ae.table_name","label":"2➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2427f472-adfb-43fc-a888-54588cc653ae.record","label":"2➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Table","label":"5➛Group approval Table","reference":"sysapproval_group","reference_display":"Group approval","type":"table_name","base_type":"table_name"},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Record","label":"5➛Group approval Record","reference":"sysapproval_group","reference_display":"Group approval","type":"reference","base_type":"reference"},{"name":"a104e5e2-661d-4bce-9e0d-63057a01d4c0.approval_state","label":"3➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice"},{"name":"Service Catalog_1.run_start_time","label":"Trigger➛Run Start Time","type":"glide_date_time","base_type":"glide_date_time"},{"name":"Service Catalog_1.request_item.additional_assignee_list","label":"Trigger➛Requested Item Record➛Additional assignee list","reference":"sys_user","reference_display":"User","type":"glide_list","base_type":"glide_list","parent_table_name":"sc_req_item","column_name":"additional_assignee_list"},{"name":"57bfd6bd-933b-41a7-8ab7-4028b31e1f48.Catalog Task.state","label":"5.2.1➛Catalog Task➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"label":"Pending","used":false,"image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"label":"Open","used":false,"image":"","reference":false,"rawLabel":"Open","selected":false,"missing":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"label":"Work in Progress","used":false,"image":"","reference":false,"rawLabel":"Work in Progress","selected":false,"missing":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"label":"Closed Complete","used":false,"image":"","reference":false,"rawLabel":"Closed Complete","selected":false,"missing":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"label":"Closed Incomplete","used":false,"image":"","reference":false,"rawLabel":"Closed Incomplete","selected":false,"missing":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}}]},{"name":"f1ac8d1f-6da3-4839-9d4e-9fc1bce8c026.item.user_name","label":"7.7➛User Record➛User ID","reference":"","reference_display":"User ID","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"user_name"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.error_message","label":"7.3.5.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.status","label":"7.3.5.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.table_name","label":"7.3.5.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"b3a27016-3147-4e16-8889-465f89f703cd.record","label":"7.3.5.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"f1ac8d1f-6da3-4839-9d4e-9fc1bce8c026.item","label":"7.7➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"d5b23e33-992d-4e82-af5f-5f773f6a1347.table_name","label":"7.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"},{"name":"d5b23e33-992d-4e82-af5f-5f773f6a1347.record","label":"7.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"Service Catalog_1.request_item.sys_id","label":"Trigger➛Requested Item Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_req_item","column_name":"sys_id"},{"name":"9bff0183-ee40-446c-9349-b4a042a36923.Table","label":"6.6➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"9bff0183-ee40-446c-9349-b4a042a36923.Record","label":"6.6➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"Service Catalog_1.request_item.request","label":"Trigger➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.error_message","label":"6.3.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.status","label":"6.3.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.table_name","label":"6.3.1➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"68caf3c8-eeb9-4c2f-a6e6-ea800bc522e1.record","label":"6.3.1➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"ac7e86b0-29f5-46df-bdf3-fe7ec2bb714f.table_name","label":"5.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"ac7e86b0-29f5-46df-bdf3-fe7ec2bb714f.record","label":"5.2➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"a372bd6d-aea1-467f-93b4-87331de58931.Count","label":"7.3.1➛Count","reference_display":"Count","type":"integer","base_type":"integer"},{"name":"a372bd6d-aea1-467f-93b4-87331de58931.Table","label":"7.3.1➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"a372bd6d-aea1-467f-93b4-87331de58931.Records","label":"7.3.1➛People Relationship Records","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"records","base_type":"records"},{"name":"Service Catalog_1.request_item.state","label":"Trigger➛Requested Item Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_req_item","column_name":"state","choices":[{"label":"Open","used":false,"image":"","reference":false,"rawLabel":"Open","selected":false,"missing":false,"value":"1","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Sent for Approval","used":false,"image":"","reference":false,"rawLabel":"Sent for Approval","selected":false,"missing":false,"value":"0","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Work in Progress","used":false,"image":"","reference":false,"rawLabel":"Work in Progress","selected":false,"missing":false,"value":"2","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Pending","used":false,"image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"-5","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Closed Complete","used":false,"image":"","reference":false,"rawLabel":"Closed Complete","selected":false,"missing":false,"value":"3","parameters":{"name":"sc_req_item","dependent_values":[""]}},{"label":"Closed Incomplete","used":false,"image":"","reference":false,"rawLabel":"Closed Incomplete","selected":false,"missing":false,"value":"4","parameters":{"name":"sc_req_item","dependent_values":[""]}}]},{"name":"57bfd6bd-933b-41a7-8ab7-4028b31e1f48.Catalog Task","label":"5.2.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.2f744ee31b7248103d09a82fbd4bcb04}}","label":"Configuration management Support Demo","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"eb9fea66-a593-4140-9b73-6c628585d85b.approval_state","label":"2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice"},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"default_search_field":"number"}},{"name":"bd889bec-da1a-4569-a3be-a884f258c314.approval_state","label":"2➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.application_name","label":"7.2➛application_name","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.primary_contact","label":"7.2➛primary_contact","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.secondary_contact","label":"7.2➛secondary_contact","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.group_manager","label":"7.2➛group_manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.department_manager","label":"7.2➛department_manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.administrator","label":"7.2➛administrator","reference":"sys_user","reference_display":"User","type":"glide_list","base_type":"glide_list"},{"name":"42f235cd-74db-4877-8a8d-44539a1cc73b.record","label":"6.2.1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"42f235cd-74db-4877-8a8d-44539a1cc73b.table_name","label":"6.2.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.record","label":"7.3.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.table_name","label":"7.3.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.status","label":"7.3.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"1e997aeb-14ea-4c9e-93e0-2b87ebd85ad5.error_message","label":"7.3.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.record","label":"7.3.2➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.table_name","label":"7.3.2➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.status","label":"7.3.2➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"cfb0a2c1-8d83-4b4b-83c1-a3f409af04c2.error_message","label":"7.3.2➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.record","label":"7.3.3➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.table_name","label":"7.3.3➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.status","label":"7.3.3➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"ecb83ffa-3383-4aaa-822b-19bfa215e904.error_message","label":"7.3.3➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.record","label":"7.3.4➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.table_name","label":"7.3.4➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.status","label":"7.3.4➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"f9676ae8-f95f-4e16-8b73-54bc739e4a48.error_message","label":"7.3.4➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.record","label":"6.2.5➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.table_name","label":"6.2.5➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.status","label":"6.2.5➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"1fc96878-6df3-40d7-8493-b5d34a4e3e31.error_message","label":"6.2.5➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"00f51e63-1004-413d-a02d-bb0043710920.record","label":"6.7.1➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"00f51e63-1004-413d-a02d-bb0043710920.table_name","label":"6.7.1➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"bb26a02d-8d2c-4b9e-a2ce-5adfa9eb1e93.record","label":"6.7.2➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"bb26a02d-8d2c-4b9e-a2ce-5adfa9eb1e93.table_name","label":"6.7.2➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"41a38912-7de1-43bd-a001-7eba3471b4f5.record","label":"6.7.3➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"41a38912-7de1-43bd-a001-7eba3471b4f5.table_name","label":"6.7.3➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"ee58e321-960f-47fe-90ef-43b36b9f0427.record","label":"6.7.4➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"ee58e321-960f-47fe-90ef-43b36b9f0427.table_name","label":"6.7.4➛People Relationship Table","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"table_name","base_type":"table_name"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.record","label":"6.6.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.table_name","label":"6.6.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.status","label":"6.6.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"644bd855-dfaf-48ee-91b5-27b2bce23c19.error_message","label":"6.6.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"dce5826d-62d3-4b6f-b8a8-3ccb30860f77.item","label":"6.6➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.record","label":"6.7.1➛Record","reference":"sys_hub_action_input","reference_display":"Action Inputs","type":"document_id","base_type":"document_id"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.table_name","label":"6.7.1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.status","label":"6.7.1➛Status","reference_display":"Status","type":"choice","base_type":"choice"},{"name":"1c458382-76da-4bad-9e79-147e01163a8c.error_message","label":"6.7.1➛Error Message","reference_display":"Error Message","type":"string","base_type":"string"},{"name":"be27c2ff-ba43-4d6e-95b6-43cab92ae0f2.administrator.name","label":"7.2➛administrator➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"9eff4e9e-979e-45ce-b06d-a2fe51ebbeb9.record","label":"3➛Catalog Task Record","reference":"sc_task","reference_display":"Catalog Task","type":"reference","base_type":"reference"},{"name":"9eff4e9e-979e-45ce-b06d-a2fe51ebbeb9.table_name","label":"3➛Catalog Task Table","reference":"sc_task","reference_display":"Catalog Task","type":"table_name","base_type":"table_name"},{"name":"1d1190ea-52f8-4c3e-b091-3ddc463ac4ba.item","label":"7.3.5➛People Relationship Record","reference":"cmdb_rel_person","reference_display":"People Relationship","type":"reference","base_type":"reference"},{"name":"{{static.5f29e40f0a0a3c1f00257ed5a881a11e}}","label":"ServiceNow Engineering","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"299b7e7f-7e65-47ad-824c-65b157de0deb.record","label":"1➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"299b7e7f-7e65-47ad-824c-65b157de0deb.table_name","label":"1➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"6aee6b63-ac55-4723-a3d0-cb26288e3763.Record.approval_user","label":"5➛Group approval Record➛Approval user","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sysapproval_group","column_name":"approval_user"},{"name":"ac31ed38-82fd-4b9f-bdac-690a507c44ac.record","label":"1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ac31ed38-82fd-4b9f-bdac-690a507c44ac.table_name","label":"1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b925c9c7-5140-4eed-8fc5-33b52498fa97.record","label":"1➛Request Record","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b925c9c7-5140-4eed-8fc5-33b52498fa97.table_name","label":"1➛Request Table","reference":"sc_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c19a14-9020-425e-a22e-3cdea58d612f.record","label":"13➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c19a14-9020-425e-a22e-3cdea58d612f.table_name","label":"13➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager.name","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"adb7358b-7237-48d1-a6bd-3b020aac5d46.record","label":"3.3.5.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"adb7358b-7237-48d1-a6bd-3b020aac5d46.table_name","label":"3.3.5.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.order_guide.sys_id","label":"Trigger➛Requested Item Record➛Order Guide➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_cat_item_guide","column_name":"sys_id"},{"name":"a52d6fa1-f390-4716-8365-660026f41c73.Record","label":"3.1➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a52d6fa1-f390-4716-8365-660026f41c73.Table","label":"3.1➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.request.number","label":"Trigger➛Requested Item Record➛Request➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_request","column_name":"number"},{"name":"b4c6a932-c760-4ddf-b9b9-c2fd08a576f7.record","label":"16➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"b4c6a932-c760-4ddf-b9b9-c2fd08a576f7.table_name","label":"16➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.88d510111bc36454918942a6bc4bcb2b}}","label":"eRequest Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference"},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.group_name","label":"4 - Get Support SpecialistByLocation➛Group Name","reference_display":"Group Name","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"b175711f-4104-4b1e-bd90-61ef3508d053"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.group_sysid","label":"4 - Get Support SpecialistByLocation➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"72a00a97-ee4b-4bba-aad6-263f90fc9a65"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.group_email","label":"4 - Get Support SpecialistByLocation➛Group Email","reference_display":"Group Email","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"fc37b0dd-c28e-49c2-81a4-32d43cfbf062"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.nda_status","label":"4 - Get Support SpecialistByLocation➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"c6bd08ad-9539-4fee-90d1-ca7063c44277"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.error","label":"4 - Get Support SpecialistByLocation➛SN Error","reference_display":"SN Error","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"6530528e-2c86-4d95-9ccb-0b9a82d861be"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.nda_error_message","label":"4 - Get Support SpecialistByLocation➛NDA Error Message","reference_display":"NDA Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"df6f2c99-d98f-41f0-a193-c83c49ccd48c"}},{"name":"Service Catalog_1.request_item.request.requested_for.u_floor","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"30cda577-fee0-40b6-9948-ee657c0a46e2.Catalog Task","label":"5.1.1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.support_local","label":"4 - Get Support SpecialistByLocation➛Support Local","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"1de0a1fc-9c7c-4dfb-9e54-3ed4a59edb9d"}},{"name":"18b6d92c-0b25-4090-a558-e11c8abb7d4c.sub_flow_output","label":"2 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"c3d46a11-dcfe-4d1a-81ed-0f6ce5ee3ecd.sub_flow_output","label":"5 - Approval/Task Fulfiller➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","choices":[{"label":"Closed Complete","value":"Closed Complete","order":1.0},{"label":"Closed Incomplete","value":"Closed Incomplete","order":2.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"cd78ac19-a284-461e-86f7-773f414108d1.record","label":"8➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"cd78ac19-a284-461e-86f7-773f414108d1.table_name","label":"8➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"18b6d92c-0b25-4090-a558-e11c8abb7d4c.context","label":"2 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.__action_status__","label":"4 - Get Support SpecialistByLocation➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true","uiUniqueId":"7528f122-fed5-4be3-9365-857db250534f"}},{"name":"5791ec4c-0e41-401d-bc1c-9621ce3ef1a3.__dont_treat_as_error__","label":"4 - Get Support SpecialistByLocation➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true","uiUniqueId":"7b1225a5-82fe-4fdf-ace2-c6fb1336c1af"}},{"name":"c3d46a11-dcfe-4d1a-81ed-0f6ce5ee3ecd.context","label":"5 - Approval/Task Fulfiller➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"35c3fa20-210d-4264-a1ed-5745e6735ccc.__action_status__","label":"1 - Check user manager Approval➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true","uiUniqueId":"4ba2404a-aa8d-48ba-a3c6-3a3d369301fe"}},{"name":"35c3fa20-210d-4264-a1ed-5745e6735ccc.__dont_treat_as_error__","label":"1 - Check user manager Approval➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true","uiUniqueId":"10f1c3cd-d205-40a9-a1d1-201c2d315d9d"}},{"name":"35c3fa20-210d-4264-a1ed-5745e6735ccc.variable","label":"1 - Check user manager Approval➛Approver","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d9bbfb2d-9df8-4072-9865-d56d2d9bdb8d"}},{"name":"Service Catalog_1.request_item.requested_for.manager","label":"Trigger➛Requested Item Record➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item.opened_by","label":"Trigger➛Requested Item Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"opened_by"},{"name":"be1ff7b8-cf32-472c-a279-adc7b681a070.__status__","label":"12 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33c8c135-4a2e-4df6-a0d7-b64261837627.context","label":"12 - Error Handler➛Context","reference":"sys_flow_context","reference_display":"Flow engine context","type":"reference","base_type":"reference","attributes":{}},{"name":"be1ff7b8-cf32-472c-a279-adc7b681a070.__status__.message","label":"12➛Error Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Printer Request</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Printer Request">c672072e1bc82c903d09a82fbd4bcb12</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>628c9f261b4c2c903d09a82fbd4bcbfd</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:54</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_variable_value action="delete_multiple" query="document_key=628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT IN438cdf261b4c2c903d09a82fbd4bcba0,478cdf261b4c2c903d09a82fbd4bcba0,4b8cdf261b4c2c903d09a82fbd4bcb9f,cf8cdf261b4c2c903d09a82fbd4bcb9f"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>2</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <label>User Manager Approval</label>
+        <order>0</order>
+        <stage_id>834a5ced-74f9-4e7a-818e-a0ad29a75d32</stage_id>
+        <states>{"pending":"Not Yet Requested","skipped":"Skipped","complete":"Approved","error":"Rejected","in_progress":"Open"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:09</sys_created_on>
+        <sys_id>438cdf261b4c2c903d09a82fbd4bcba0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>sthaku</sys_updated_by>
+        <sys_updated_on>2022-01-12 09:13:08</sys_updated_on>
+        <type>standard</type>
+        <value>user_manager_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>9,11</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <label>Request Cancelled</label>
+        <order>3</order>
+        <stage_id>9f5d9a61-1942-44be-914e-f0708ba06be6</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:09</sys_created_on>
+        <sys_id>478cdf261b4c2c903d09a82fbd4bcba0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:52</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>7</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <label>Completed</label>
+        <order>2</order>
+        <stage_id>5df6d920-06de-4678-8fe2-d69fab7821b3</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:09</sys_created_on>
+        <sys_id>4b8cdf261b4c2c903d09a82fbd4bcb9f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:52</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>-1</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <label>Service Fulfillment</label>
+        <order>1</order>
+        <stage_id>e5f9a7fc-b24c-4e24-9157-4961383b91ec</stage_id>
+        <states>{"pending":"Pending - has not started","skipped":"Skipped","complete":"Completed","error":"Error","in_progress":"In progress"}</states>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:09</sys_created_on>
+        <sys_id>cf8cdf261b4c2c903d09a82fbd4bcb9f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:52</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT INee8c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>628c9f261b4c2c903d09a82fbd4bcbfd</id>
+        <name>Printer Request</name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:08</sys_created_on>
+        <sys_id>ee8c9f261b4c2c903d09a82fbd4bcbfd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-27 13:49:08</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ee8c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT IN6a8cdf261b4c2c903d09a82fbd4bcb4d,e28c9f261b4c2c903d09a82fbd4bcbff"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</model>
+        <model_id>628c9f261b4c2c903d09a82fbd4bcbfd</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:08</sys_created_on>
+        <sys_id>6a8cdf261b4c2c903d09a82fbd4bcb4d</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6a8cdf261b4c2c903d09a82fbd4bcb4d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</model>
+        <model_id>628c9f261b4c2c903d09a82fbd4bcbfd</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:08</sys_created_on>
+        <sys_id>e28c9f261b4c2c903d09a82fbd4bcbff</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e28c9f261b4c2c903d09a82fbd4bcbff"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT IN46f181b22bc32294eacef1ffbe91bf99"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:51</sys_created_on>
+        <sys_id>46f181b22bc32294eacef1ffbe91bf99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:51</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/81U32vbMBD+V4yeNkhAcdomztsoFAJdO5ptL6EYWTolYorkSXLaLOR/3ym286N1y2AvfbNOp7vvu/s+z7ckOLVYgJsaH5jhMNv4qSATksIopaMUBgUfpzyjQ0EzNk5lIS4KXowz0iOaFaAx9aEyyY22T8nUYFSZAM4w/X1TAl7ypVUcMF5/3CofyGS+JfIn01VMwCt521Tq95M7ayDp92N0umKLNmMGGngARCaZ9oCRH/709FV5r8yiCex6Jw0Kxn8tnK2MOG0VQcsIWpnkmJF8EiBZpcPnlwC+McdWgNQ8mWyJwW+88BufxyK5A26dyJtZYr6AEowAE/J1hIGP5oQ87v6PibQO3mdynvER8D/2yIoZwYJ1m0MS9sIukwGlvRaKq0wNRUURrbsYC+VLzTbtNN7kXbZUI1O+VFo4MEgAoQQUZd7q9rqVpoqCv6IZ5aM0G6Huh0NK5WUhueR8NB7Qq8Hl24LvJBBeqP+UMTyHONvjzF4PyAET90YfA0u0Vb3JFXv26g8Wv6AxTwKS482WD8e8mVUdrlH4ve/0v+t/3WWglkgUZlets010rrGpkEZpNN2uPyzAenT3ZVAWJUSGcbWs0O+bh1tdrcxdly4a9Cc/v8rjtlq3HW00W9qnh3adN8rsITWX2nKmDycWsHNRBdg7m4l1/I1HRQeHPXZ7VeS/q/iCnDl7zygmeO5UGb7woNZw8O1fHUWBQBsGAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT IN16f1c1b22bc32294eacef1ffbe91bf1b,d2f1c1b22bc32294eacef1ffbe91bf21"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="">3edf4282db38c1502a513423e29619b1</action_type>
+        <action_type_parent display_value="">89ad8e42dbf4c1502a513423e2961922</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>3edf4282db38c1502a513423e29619b1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>16f1c1b22bc32294eacef1ffbe91bf1b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>35c3fa20-210d-4264-a1ed-5745e6735ccc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TyW7bMBD9lYBnSdBuybcgQYAAbQPUTS5BIIzIkU2AWkJRTlTD/97REsfIAiRobu1Rj0POW/Rudwy4kXV1WbUGKo6rvr0UbMmEW+S+n7te7kY8ilzhCx6H6MVumPM84sxicpiLPOEBJCDygnMvcn2IvCD0A/TT2EvzkOYqKJEmoWl0vUVNyBZUN0C73Qr1VnI8OQMDql5nnqPxvsPWZNJg+fSBIitq7ZRQwRr1fk9PCNk2Cvqb+SVC+EYqobFiy9s7izWgaa2hdcvdi6OP8laQo6LR02fir6WYvhkQjQXSAo4z9G2++/MIr7UY6HgWw0eDlUDiUYBq0WKkTICpdc+WRncEaARxVan+MLGRlZl0lvDYyt+0NPCto71L1vZt1rUjqwOczT7R8fV0VJyT1Svawk2nD9bVFEI72SOwgE6Zs2NsGrhqhj9lumIgVy+W8lp1ZfVjsogdHjqKiAYzgc2gfVAzSytWm/rhYNSFrEab5kNVc1BHowiaby4kqiHEMQ6LgTFa5p0Z2O5YJ3+9zmQC30oFFZbEJispVFmtsyFZOTIgQaWzVvThFKp+IOatXFfO1BeH8gLngvDzEb4BLQdLvtMzoxudvK4k/b1jm5I8TJM09e0EktQO4zi0U3AT2+VhCmkQFQWEbG8Nbp4paNtnE0lEdt8NFkyWzuZlUw7DFa5lY06J1BZnn/bW37Y6SIWH77ZjkTxXoSZCVM+8/0ytD5e+pMofIPtU5Wnxycj2DQGfL7P/v8z/XJlR+MnCixI7XgShHRZeYOc8SO2k8AoRBnm8EOILy3z3B7lv4t2kBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Support SpecialistByLocation">31dffb72db81585083e73e0439961912</action_type>
+        <action_type_parent display_value="Get Support SpecialistByLocation">14e3c10adb49145083e73e0439961946</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>31dffb72db81585083e73e0439961912</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>d2f1c1b22bc32294eacef1ffbe91bf21</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>5791ec4c-0e41-401d-bc1c-9621ce3ef1a3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UW0/bMBTHvwrycxvlfunbBEJCYkNaBy+AIsc+aS25SbCdQlflu+84SQvqBuMm7WWPPjef87PP/3pLKDOirs4qbWjFYL7RZ5zMSBx6jJfge0XIfJa5AXczmvplwcOCFW5MJkTYuKQI0iD2OS8456HnpgEkAbhhkGWxlwWAcRVdAUa2GlSuc1kzai9Ex5rK1nq22zmotWBwdEwNlfUi9xwFdy1okwsDq90BeF7WytlVcGzhrsNCXOhG0s3VZ9VjSyG5gorMrm8npKEKHQYUmW0PXK9FIGkBEkMvkcFN67p+oo/OH0E8S8hsGuvQRolqMZ7Px1rznbFW3PbmTQg8GKg4YFMllRomZEUrTk2tNmRmVIsGBZRfVHKzj1iKymCx86cMiE180OIn3h34NqkEHJnZVsiTYz5yH8zlCcLGplpmWjWGsmWNz6AHWBxK2kpz/NQ2BFw0/bx9iqGF3GXXsl1V3wY4ZF9g98xoQWI5h8YObccYZyrny/r++67LU1H1fEanpSv3J2qQYtEa28+WtOLHAfDB8htykLDCG/MVbRq05I2q16K/BZteOQuJB6eU9T12p8WicoYlc/AxqHOK9pPefEWVsON+xTKYbK+7rAT+zX4FUwZplCTRtPRYOA1LyqYpxOE041HCwIviuEhINyF6o48l1foRFL5QftfaMQdsI6B8YGxTmBKN+YJNrWHPYjD2HA4+Ipr+kNF13eSj8hFEvCyLxOdF6kVpdLA7XvrscuRIt1bvEJGD5W+HQh+RkRcqvk1IXgHjJSE5Oh2R/IXYW0TFf5eo7NUjdV33v378I/3gfhy6ceJN4yzwUT88Oi24D1PwaARpGHCg/ufpR3f7C+9qz2JMCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT INdaf1c1b22bc32294eacef1ffbe91bf1c,def1c1b22bc32294eacef1ffbe91bf21,eef1c1b22bc32294eacef1ffbe91bf36"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2YW2+bShDHv4rFs9ddYDGQtypRqkgnrZRLX6oKDbuzDjoYCJe0Pla++xkM+BbbtVMntY7OU8LsLPvf2fnNDv42NYoqvIzTH1dJUUIi8UoZZ4bLfRd9yzNDRJSm8DxXI0hryEUoQyWNvhHVfp45NBG1MkMPgPt81W/IyS+BMZJnCcXfwez/vvEEcVXb7gvMe9eQwIj+fsyyPKURGldRkcUw+foLN/kQxSrHxDj79r1vZJDT20vMjbPp2tC+UmMIMSbXO9La+9xo3SC/nGS1qSjzKBm1z3+1U287Y5qrWorZN/BniYlC0qAhLrBvjCFRUKb5xDgr84oMOYL6ksSTucdDlJT0MqP2/VlE/9ByHue89tRI25LYjM4fgzZkjVlfQAmkpJJllbeu8iGNJBZNQBRqqOLyfNnWOHzJyihNmiklhHE3O42rcfK5iYUxf0F3QmSpChKBWb3TWnu7EX37kP646VReRsksKO1gnEo6x+4JSgpdWJW1nqlRRXdrUW4sL+KMMY5pxWAMWUaWoM6OaLYKiR4PRjE9DDTlN6krolEyAFnvcEAnAIM67y9m5q+QR/V2r+k1NLle7j6JHqsGB+G6luWpkBEQggkULvOlbTHwQKNpepZAMJ77RjEpzmMoikWg6ISCx6reZhO2NkBBE+N6isyjrPxIop6wjcVz//eglP6uTPf8RVbnUTkOcpSUrEtYTqe3mD9RMvTOKUhxOgrMQY4Ui6IMohLHz88vGT0Yxz1EdjjeXN1d9246lRult0gu8Fil8mbJ3oJpHQtM21rFspAk63EWqC2E3jSxRNW7apyOzOuqgndAV98i5PLhMsK4PtqkGoczhrYgvXxKq1Qvn9O7gO2HUnlDrpgbCpsJYXoMLNNl0tG2h9pxpPZOB2zh7GLGtxd0QHtLBrIluL6/lhDfftm++n7dQ1wHdLfGh7a+9O4adb8Q30LeJP4a4eedscXbfiu8X3vrTl/sfvNxdH1DnSvdjLUwdbPWzF1he95UMN53+bXaZB/UTCznZjNysTVF36rrmOfYan2aZ9m7FCdH+EJqB5gGdJjQEllI1ybjPBTIubJ9k59Qcdp5oYO54FtXsY7iGPNglKdVtpRSR+gr9pDR5fVlp6P3qdWxVeDh/YXYXYBay6sajEkRUN4vxG2qR92Ojt1arK/9B7qL5iPs9HsLx3Ed7krqKBxHEb6OywA5MtezuWO6SoIpTwdfrnZxE7qb6KgzYeW7wXakrcHizDKppxLWUDAwUTHHFQ4OXRqWcvDURu0onxF7yH6J+32je9t+DofdeXPYt2De7uSNKP+f711861AJlwMwjztDJlToME/7JkMItek5vgI7PB2+zZ0/f8mln7pmpX2d7TbRNvwydzCyeyjpkJ3dYh9WcV2Rd8gnwfB0Pwk+rfVB3fOmbvx+48Hs2fwfd6HfavO7pTf3+N3of7rBt03X8pSguuE6FhNUMRjY1Or7Qz50wbIRlX/ECvL9X9EEtKjtFwAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>daf1c1b22bc32294eacef1ffbe91bf1c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>18b6d92c-0b25-4090-a558-e11c8abb7d4c</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2Y227bOBCGX8XQtemSEmVJuSsSpAiwbYEcelMUAkUOE2FpSdEhrdfIuy9lUbak2F67dbJG0TtzOBT/Gc5Hjfx1YRVVdKnS71dJUbKEw5WwzizqBh4Etk8iAOCE+r4ngXF7imnEI6DW2IprP59MCYAUJPIZwwHu+02x9kvYDLRnyYq/w+XvsfXEVFXbbiB/ijmMLislY6VmkJR6VsRFptj8y04n/hArkUNinX39NrYylusnl5BbZ4vB1L4yFYtAaddbrXP0qdG5QXo5z2pTUeZxcm/Gf5mlN60xzUUthYwt+FFCIkBrkEwVMLZmLBGsTPO5dVbmlTbkwMTnRM1XHg+xDvDMsmrfH0X8j97OxxjXnhJ0WBya2dUwNAlrzPKClUwrqXhZ5caVP6Q6g0WTEAGSVao879oah89ZGadJs6RkkWpXp6qaJZ+aXFirB7Tnoy1VoUVAVkdaazeByJuH9Pt1q/IyTpZJMZMq5UytRqzUqYuqstazsKr4dpDlxvIiz6CgLodwxrJMW8IsT5/i5S5a9Gxyr/RgInVta3VFfJ9MGK8jnOgTYJO65i+W5i8sj+twP+rH6MX1dndJ/FgZFDzPtn0RIQ0DRRSohwLu2Ij5TAIhvk2BWc9jq5gX54oVxTpR+oTCx6oOs0mbSVDY5LhewvM4K99rUU9gcvE8/jUgebCr0v1gXdV5XM7CHLgu1g6Si0XL27lOkkrvQzLJQeeiKMO4hNnz80tCD8ZxD5EtjtdXtx9H163KjdINkms8+lRed+wGTPtYYDp2H8uCa1mPy0RtIfS6ySWI0VXjdGRe+wreAF15AyznD5cxqPpok2oWLRnagnT3lPpUd8/pTcAOIi78KRbIi6iDKCU+YjbxEHel44N0XS790wGburuYCZw1HTpYnS6mQm4Irt9fHcQN2KPbxjyAeTB7GNh7iGzBfm9Uvhts+B9BGNgbAAakn7dGg7nzWpj/7Nt38SL6zrF0TG3/UNdMu2KQpi2H2V5wz5sujrfdfnBHOQc1FR01ZuaiX6Ydh9fqPlY11r+nVlX2JpeUSwPKpcuQZOAiKjmgSL8+EcYRBYyFExB8QpfUzhc7I2u+ZdPNQx7e52mV9ToQ1wsIcMoRBkoQxUTomAlHwdQmHByQhDmTosqyNC/D5VEepSvZQ3xLw2WrfvTBqN8a1uHdCd19bRnLT7Un8yLUtKzFbbrF2oiO3ZgM9/4fepPmE+70OxPX9Vzscd2PuK7Q0LseYoABeb6DXeIJzgg/Heix2MVN5G2io66EDvNHoHcPFS/pvWtkbJN3OLvuq7O7hVoTyStB+wfXXbjKSFAPM4Z87E4RFZGLfBkQBCySxHcDwZzodHAlO/8L453/vZY39RDV9vUw4LU1HwbtHlpaaJcbvOsD2xN4yJfB9HS/DD4M2qF2vKkpv+sfjRnu+Q1w3I1+qdtf1dTGVr+d/a37fId4ti+ovjk810ZU3xmIObrjD6Z46jHbARDBEe+Qb/8Cm9cWjvgXAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>def1c1b22bc32294eacef1ffbe91bf21</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>c3d46a11-dcfe-4d1a-81ed-0f6ce5ee3ecd</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>be1ff7b8-cf32-472c-a279-adc7b681a070</parent_ui_id>
+        <subflow display_value="">acffd3261b7c8d10d2f12025604bcbb8</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/72U207jMBCGXwX5uoniNCd6t4JFqrQs0pbdG4QiH8atJccJtlPoVn33dQ6UcqjECsSlx2P7n2/8z80W2ZZeqPp+rq0jmsGcoxkiTNAsphGmUcrSNOIxZ1kCOIsSyighaIJklweFEHwaZ5jmrODY5wkcR3E65FHq8zSpwGca6Sq/WhPVdsvtdgFmLRmcnBFHVL0scWjgrgXrSumg2u18Mpe2UWTzZzzjI2wlFTeg0ezmdoIaYvzlDgyabV9svVedIhSUT/01v758JdZtmn4FAvzFDMbQj8czB/Ha8E4GniB4cKA5+PcFURYmqCKaE1ebzT5igPArrZ4CK6ndUGBFHqz861+dxpODh2fIstLz6dmgg51yZNTL6fEBP5kPSeLco1040zLXmj3A2kO3AyQOgrTKnR3GhoSrxslaD0ccoeq1AlarttI/B15of9dBr1rr1UHTweiqG0sVi1V9vyd3IXXPbdxUNSPqIBWIYasLCarrpm4r6nMniDhnJG1dJ3mLWnn9uk1D8K1GgYLK6ykr0jRSL8vG1GvZa/AlVeFS+UUovB+8diuXOiSsQxH6FpKw88l5H/5DjOy4XPprelGt/K2lb0BvnzhOeJYl0wAgyYJEpEVA8wgH0xRHOC44zzGg3QTZjT1TxNonjL6I8q7tIAxQR3zl0IzuCDOycd+8qDWMpHaTj5l4yoTA+TGb5AcmBmNqU1ZgLVnCMzdTwELktAiYmMZBkscsIHF+GhDOcpoVmER5FJalV+daW5bheMdbNv/YZf83Id5R+uOE+N7VfnK5r/0IknFmWP9F9fLFwFg8BsdpEX/atCiiKHo+L44Mic8fC18zC454fo/5ueH3oL/E7Wnu/w/2/xNniQgSXEBQnE4hSDgBjyKN8Cn+RLff/gPBL3DvtAcAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>eef1c1b22bc32294eacef1ffbe91bf36</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>33c8c135-4a2e-4df6-a0d7-b64261837627</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=628c9f261b4c2c903d09a82fbd4bcbfd^sys_idNOT IN12f1c1b22bc32294eacef1ffbe91bf1a,16f1c1b22bc32294eacef1ffbe91bf2d,56f1c1b22bc32294eacef1ffbe91bf20,5ef1c1b22bc32294eacef1ffbe91bf2f,a6f1c1b22bc32294eacef1ffbe91bf32,d2f1c1b22bc32294eacef1ffbe91bf25,daf1c1b22bc32294eacef1ffbe91bf2a,def1c1b22bc32294eacef1ffbe91bf27,eef1c1b22bc32294eacef1ffbe91bf35"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c1f101b22bc32294eacef1ffbe91bf99</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Try">07223332de022010ec58424b73829721</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>12f1c1b22bc32294eacef1ffbe91bf1a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c1f101b22bc32294eacef1ffbe91bfbb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>e99285a4-6ccc-4f48-a9a6-58c54f32752b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>16f1c1b22bc32294eacef1ffbe91bf2d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>1485196a-1e9b-47d9-9b2a-476a7980e81a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">81f101b22bc32294eacef1ffbe91bfae</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>56f1c1b22bc32294eacef1ffbe91bf20</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0W6bMBT9lcrPBBkIWZK3KlWlSd0qrVVftgpdbNNYMzbDJmmG8u+7BkKiNtNWrY97w8e+1+cc3yNaYhpXNc7em0tr5ZMmy6+PAZHaY/jdEg2lIEvCjObSSaOzDgjIBlTjN/CTS1sp2D0cEbaWitdi6FZBjTVO1GTZvtiSHAsKCkW0YBFL4lkSUxrPp1E+S/Io5gkISLChglwoPLo60Li46ZDgt/zcrvK4dbXUT8P6ZuhydwBNzT2riAZEPDuhuUA+BSgrAlKC5uBMvRuRWgC/1eoIrKV2veASnq38iRfGaeoPFgIlssGNcZkNTvVwcQUOkErDXFOPxhnJhO3N4aKARrnVKdYfuK281L7EQa4O1UY1pf7cO0LGBicP01gkISqv1FMfdBR3a7P9cmB5LXXnyrCpDAM1rsChd3njPJ+WCCVKbJSVUFXoaFbVZiO7YuRShk8KF2GhzBYv9dMVAvPEQzQWwmvErzr4AWrpVXzCNljc08zBSpZ1k4jt0CZB9gGxO7tSYO1RJLqb/Wg8xV7yIC7r/fElrJaVu8SbN2LQsQ9eD/bJTLdtNM9nfBGzCc3jdDKlCzqBNJ1PRBSxOeT5Bz5loW3yrBPXZ2i//9ZQmvCVMlbwi5UpK4VT/zog793+bWlbQFqkEU3Pp206O5e2Mzl7Y8TiP0TMv+9fJoxS+j9i/xwxabM+GIO27vJ3TNijj1N/5+g1kxap3Xvs4+EP4zd2OFySnUJbU3/3oo7Y/hdlj9tMqwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0df101b22bc32294eacef1ffbe91bfbd</block>
+        <comment/>
+        <connected_to>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id>7c0f025b-696b-45bb-9cbf-1f41d8b259d6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>5ef1c1b22bc32294eacef1ffbe91bf2f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>25032c0f-bf16-4236-a223-bfe49e70ee07</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">45f101b22bc32294eacef1ffbe91bfc0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>25032c0f-bf16-4236-a223-bfe49e70ee07</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>a6f1c1b22bc32294eacef1ffbe91bf32</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>965dbde8-46ba-4c2a-a813-1e5124ed362b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">01f101b22bc32294eacef1ffbe91bfb3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>d2f1c1b22bc32294eacef1ffbe91bf25</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>fe17752d-1195-4cad-8a2c-353037fbbfcb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0XPjvFHHNq8lZTCoFthLX3ZirmWrhMxWfIsOWkW8t93ZTtOWDO2sj7uzTrSvTrn6B68Y6Z1devso7m2Vi41m395DpjUHqPvHdNQIZszbrSQThqdd0DA1qBav0GfQtpawfbpiPCVVKLBoVsNDdU4bNh898uWFFRQRlDGVzzmaTJLkyhKLqdxMUuLOBEpIKTUUEGBio4uDjQu7jok+C0/t609bl0j9XJY3w1dHg6gaYRnFUcBwxeHWiDxKUFZDFgFWoAzzXZEGgRxr9URWEntesEVvFj5gy5MsswfLJEk8sGNcZkPTvVweQMOiErLXduMxhnJ0fbmCCyhVW5xivUH7msvtS9xUKhDtVFtpT/1jrCxwcnDtJZIYO2VeuqDjvJhZTafDyxvpe5cGTaV4aDGFTjyrmid57NjqLCiRnkFdU2O5nVj1rIrJi5VuFS0CEtlNnSpn64QuCcekrEQ3hJ+08FP0Eiv4iO1oeKeZgFW8rybRGpHNiHbB8xu7UKBtUeR5G7+vfUUe8mDuLz3x5fwRtbumm5e46BjH7we7JOZ3u14KqYziOOJ4CVOpiKGyWWMYhKVM44ZYopchLYt8k5cn6H9/msbRalYKGNRXCxMVSua+tcBee/2b0vbFWRlFkfZ+bRNZ+fSdiZnb4xY8oeI+ff9y4RFUfQ/Yv8cMWnzPhiDtu7yd0zYs49Tf+foNZeWqD167MPhD+M3tjRckp9CG9N886KO2P4nC9pXEqsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">89f101b22bc32294eacef1ffbe91bfb8</block>
+        <comment/>
+        <connected_to>fe17752d-1195-4cad-8a2c-353037fbbfcb</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>2e5eb88a-c3f9-4d8e-bf67-88b02a5063ed</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>daf1c1b22bc32294eacef1ffbe91bf2a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>e99285a4-6ccc-4f48-a9a6-58c54f32752b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4df101b22bc32294eacef1ffbe91bfb5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>fe17752d-1195-4cad-8a2c-353037fbbfcb</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>def1c1b22bc32294eacef1ffbe91bf27</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>28cd03e5-c14d-4f58-a8be-fa6237169456</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8df101b22bc32294eacef1ffbe91bfc3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Printer Request">628c9f261b4c2c903d09a82fbd4bcbfd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>ssange1</sys_created_by>
+        <sys_created_on>2025-08-02 17:49:53</sys_created_on>
+        <sys_id>eef1c1b22bc32294eacef1ffbe91bf35</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:53</sys_updated_on>
+        <ui_id>be1ff7b8-cf32-472c-a279-adc7b681a070</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZXW/iOBT9K6uoj5RNCgyUt6pdpK6mRVqYedlUkWMb6hnjZGKHtoP473P9EZMQZlbTZbTVCglF8b3+uPee45M4bIKsVHmp5Dy7kpItRTD++6ETMKFtcL8JBFrRYBwkiVRIlTJJgk6wRrzUxk0crGkhWSbiYBwHUTeMg04c4GyVc/o8TT9RrMCz0SZC7d0ZXlc3ZtAntEZdjsSyO1MFE0szw9na+OJgu4XWikqJlq8cv90PaIYf6QrZOSY8e7qhOm9ajCc3V9fz2+n9bH41/zBrxB0Ht0LRJS1cfoR2zxaMcpIsEKZK2s4zppe5Q/lEG82wTRzHQcnmLzl9j1LKdXOsL9V8sZ4RLgVFJMkEf/E9VFFS735kQhmPKDnv7Cb1vdnefIQuUMlVYqDyvbwbYQWoJbQosiKxFDi8MG9Efa3LUblWSBCksmIX8gJxufNnBbEBGV9UG/eccCqW6tE7+6G+buHXgBtKusPUmf9t4d2Mx6q7bE7XLrsf+MqS37lqvK7qFz+ueujrrgv/g93QPVOQ9auL7qSgigVniZlOa4vvs7f9jgVQ1lz6H/ZFs/ZXBrLfZkb52hElTleS3RrtAI+4S0LvLNkHwb6U9JZ454j2aNq7HJzjy8vwvI+G5DwdEXQejiIUIYzSIU3rYEtaMMTZV6RTnGTFClkM/5xN76ELqDxhMufo5eNJ7E9ifxL7k9ifxP5/LPb4kXFSUFF/59fSB64cFdBWtAAmBGY/GhIAGbShxgAY4pQORh3YAeDX1YJ9708Q7ccMWCQuWK40HmuwmApWRlhx2zH6VwjE3zPx2Q6phQ/Hl5Ld2El1aNCB+agME3krWEbsNJXn2mberIM6NFk7cYNxMI46AX1WVBBKfA6eHt6i6TUFdgVjXZmOYbgNBSgh2VdYsB/qbgsK2WFXIN9MXPGseXGDFALJK7EqC1oVJmOYSlsX25jmGhnrVijlVc+Mlytxb1PWuNjNU8PFWW5agJUSIqG5TlaH73JbzB6zp7+qUCdMmLo4J88w4r6FFChrWiodqAZYvshrjqTcRQMpJ19KPcRG4hZLbCLbg6TZdjyV3fPkJ9lsHx9vjMyyCqrBZR/qPpXvfOatUqgDE7ZSd3S+OB6dwxOhX0vohz3+NlT7JM0naX6LTD7J7Elm3yo5HxyS4WJ4gQboYpBGvYswCtN3EUVw0xuOIjzsX9aQ/kOz0x0TdnA3vo87xO1JYQ/xaWWsxEjj9FOYO8MB0EfHBN2hdn1EIhwXb6ci9UI3dcWXun4EBXvz8Al+yulKk2KF8hy2Y5IX2ZqZKPTXpO6SQ6O7gAMzRK9PzF0rVF2ACHV3B+mPCE5ZqTkm5zD4V7zHUqEXILX/YKK2HBrB3Ne37703VDuAkGEYjYYY995RvQMGg0EvHfZDRPohIQTXdsAuiFZUjvlplnGKxB715xDX7xOd0a+h/xEfx8cm/8JlfVgKK+9/r4fffe1cO277+mCmPwXPte22+rdQO16AEwzXTU9Z8Vlvnp1t+w1wuN6bdxwAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:08</sys_created_on>
+        <sys_id>be8cdf261b4c2c903d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd_request_item_en</sys_update_name>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-27 13:49:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:08</sys_created_on>
+        <sys_id>e68cdf261b4c2c903d09a82fbd4bcb07</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd_table_name_en</sys_update_name>
+        <sys_updated_by>mmuzak</sys_updated_by>
+        <sys_updated_on>2020-10-27 13:49:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_628c9f261b4c2c903d09a82fbd4bcbfd"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>c672072e1bc82c903d09a82fbd4bcb12</sys_id>
+        <latest_snapshot>628c9f261b4c2c903d09a82fbd4bcbfd</latest_snapshot>
+        <compiler_build>glide-xanadu-07-02-2024__patch9-05-21-2025_06-04-2025_0434.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=c672072e1bc82c903d09a82fbd4bcb12^sys_idNOT IN9b8c13661b4c2c903d09a82fbd4bcb07"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"9b8c13661b4c2c903d09a82fbd4bcb07","name":"plan","plan_signature":null}}</plan>
+        <plan_id>c672072e1bc82c903d09a82fbd4bcb12</plan_id>
+        <snapshot>6394c76ffb03665075f2fd528eefdcc2</snapshot>
+        <sys_created_by>mmuzak</sys_created_by>
+        <sys_created_on>2020-10-27 13:49:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9b8c13661b4c2c903d09a82fbd4bcb07</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ssange1</sys_updated_by>
+        <sys_updated_on>2025-08-02 17:49:55</sys_updated_on>
+        <trigger display_value="">d38c13661b4c2c903d09a82fbd4bcb07</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=c672072e1bc82c903d09a82fbd4bcb12"/>
+</record_update>

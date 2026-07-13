@@ -1,0 +1,3215 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>-1</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <ih_action>true</ih_action>
+        <internal_name>add_user_to_ad_groups</internal_name>
+        <label_cache>[{"name":"{{action.req_item}}","label":"action➛Req Item","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.ritm_number}}","label":"action➛RITM Number","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.json_data}}","label":"action➛JSON Data","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.software_item_guid}}","label":"action➛Software Item Guid","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.environment}}","label":"action➛Environment","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.entityguid}}","label":"action➛entityGuid","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.formatid}}","label":"action➛formatId","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.user_id}}","label":"action➛User ID","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.ad_group_names}}","label":"action➛AD group names","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[1726f66c-5bb5-4056-8d79-cbe943400306].entrecord}}","label":"step➛Script step➛entrecord","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[1726f66c-5bb5-4056-8d79-cbe943400306].businessapprovername}}","label":"step➛Script step➛businessapprovername","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[599e6f4f-56e3-453e-adbe-63ca12c7bb59].response_body}}","label":"step➛SOAP step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].has_entitlement}}","label":"step➛NDA SOA Response Processing➛Has Entitlement","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].model_id}}","label":"step➛NDA SOA Response Processing➛Model Id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].idm_coordinator}}","label":"step➛NDA SOA Response Processing➛Idm Coordinator","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].business_approval}}","label":"step➛NDA SOA Response Processing➛Business Approval","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].software_firewall}}","label":"step➛NDA SOA Response Processing➛Software Firewall","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].requires_id}}","label":"step➛NDA SOA Response Processing➛Requires Id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].requires_license_approval}}","label":"step➛NDA SOA Response Processing➛Requires License Approval","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].non_firewall_group_name}}","label":"step➛NDA SOA Response Processing➛Non Firewall Group Name","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].ad_security_name}}","label":"step➛NDA SOA Response Processing➛AD Security Name","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].requires_installation}}","label":"step➛NDA SOA Response Processing➛Requires Installation","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].installation_technique}}","label":"step➛NDA SOA Response Processing➛Installation Technique","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].error}}","label":"step➛NDA SOA Response Processing➛Error","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].ndastatusmessage}}","label":"step➛NDA SOA Response Processing➛ndaStatusMessage","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].ndastatus}}","label":"step➛NDA SOA Response Processing➛ndaStatus","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a701de2c-b11f-47c7-bddd-627018fc4076].environment}}","label":"Replacing env when it is N/Astep➛➛environment","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[33feed84-dfd0-4fff-8938-afcd979c1a30].response_body}}","label":"step➛NDA SOA: GetApplicationIdCoordinator-environment➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].error}}","label":"step➛NDA SOA Response Processing➛Error","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].status}}","label":"step➛NDA SOA Response Processing➛status","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].ndasoa_outresponse}}","label":"step➛NDA SOA Response Processing➛ndasoa_outresponse","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorusers}}","label":"step➛NDA SOA Response Processing➛coordinatorUsers","type":"step","ref":"sys_user","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorgroups}}","label":"step➛NDA SOA Response Processing➛coordinatorGroups","type":"step","ref":"sys_user_group","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorusersname}}","label":"step➛NDA SOA Response Processing➛coordinatorUsersName","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorgroupsname}}","label":"step➛NDA SOA Response Processing➛coordinatorGroupsName","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].ndastatusmessage}}","label":"step➛NDA SOA Response Processing➛ndaStatusMessage","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[cbea3180-1f8d-4c86-bc2e-7b90a3e89018].environment}}","label":"step➛Replacing env when it is N/A➛environment","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[1974a78c-91e0-45c6-b3db-47af49905ba0].variable}}","label":"step➛XML Parser step➛variable","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[8d4ffd0b-4608-4cdc-9003-eb938d728360].response_body}}","label":"step➛SOAP step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].status_code}}","label":"step➛XML Response parsing➛status Code","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].statuscode}}","label":"step➛XML Response parsing➛statusCode","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].variable}}","label":"step➛XML Response parsing➛variable","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].useraddedgroups}}","label":"step➛XML Response parsing➛useraddedgroups","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].userexistsgroup}}","label":"step➛XML Response parsing➛userexistsgroup","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].groupnotexists}}","label":"step➛XML Response parsing➛groupnotexists","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].usernotexists}}","label":"step➛XML Response parsing➛usernotexists","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].erroroccured}}","label":"step➛XML Response parsing➛erroroccured","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96]._}}","label":"step➛XML Response parsing➛userAddedGroups","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].ndaresponse}}","label":"step➛XML Response parsing➛ndaresponse","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <master_snapshot>0281bd611bd6f8d0d2f12025604bcb23</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Add User to AD Groups</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>published</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:22:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>07d869a11b96f8d0d2f12025604bcb76</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Add User to AD Groups</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_07d869a11b96f8d0d2f12025604bcb76</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-18 07:43:46</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=07d869a11b96f8d0d2f12025604bcb76"/>
+    <sys_variable_value action="delete_multiple" query="document_key=07d869a11b96f8d0d2f12025604bcb76"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>07d869a11b96f8d0d2f12025604bcb76</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:59</sys_created_on>
+        <sys_id>789b61e7db2145107658a573059619a1</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:21:09</sys_updated_on>
+        <value>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"integer\",\"default_value\":\"\",\"action_error_output\":\"true\",\"label\":\"Code\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"string\",\"default_value\":null,\"action_error_output\":\"true\",\"label\":\"Message\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"object\",\"default_value\":\"\",\"label\":\"Action Status\",\"read_only_complex_object\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"8e3eb395-c990-4a7d-b8da-081a1acab7eb\"}"}}}</value>
+        <variable display_value="Action Status">689b61e7db2145107658a5730596198d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>07d869a11b96f8d0d2f12025604bcb76</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:59</sys_created_on>
+        <sys_id>b49b61e7db2145107658a573059619a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:59</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">249b61e7db2145107658a57305961994</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=07d869a11b96f8d0d2f12025604bcb76"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>erroroccured</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:59</sys_created_on>
+        <sys_id>0881b1611bd6f8d0d2f12025604bcbc2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>groupnotexists</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:59</sys_created_on>
+        <sys_id>8c81b1611bd6f8d0d2f12025604bcbc2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ndaresponse</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:26:41</sys_created_on>
+        <sys_id>2b97792d1bd6f8d0d2f12025604bcbd9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:26:41</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].ndaresponse}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:59</sys_created_on>
+        <sys_id>0481b1611bd6f8d0d2f12025604bcbc3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:59:59</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].status_code}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>useraddedgroups</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:59</sys_created_on>
+        <sys_id>c881b1611bd6f8d0d2f12025604bcbc2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>userexistsgroup</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:59</sys_created_on>
+        <sys_id>c481b1611bd6f8d0d2f12025604bcbc3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>usernotexists</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:59</sys_created_on>
+        <sys_id>4081b1611bd6f8d0d2f12025604bcbc3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:59</sys_created_on>
+        <sys_id>349b61e7db2145107658a573059619a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:59</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>07d869a11b96f8d0d2f12025604bcb76</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:59</sys_created_on>
+        <sys_id>709b61e7db2145107658a573059619a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:59</sys_updated_on>
+        <table>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=07d869a11b96f8d0d2f12025604bcb76^sys_idNOT IN2ec925651b96f8d0d2f12025604bcbf7,7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</action>
+        <cid>8d4ffd0b-4608-4cdc-9003-eb938d728360</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>SOAP step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="">6e61d40e73031300e6561afe2ff6a704</step_type>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:16</sys_created_on>
+        <sys_id>2ec925651b96f8d0d2f12025604bcbf7</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2024-08-08 13:07:26</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=2ec925651b96f8d0d2f12025604bcbf7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>22c965651b96f8d0d2f12025604bcb18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>777c27c41bac94903d09a82fbd4bcb34</value>
+        <variable display_value="">e5b29c0e73031300e6561afe2ff6a713</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>15</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>26c965651b96f8d0d2f12025604bcb17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">75326b1a738b1300803594596bf6a7e2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>2ec965651b96f8d0d2f12025604bcb18</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:58</sys_updated_on>
+        <value>f217fdc01b82e454918942a6bc4bcb1f</value>
+        <variable display_value="">2d922f1a738b1300803594596bf6a727</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2024-02-16 04:45:12</sys_created_on>
+        <sys_id>5ff6998b1bd44a50953c8487dc4bcb66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-02-16 04:45:12</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">38efb5f987c03300a8cc7d5e27cb0bee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:58</sys_created_on>
+        <sys_id>689b61e7db2145107658a57305961972</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:58</sys_updated_on>
+        <value/>
+        <variable display_value="">dc585787c7122010820469467ec260ce</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>30</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>6ac965651b96f8d0d2f12025604bcb18</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2024-08-08 13:07:26</sys_updated_on>
+        <value>http://nda-qa.acml.com/soa_request_broker/exaccess.asmx?SOA</value>
+        <variable display_value="">9a521c0e73031300e6561afe2ff6a709</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>6ec965651b96f8d0d2f12025604bcb17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>9df941930a00067818fcb3834b216f8f</value>
+        <variable display_value="">1bd3635a738b1300803594596bf6a7e9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>110</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:54:13</sys_created_on>
+        <sys_id>772035ad1b96f8d0d2f12025604bcb96</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:54:13</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[]}</value>
+        <variable display_value="">72171c8e73031300e6561afe2ff6a7c2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2024-02-16 04:45:12</sys_created_on>
+        <sys_id>97f6998b1bd44a50953c8487dc4bcb67</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-02-16 04:45:12</sys_updated_on>
+        <value>dd1008f3874c8210877edac83cbb35d6</value>
+        <variable display_value="">97108af987c03300a8cc7d5e27cb0b21</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>60</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>a2c965651b96f8d0d2f12025604bcb19</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>c85da3081bac94903d09a82fbd4bcbad</value>
+        <variable display_value="">4ae2dc0e73031300e6561afe2ff6a7ae</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>a6c965651b96f8d0d2f12025604bcb18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>b8c50128db10505083e73e0439961902</value>
+        <variable display_value="">b51e13d6738b1300803594596bf6a70f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>70</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>e2c965651b96f8d0d2f12025604bcb18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>http://nda.acml.com/AddUserToGroup</value>
+        <variable display_value="">2d13d84e73031300e6561afe2ff6a736</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ec925651b96f8d0d2f12025604bcbf7</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>eec965651b96f8d0d2f12025604bcb18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:17</sys_updated_on>
+        <value>define_connection_inline</value>
+        <variable display_value="">0081d40e73031300e6561afe2ff6a70f</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_2ec925651b96f8d0d2f12025604bcbf7^id=2ec925651b96f8d0d2f12025604bcbf7"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=2ec925651b96f8d0d2f12025604bcbf7"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=2ec925651b96f8d0d2f12025604bcbf7"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=2ec925651b96f8d0d2f12025604bcbf7^sys_idNOT IN62c965651b96f8d0d2f12025604bcb0a"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,isLocal=true,is_legacy_password2=true,uiType=password2,uiTypeLabel=Password (2 Way Encrypted),uiUniqueId=c9da84a1-cc69-462a-adbf-d0c25018b4a0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sn_auth_token</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">password2</internal_type>
+        <label>Credential Value</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="SOAP step">2ec925651b96f8d0d2f12025604bcbf7</model>
+        <model_id>2ec925651b96f8d0d2f12025604bcbf7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_2ec925651b96f8d0d2f12025604bcbf7</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:17</sys_created_on>
+        <sys_id>62c965651b96f8d0d2f12025604bcb0a</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-02-16 04:45:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=2ec925651b96f8d0d2f12025604bcbf7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sn_auth_token</element>
+        <help/>
+        <hint/>
+        <label>Credential Value</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_2ec925651b96f8d0d2f12025604bcbf7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-31 02:42:52</sys_created_on>
+        <sys_id>8abd836d87923c50ede4ca68cebb35a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Credential Value</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_2ec925651b96f8d0d2f12025604bcbf7_sn_auth_token_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-31 02:42:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</action>
+        <cid>a43f18bd-9788-4da7-8cbc-c3af35fe1f96</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>XML Response parsing</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:54:13</sys_created_on>
+        <sys_id>7f2035ad1b96f8d0d2f12025604bcb99</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:31</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7f2035ad1b96f8d0d2f12025604bcb99</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:58</sys_created_on>
+        <sys_id>8881b1611bd6f8d0d2f12025604bcb8d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:59:58</sys_updated_on>
+        <value/>
+        <variable display_value="Select MID Server">2c226939b3101300176b051a16a8dc83</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7f2035ad1b96f8d0d2f12025604bcb99</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:54:14</sys_created_on>
+        <sys_id>c03035ad1b96f8d0d2f12025604bcbf0</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:31</sys_updated_on>
+        <value>(function execute(inputs, outputs) {
+    // ... code ...
+
+    var response = GlideStringUtil.unescapeHTML(inputs.response_body);
+
+    var xmlDoc = new XMLDocument2();
+    xmlDoc.parseXML(response);
+    var status = xmlDoc.getNode('//nda-response');
+    var statusCode = status.getAttribute('status');
+    var statusNode = xmlDoc.getNode('//nda-response');
+
+    var ndaStatus = statusNode.getAttribute('status');
+    var ndaresponse = 'Add user to group';
+    var useraddedgroups;
+    var userexistsgroup;
+    var groupnotexists;
+    var usernotexists;
+    var erroroccured;
+    var msg;
+
+    if (ndaStatus === "OK") {
+        var rowNode = xmlDoc.getNode('//ADResponse');
+
+        useraddedgroups = rowNode.getAttribute('UserAddedGroups');
+        userexistsgroup = rowNode.getAttribute('UserExistsGroup');
+        groupnotexists = rowNode.getAttribute('GroupNotExists');
+        usernotexists = rowNode.getAttribute('UserNotExists');
+        erroroccured = rowNode.getAttribute('ErrorOccured');
+    } else {
+        var rowNode = xmlDoc.getNode('//message');
+        msg = rowNode.getTextContent();
+    }
+    outputs.status_code = statusCode;
+    var ndaresponse = '';
+    if (useraddedgroups != '')
+        ndaresponse = ' User has been added to group(s) - ' + useraddedgroups;
+    if (userexistsgroup != '')
+        ndaresponse += '\n User is already member of group(s) - ' + userexistsgroup;
+    if (groupnotexists != '')
+        ndaresponse += '\n Group does not exists in Active Directory/NDA - ' + groupnotexists;
+    if (usernotexists != '')
+        ndaresponse += '\n User does not exists in Active Directory/NDA ';
+
+    if (erroroccured != '')
+        outputs.ndaresponse = 'Error occured while adding user to group(s) - ' + erroroccured;
+    else
+        outputs.ndaresponse = ndaresponse;
+
+    outputs.message = msg;
+
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7f2035ad1b96f8d0d2f12025604bcb99</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:58</sys_created_on>
+        <sys_id>c481b1611bd6f8d0d2f12025604bcb8d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:59:58</sys_updated_on>
+        <value/>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>response_body</field>
+        <id>7f2035ad1b96f8d0d2f12025604bcb99</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:54:14</sys_created_on>
+        <sys_id>cc3035ad1b96f8d0d2f12025604bcbf0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:54:14</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_7f2035ad1b96f8d0d2f12025604bcb99</table>
+        <value>{{step[8d4ffd0b-4608-4cdc-9003-eb938d728360].response_body}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99^id=7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=7f2035ad1b96f8d0d2f12025604bcb99^sys_idNOT IN7b2035ad1b96f8d0d2f12025604bcb9f"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>response_body</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="XML Response parsing">7f2035ad1b96f8d0d2f12025604bcb99</model>
+        <model_id>7f2035ad1b96f8d0d2f12025604bcb99</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_7f2035ad1b96f8d0d2f12025604bcb99</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:54:13</sys_created_on>
+        <sys_id>7b2035ad1b96f8d0d2f12025604bcb9f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:25:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=7f2035ad1b96f8d0d2f12025604bcb99^sys_idNOT IN3f2035ad1b96f8d0d2f12025604bcbca,a427bde91bd6f8d0d2f12025604bcba2"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=f8153ac3-ed58-418b-b247-70b21f2d0b4d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status_code</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>status_code</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="XML Response parsing">7f2035ad1b96f8d0d2f12025604bcb99</model>
+        <model_id>7f2035ad1b96f8d0d2f12025604bcb99</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:54:13</sys_created_on>
+        <sys_id>3f2035ad1b96f8d0d2f12025604bcbca</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-09-24 06:38:29</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=3209341f-73ef-4f0f-b0e2-30ef0200dbec</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ndaresponse</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>ndaresponse</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="XML Response parsing">7f2035ad1b96f8d0d2f12025604bcb99</model>
+        <model_id>7f2035ad1b96f8d0d2f12025604bcb99</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:24:35</sys_created_on>
+        <sys_id>a427bde91bd6f8d0d2f12025604bcba2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:24:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7f2035ad1b96f8d0d2f12025604bcb99"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status_code</element>
+        <help/>
+        <hint/>
+        <label>status_code</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-31 02:42:53</sys_created_on>
+        <sys_id>cebd836d87923c50ede4ca68cebb35b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>status_code</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99_status_code_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-31 02:42:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ndaresponse</element>
+        <help/>
+        <hint/>
+        <label>ndaresponse</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-31 02:42:53</sys_created_on>
+        <sys_id>cebd836d87923c50ede4ca68cebb35b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ndaresponse</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_7f2035ad1b96f8d0d2f12025604bcb99_ndaresponse_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-31 02:42:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=07d869a11b96f8d0d2f12025604bcb76^sys_idNOT IN12c925651b96f8d0d2f12025604bcbf1,d2c925651b96f8d0d2f12025604bcbe7"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=043ee52d-426e-43d8-9f54-0da9c7c69f7c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ad_group_names</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>AD group names</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</model>
+        <model_id>07d869a11b96f8d0d2f12025604bcb76</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:16</sys_created_on>
+        <sys_id>12c925651b96f8d0d2f12025604bcbf1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=12c925651b96f8d0d2f12025604bcbf1"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d96afd19-d447-43a2-9a25-1c79ffa22fbd</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>user_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>User ID</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</model>
+        <model_id>07d869a11b96f8d0d2f12025604bcb76</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:16</sys_created_on>
+        <sys_id>d2c925651b96f8d0d2f12025604bcbe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d2c925651b96f8d0d2f12025604bcbe7"/>
+    <sys_hub_action_output action="delete_multiple" query="model=07d869a11b96f8d0d2f12025604bcb76^sys_idNOT IN249b61e7db2145107658a57305961994,689b61e7db2145107658a5730596198d,8081b1611bd6f8d0d2f12025604bcb90,da97792d1bd6f8d0d2f12025604bcb15"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=7b42a79d-12cf-462b-b61b-1811f142e2f6,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</model>
+        <model_id>07d869a11b96f8d0d2f12025604bcb76</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:58</sys_created_on>
+        <sys_id>249b61e7db2145107658a57305961994</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=249b61e7db2145107658a57305961994"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=249b61e7db2145107658a57305961994"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=84ecb1ce-d76d-47d8-a47f-9b92a173bddb</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</model>
+        <model_id>07d869a11b96f8d0d2f12025604bcb76</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:58</sys_created_on>
+        <sys_id>689b61e7db2145107658a5730596198d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=689b61e7db2145107658a5730596198d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=689b61e7db2145107658a5730596198d"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=2643e10e-9463-4256-af3c-4189fb1cfc07</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Status</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</model>
+        <model_id>07d869a11b96f8d0d2f12025604bcb76</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:58</sys_created_on>
+        <sys_id>8081b1611bd6f8d0d2f12025604bcb90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:59:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8081b1611bd6f8d0d2f12025604bcb90"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8081b1611bd6f8d0d2f12025604bcb90"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=ab58edeb-f555-410a-b7e0-54830a6a1196</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ndaresponse</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>ndaresponse</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</model>
+        <model_id>07d869a11b96f8d0d2f12025604bcb76</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:26:37</sys_created_on>
+        <sys_id>da97792d1bd6f8d0d2f12025604bcb15</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:26:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=da97792d1bd6f8d0d2f12025604bcb15"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=da97792d1bd6f8d0d2f12025604bcb15"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=07d869a11b96f8d0d2f12025604bcb76"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=07d869a11b96f8d0d2f12025604bcb76^sys_idNOT INbc9b61e7db2145107658a573059619a3"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</action_type_id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:59</sys_created_on>
+        <sys_id>bc9b61e7db2145107658a573059619a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:59</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=bc9b61e7db2145107658a573059619a3"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ad_group_names</element>
+        <help/>
+        <hint/>
+        <label>AD group names</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:16</sys_created_on>
+        <sys_id>26c925651b96f8d0d2f12025604bcbf5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AD group names</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76_ad_group_names_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>user_id</element>
+        <help/>
+        <hint/>
+        <label>User ID</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:26:16</sys_created_on>
+        <sys_id>d2c925651b96f8d0d2f12025604bcbef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User ID</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76_user_id_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:26:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_07d869a11b96f8d0d2f12025604bcb76"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ndaresponse</element>
+        <help/>
+        <hint/>
+        <label>ndaresponse</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:26:37</sys_created_on>
+        <sys_id>1697792d1bd6f8d0d2f12025604bcb1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ndaresponse</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76_ndaresponse_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:26:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status</element>
+        <help/>
+        <hint/>
+        <label>Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 19:59:58</sys_created_on>
+        <sys_id>4481b1611bd6f8d0d2f12025604bcb95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Status</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76_status_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 19:59:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:58</sys_created_on>
+        <sys_id>6c9b61e7db2145107658a57305961992</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Action Status</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76___action_status___en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:05:58</sys_created_on>
+        <sys_id>b49b61e7db2145107658a5730596199d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:05:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_07d869a11b96f8d0d2f12025604bcb76"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=07d869a11b96f8d0d2f12025604bcb76^sys_idNOT IN0f81f5a11bd6f8d0d2f12025604bcb9c"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</action_id>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"0f81f5a11bd6f8d0d2f12025604bcb9c","name":"plan","plan_signature":null}}</plan>
+        <snapshot>5d2bc4b433ce9a1016f7a5373e5c7b26</snapshot>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0f81f5a11bd6f8d0d2f12025604bcb9c</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:34</sys_updated_on>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>-1</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>add_user_to_ad_groups</internal_name>
+        <label_cache>[{"name":"{{action.req_item}}","label":"action➛Req Item","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.ritm_number}}","label":"action➛RITM Number","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.json_data}}","label":"action➛JSON Data","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.software_item_guid}}","label":"action➛Software Item Guid","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.environment}}","label":"action➛Environment","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.entityguid}}","label":"action➛entityGuid","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.formatid}}","label":"action➛formatId","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.user_id}}","label":"action➛User ID","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.ad_group_names}}","label":"action➛AD group names","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[1726f66c-5bb5-4056-8d79-cbe943400306].entrecord}}","label":"step➛Script step➛entrecord","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[1726f66c-5bb5-4056-8d79-cbe943400306].businessapprovername}}","label":"step➛Script step➛businessapprovername","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[599e6f4f-56e3-453e-adbe-63ca12c7bb59].response_body}}","label":"step➛SOAP step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].has_entitlement}}","label":"step➛NDA SOA Response Processing➛Has Entitlement","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].model_id}}","label":"step➛NDA SOA Response Processing➛Model Id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].idm_coordinator}}","label":"step➛NDA SOA Response Processing➛Idm Coordinator","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].business_approval}}","label":"step➛NDA SOA Response Processing➛Business Approval","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].software_firewall}}","label":"step➛NDA SOA Response Processing➛Software Firewall","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].requires_id}}","label":"step➛NDA SOA Response Processing➛Requires Id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].requires_license_approval}}","label":"step➛NDA SOA Response Processing➛Requires License Approval","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].non_firewall_group_name}}","label":"step➛NDA SOA Response Processing➛Non Firewall Group Name","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].ad_security_name}}","label":"step➛NDA SOA Response Processing➛AD Security Name","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].requires_installation}}","label":"step➛NDA SOA Response Processing➛Requires Installation","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].installation_technique}}","label":"step➛NDA SOA Response Processing➛Installation Technique","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].error}}","label":"step➛NDA SOA Response Processing➛Error","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].ndastatusmessage}}","label":"step➛NDA SOA Response Processing➛ndaStatusMessage","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[95247dbe-1a18-4e1d-a947-226356f24e22].ndastatus}}","label":"step➛NDA SOA Response Processing➛ndaStatus","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a701de2c-b11f-47c7-bddd-627018fc4076].environment}}","label":"Replacing env when it is N/Astep➛➛environment","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[33feed84-dfd0-4fff-8938-afcd979c1a30].response_body}}","label":"step➛NDA SOA: GetApplicationIdCoordinator-environment➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].error}}","label":"step➛NDA SOA Response Processing➛Error","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].status}}","label":"step➛NDA SOA Response Processing➛status","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].ndasoa_outresponse}}","label":"step➛NDA SOA Response Processing➛ndasoa_outresponse","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorusers}}","label":"step➛NDA SOA Response Processing➛coordinatorUsers","type":"step","ref":"sys_user","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorgroups}}","label":"step➛NDA SOA Response Processing➛coordinatorGroups","type":"step","ref":"sys_user_group","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorusersname}}","label":"step➛NDA SOA Response Processing➛coordinatorUsersName","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].coordinatorgroupsname}}","label":"step➛NDA SOA Response Processing➛coordinatorGroupsName","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a1255590-85cf-4d07-93a5-fab28642a0d6].ndastatusmessage}}","label":"step➛NDA SOA Response Processing➛ndaStatusMessage","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[cbea3180-1f8d-4c86-bc2e-7b90a3e89018].environment}}","label":"step➛Replacing env when it is N/A➛environment","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[1974a78c-91e0-45c6-b3db-47af49905ba0].variable}}","label":"step➛XML Parser step➛variable","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[8d4ffd0b-4608-4cdc-9003-eb938d728360].response_body}}","label":"step➛SOAP step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].status_code}}","label":"step➛XML Response parsing➛status Code","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].statuscode}}","label":"step➛XML Response parsing➛statusCode","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].variable}}","label":"step➛XML Response parsing➛variable","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].useraddedgroups}}","label":"step➛XML Response parsing➛useraddedgroups","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].userexistsgroup}}","label":"step➛XML Response parsing➛userexistsgroup","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].groupnotexists}}","label":"step➛XML Response parsing➛groupnotexists","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].usernotexists}}","label":"step➛XML Response parsing➛usernotexists","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].erroroccured}}","label":"step➛XML Response parsing➛erroroccured","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96]._}}","label":"step➛XML Response parsing➛userAddedGroups","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].ndaresponse}}","label":"step➛XML Response parsing➛ndaresponse","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Add User to AD Groups</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <parent_action display_value="Add User to AD Groups">07d869a11b96f8d0d2f12025604bcb76</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0281bd611bd6f8d0d2f12025604bcb23</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:25:29</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=0281bd611bd6f8d0d2f12025604bcb23"/>
+    <sys_variable_value action="delete_multiple" query="document_key=0281bd611bd6f8d0d2f12025604bcb23"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>0281bd611bd6f8d0d2f12025604bcb23</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>139b25e7db2145107658a5730596194f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:21:12</sys_updated_on>
+        <value>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"integer\",\"default_value\":\"\",\"action_error_output\":\"true\",\"label\":\"Code\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"string\",\"default_value\":null,\"action_error_output\":\"true\",\"label\":\"Message\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"object\",\"default_value\":\"\",\"label\":\"Action Status\",\"read_only_complex_object\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"8e3eb395-c990-4a7d-b8da-081a1acab7eb\"}"}}}</value>
+        <variable display_value="Action Status">579b25e7db2145107658a5730596192f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>0281bd611bd6f8d0d2f12025604bcb23</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>5f9b25e7db2145107658a5730596194e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">9b9b25e7db2145107658a57305961935</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=0281bd611bd6f8d0d2f12025604bcb23"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>erroroccured</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>a68171a11bd6f8d0d2f12025604bcb58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].erroroccured}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>groupnotexists</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>2e8171a11bd6f8d0d2f12025604bcb58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].groupnotexists}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ndaresponse</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:30:06</sys_created_on>
+        <sys_id>d568fd6d1bd6f8d0d2f12025604bcb3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:30:06</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].ndaresponse}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>a28171a11bd6f8d0d2f12025604bcb59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].status_code}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>useraddedgroups</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>6a8171a11bd6f8d0d2f12025604bcb58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].useraddedgroups}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>userexistsgroup</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>668171a11bd6f8d0d2f12025604bcb59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].userexistsgroup}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>usernotexists</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>ee8171a11bd6f8d0d2f12025604bcb58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value>{{step[a43f18bd-9788-4da7-8cbc-c3af35fe1f96].usernotexists}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>db9b25e7db2145107658a5730596194e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>0281bd611bd6f8d0d2f12025604bcb23</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>1b9b25e7db2145107658a5730596194e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <table>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=0281bd611bd6f8d0d2f12025604bcb23^sys_idNOT IN5681bd611bd6f8d0d2f12025604bcbad,de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</action>
+        <cid>8d4ffd0b-4608-4cdc-9003-eb938d728360</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>SOAP step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="">6e61d40e73031300e6561afe2ff6a704</step_type>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>5681bd611bd6f8d0d2f12025604bcbad</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2024-08-08 13:07:29</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=5681bd611bd6f8d0d2f12025604bcbad"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2024-02-16 04:45:25</sys_created_on>
+        <sys_id>12071d8b1bd44a50953c8487dc4bcbc1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-02-16 04:45:25</sys_updated_on>
+        <value>dd1008f3874c8210877edac83cbb35d6</value>
+        <variable display_value="">97108af987c03300a8cc7d5e27cb0b21</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>110</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>1281fd611bd6f8d0d2f12025604bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[]}</value>
+        <variable display_value="">72171c8e73031300e6561afe2ff6a7c2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>70</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>1e81fd611bd6f8d0d2f12025604bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>http://nda.acml.com/AddUserToGroup</value>
+        <variable display_value="">2d13d84e73031300e6561afe2ff6a736</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>539b25e7db2145107658a57305961919</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <value/>
+        <variable display_value="">dc585787c7122010820469467ec260ce</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>5681fd611bd6f8d0d2f12025604bcb17</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <value>f217fdc01b82e454918942a6bc4bcb1f</value>
+        <variable display_value="">2d922f1a738b1300803594596bf6a727</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>5a81fd611bd6f8d0d2f12025604bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>777c27c41bac94903d09a82fbd4bcb34</value>
+        <variable display_value="">e5b29c0e73031300e6561afe2ff6a713</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>60</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>5a81fd611bd6f8d0d2f12025604bcb30</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>c85da3081bac94903d09a82fbd4bcbad</value>
+        <variable display_value="">4ae2dc0e73031300e6561afe2ff6a7ae</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2024-02-16 04:45:25</sys_created_on>
+        <sys_id>5e071d8b1bd44a50953c8487dc4bcbc0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-02-16 04:45:25</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">38efb5f987c03300a8cc7d5e27cb0bee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>30</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>9281fd611bd6f8d0d2f12025604bcb17</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>ahanga</sys_updated_by>
+        <sys_updated_on>2024-08-08 13:07:29</sys_updated_on>
+        <value>http://nda-qa.acml.com/soa_request_broker/exaccess.asmx?SOA</value>
+        <variable display_value="">9a521c0e73031300e6561afe2ff6a709</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>9681fd611bd6f8d0d2f12025604bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>9df941930a00067818fcb3834b216f8f</value>
+        <variable display_value="">1bd3635a738b1300803594596bf6a7e9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>9681fd611bd6f8d0d2f12025604bcb30</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>define_connection_inline</value>
+        <variable display_value="">0081d40e73031300e6561afe2ff6a70f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>15</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>d281fd611bd6f8d0d2f12025604bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">75326b1a738b1300803594596bf6a7e2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>5681bd611bd6f8d0d2f12025604bcbad</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>de81fd611bd6f8d0d2f12025604bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <value>b8c50128db10505083e73e0439961902</value>
+        <variable display_value="">b51e13d6738b1300803594596bf6a70f</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_5681bd611bd6f8d0d2f12025604bcbad^id=5681bd611bd6f8d0d2f12025604bcbad"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=5681bd611bd6f8d0d2f12025604bcbad"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=5681bd611bd6f8d0d2f12025604bcbad"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=5681bd611bd6f8d0d2f12025604bcbad^sys_idNOT INde81bd611bd6f8d0d2f12025604bcbb2"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,isLocal=true,is_legacy_password2=true,uiType=password2,uiTypeLabel=Password (2 Way Encrypted),uiUniqueId=c9da84a1-cc69-462a-adbf-d0c25018b4a0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sn_auth_token</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">password2</internal_type>
+        <label>Credential Value</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="SOAP step">5681bd611bd6f8d0d2f12025604bcbad</model>
+        <model_id>5681bd611bd6f8d0d2f12025604bcbad</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_5681bd611bd6f8d0d2f12025604bcbad</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>de81bd611bd6f8d0d2f12025604bcbb2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-02-16 04:45:25</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5681bd611bd6f8d0d2f12025604bcbad"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sn_auth_token</element>
+        <help/>
+        <hint/>
+        <label>Credential Value</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_5681bd611bd6f8d0d2f12025604bcbad</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-31 02:42:59</sys_created_on>
+        <sys_id>a7bd076d87923c50ede4ca68cebb35f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Credential Value</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_5681bd611bd6f8d0d2f12025604bcbad_sn_auth_token_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-31 02:42:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</action>
+        <cid>a43f18bd-9788-4da7-8cbc-c3af35fe1f96</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>XML Response parsing</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>de81fd611bd6f8d0d2f12025604bcb33</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:33</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>de81fd611bd6f8d0d2f12025604bcb33</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>1e8131a11bd6f8d0d2f12025604bcb5b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:33</sys_updated_on>
+        <value>(function execute(inputs, outputs) {
+    // ... code ...
+
+    var response = GlideStringUtil.unescapeHTML(inputs.response_body);
+
+    var xmlDoc = new XMLDocument2();
+    xmlDoc.parseXML(response);
+    var status = xmlDoc.getNode('//nda-response');
+    var statusCode = status.getAttribute('status');
+    var statusNode = xmlDoc.getNode('//nda-response');
+
+    var ndaStatus = statusNode.getAttribute('status');
+    var ndaresponse = 'Add user to group';
+    var useraddedgroups;
+    var userexistsgroup;
+    var groupnotexists;
+    var usernotexists;
+    var erroroccured;
+    var msg;
+
+    if (ndaStatus === "OK") {
+        var rowNode = xmlDoc.getNode('//ADResponse');
+
+        useraddedgroups = rowNode.getAttribute('UserAddedGroups');
+        userexistsgroup = rowNode.getAttribute('UserExistsGroup');
+        groupnotexists = rowNode.getAttribute('GroupNotExists');
+        usernotexists = rowNode.getAttribute('UserNotExists');
+        erroroccured = rowNode.getAttribute('ErrorOccured');
+    } else {
+        var rowNode = xmlDoc.getNode('//message');
+        msg = rowNode.getTextContent();
+    }
+    outputs.status_code = statusCode;
+    var ndaresponse = '';
+    if (useraddedgroups != '')
+        ndaresponse = ' User has been added to group(s) - ' + useraddedgroups;
+    if (userexistsgroup != '')
+        ndaresponse += '\n User is already member of group(s) - ' + userexistsgroup;
+    if (groupnotexists != '')
+        ndaresponse += '\n Group does not exists in Active Directory/NDA - ' + groupnotexists;
+    if (usernotexists != '')
+        ndaresponse += '\n User does not exists in Active Directory/NDA ';
+
+    if (erroroccured != '')
+        outputs.ndaresponse = 'Error occured while adding user to group(s) - ' + erroroccured;
+    else
+        outputs.ndaresponse = ndaresponse;
+
+    outputs.message = msg;
+
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>de81fd611bd6f8d0d2f12025604bcb33</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>5a8131a11bd6f8d0d2f12025604bcb5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <value/>
+        <variable display_value="Select MID Server">2c226939b3101300176b051a16a8dc83</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>de81fd611bd6f8d0d2f12025604bcb33</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>968131a11bd6f8d0d2f12025604bcb5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <value/>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>response_body</field>
+        <id>de81fd611bd6f8d0d2f12025604bcb33</id>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>968131a11bd6f8d0d2f12025604bcb5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_de81fd611bd6f8d0d2f12025604bcb33</table>
+        <value>{{step[8d4ffd0b-4608-4cdc-9003-eb938d728360].response_body}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33^id=de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=de81fd611bd6f8d0d2f12025604bcb33^sys_idNOT INde81fd611bd6f8d0d2f12025604bcb36"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>response_body</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>response_body</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="XML Response parsing">de81fd611bd6f8d0d2f12025604bcb33</model>
+        <model_id>de81fd611bd6f8d0d2f12025604bcb33</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_de81fd611bd6f8d0d2f12025604bcb33</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>de81fd611bd6f8d0d2f12025604bcb36</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=de81fd611bd6f8d0d2f12025604bcb33^sys_idNOT IN69587d6d1bd6f8d0d2f12025604bcb36,d681fd611bd6f8d0d2f12025604bcbad"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=3209341f-73ef-4f0f-b0e2-30ef0200dbec</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ndaresponse</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>ndaresponse</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="XML Response parsing">de81fd611bd6f8d0d2f12025604bcb33</model>
+        <model_id>de81fd611bd6f8d0d2f12025604bcb33</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:29:50</sys_created_on>
+        <sys_id>69587d6d1bd6f8d0d2f12025604bcb36</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:29:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=f8153ac3-ed58-418b-b247-70b21f2d0b4d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status_code</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>status_code</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="XML Response parsing">de81fd611bd6f8d0d2f12025604bcb33</model>
+        <model_id>de81fd611bd6f8d0d2f12025604bcb33</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>d681fd611bd6f8d0d2f12025604bcbad</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-09-24 06:39:57</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=de81fd611bd6f8d0d2f12025604bcb33"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status_code</element>
+        <help/>
+        <hint/>
+        <label>status_code</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-31 02:42:59</sys_created_on>
+        <sys_id>b3bd476d87923c50ede4ca68cebb3506</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>status_code</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33_status_code_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-31 02:42:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ndaresponse</element>
+        <help/>
+        <hint/>
+        <label>ndaresponse</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-31 02:42:59</sys_created_on>
+        <sys_id>b3bd476d87923c50ede4ca68cebb3508</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ndaresponse</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_de81fd611bd6f8d0d2f12025604bcb33_ndaresponse_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-31 02:42:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=0281bd611bd6f8d0d2f12025604bcb23^sys_idNOT IN0281bd611bd6f8d0d2f12025604bcb24,d281bd611bd6f8d0d2f12025604bcb2a"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d96afd19-d447-43a2-9a25-1c79ffa22fbd</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>user_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>User ID</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</model>
+        <model_id>0281bd611bd6f8d0d2f12025604bcb23</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>0281bd611bd6f8d0d2f12025604bcb24</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0281bd611bd6f8d0d2f12025604bcb24"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=043ee52d-426e-43d8-9f54-0da9c7c69f7c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ad_group_names</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>AD group names</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</model>
+        <model_id>0281bd611bd6f8d0d2f12025604bcb23</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>d281bd611bd6f8d0d2f12025604bcb2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d281bd611bd6f8d0d2f12025604bcb2a"/>
+    <sys_hub_action_output action="delete_multiple" query="model=0281bd611bd6f8d0d2f12025604bcb23^sys_idNOT IN579b25e7db2145107658a5730596192f,9b9b25e7db2145107658a57305961935,aa587d6d1bd6f8d0d2f12025604bcbcd,d68131a11bd6f8d0d2f12025604bcb5f"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=84ecb1ce-d76d-47d8-a47f-9b92a173bddb</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</model>
+        <model_id>0281bd611bd6f8d0d2f12025604bcb23</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>579b25e7db2145107658a5730596192f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=579b25e7db2145107658a5730596192f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=579b25e7db2145107658a5730596192f"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=7b42a79d-12cf-462b-b61b-1811f142e2f6,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</model>
+        <model_id>0281bd611bd6f8d0d2f12025604bcb23</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>9b9b25e7db2145107658a57305961935</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2024-11-20 19:28:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9b9b25e7db2145107658a57305961935"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9b9b25e7db2145107658a57305961935"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=ab58edeb-f555-410a-b7e0-54830a6a1196</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ndaresponse</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>ndaresponse</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</model>
+        <model_id>0281bd611bd6f8d0d2f12025604bcb23</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:29:55</sys_created_on>
+        <sys_id>aa587d6d1bd6f8d0d2f12025604bcbcd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:29:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=aa587d6d1bd6f8d0d2f12025604bcbcd"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=aa587d6d1bd6f8d0d2f12025604bcbcd"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=2643e10e-9463-4256-af3c-4189fb1cfc07</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Status</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</model>
+        <model_id>0281bd611bd6f8d0d2f12025604bcb23</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>d68131a11bd6f8d0d2f12025604bcb5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d68131a11bd6f8d0d2f12025604bcb5f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d68131a11bd6f8d0d2f12025604bcb5f"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=0281bd611bd6f8d0d2f12025604bcb23"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=0281bd611bd6f8d0d2f12025604bcb23^sys_idNOT IN579b25e7db2145107658a57305961951"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Add User to AD Groups">0281bd611bd6f8d0d2f12025604bcb23</action_type_id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:10</sys_created_on>
+        <sys_id>579b25e7db2145107658a57305961951</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:10</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=579b25e7db2145107658a57305961951"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>user_id</element>
+        <help/>
+        <hint/>
+        <label>User ID</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>1e81bd611bd6f8d0d2f12025604bcb28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User ID</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23_user_id_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ad_group_names</element>
+        <help/>
+        <hint/>
+        <label>AD group names</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:07</sys_created_on>
+        <sys_id>5e81bd611bd6f8d0d2f12025604bcbaa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AD group names</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23_ad_group_names_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:07</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_0281bd611bd6f8d0d2f12025604bcb23"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status</element>
+        <help/>
+        <hint/>
+        <label>Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:00:08</sys_created_on>
+        <sys_id>a28131a11bd6f8d0d2f12025604bcb64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Status</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23_status_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:00:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>d39b25e7db2145107658a57305961934</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Action Status</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23___action_status___en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2022-02-14 14:06:09</sys_created_on>
+        <sys_id>d79b25e7db2145107658a5730596193e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2022-02-14 14:06:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ndaresponse</element>
+        <help/>
+        <hint/>
+        <label>ndaresponse</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>apadma</sys_created_by>
+        <sys_created_on>2021-08-30 20:29:55</sys_created_on>
+        <sys_id>ee587d6d1bd6f8d0d2f12025604bcbd1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ndaresponse</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23_ndaresponse_en</sys_update_name>
+        <sys_updated_by>apadma</sys_updated_by>
+        <sys_updated_on>2021-08-30 20:29:55</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_0281bd611bd6f8d0d2f12025604bcb23"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>07d869a11b96f8d0d2f12025604bcb76</sys_id>
+        <latest_snapshot>0281bd611bd6f8d0d2f12025604bcb23</latest_snapshot>
+        <compiler_build>glide-xanadu-07-02-2024__patch3-10-23-2024_11-01-2024_2230.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>

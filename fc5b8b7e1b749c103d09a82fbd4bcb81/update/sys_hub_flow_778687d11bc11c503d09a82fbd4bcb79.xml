@@ -1,0 +1,2101 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>ab_console_wf</internal_name>
+        <label_cache>[{"name":"d84708d2-a298-420e-816d-16894bf5b69c.approval_state","label":"1➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"b4cdea22-f12d-424e-8066-12925886a0ea.Catalog Task","label":"1➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"38ab8981-3c00-4b71-a0e7-c83518b73d26.Catalog Task","label":"3➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"bb752d8f-8b15-4465-8432-65e7c5149bcc.record","label":"4➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"bb752d8f-8b15-4465-8432-65e7c5149bcc.table_name","label":"4➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"36bc294d-3ee0-4119-9c32-66c4af40c829.record","label":"5➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"36bc294d-3ee0-4119-9c32-66c4af40c829.table_name","label":"5➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name"}]</label_cache>
+        <master_snapshot>fc5f43911b051c503d09a82fbd4bcbcf</master_snapshot>
+        <master_snapshot_digest/>
+        <name>AB Console wf</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>1d5f83911b051c503d09a82fbd4bcb41</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 11:52:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>778687d11bc11c503d09a82fbd4bcb79</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AB Console wf</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_778687d11bc11c503d09a82fbd4bcb79</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-18 07:48:36</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>1</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_variable_value action="delete_multiple" query="document_key=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1d5f83911b051c503d09a82fbd4bcb41</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=778687d11bc11c503d09a82fbd4bcb79^sys_idNOT IN184618841b195c103d09a82fbd4bcb51,1c4618841b195c103d09a82fbd4bcb51,5c4698c01b195c103d09a82fbd4bcbfc,944618841b195c103d09a82fbd4bcb51,984618841b195c103d09a82fbd4bcb51,9c4618841b195c103d09a82fbd4bcb51"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>0</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <label>Request Approved</label>
+        <order>2</order>
+        <stage_id>db0a2f88-eacc-4c8e-bddb-6f6fc0ae398f</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:05:19</sys_created_on>
+        <sys_id>184618841b195c103d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:03</sys_updated_on>
+        <type>standard</type>
+        <value>request_approved</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <label>Waiting for Approval</label>
+        <order>3</order>
+        <stage_id>2936759f-c664-4777-ada5-141ac21aaa35</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:05:19</sys_created_on>
+        <sys_id>1c4618841b195c103d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:05:19</sys_updated_on>
+        <type>standard</type>
+        <value>waiting_for_approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <label>Request Cancelled</label>
+        <order>0</order>
+        <stage_id>17f339f9-2c5f-4239-989e-a86eb609c2e7</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:05:19</sys_created_on>
+        <sys_id>5c4698c01b195c103d09a82fbd4bcbfc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:05:19</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-03 00:00:00</duration>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <label>Delivery</label>
+        <order>5</order>
+        <stage_id>a45ab552-25b6-4752-871f-d0171cd105bd</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:05:19</sys_created_on>
+        <sys_id>944618841b195c103d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:05:19</sys_updated_on>
+        <type>standard</type>
+        <value>delivery</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <label>Completed</label>
+        <order>1</order>
+        <stage_id>905feaaf-aea0-4aa4-8195-9ca892d06c35</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:05:19</sys_created_on>
+        <sys_id>984618841b195c103d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:03</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>1,3</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <label>Fulfillment</label>
+        <order>4</order>
+        <stage_id>8670b530-3d40-4bda-bbaa-27471d844865</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:05:19</sys_created_on>
+        <sys_id>9c4618841b195c103d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:03</sys_updated_on>
+        <type>standard</type>
+        <value>fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=778687d11bc11c503d09a82fbd4bcb79^sys_idNOT INfb8687d11bc11c503d09a82fbd4bcb7a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>778687d11bc11c503d09a82fbd4bcb79</id>
+        <name>AB Console wf</name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 11:52:19</sys_created_on>
+        <sys_id>fb8687d11bc11c503d09a82fbd4bcb7a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 11:52:19</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=fb8687d11bc11c503d09a82fbd4bcb7a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=778687d11bc11c503d09a82fbd4bcb79^sys_idNOT IN025bcb9d1bc11c503d09a82fbd4bcb03,065b0b9d1bc11c503d09a82fbd4bcba8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</model>
+        <model_id>778687d11bc11c503d09a82fbd4bcb79</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>025bcb9d1bc11c503d09a82fbd4bcb03</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=025bcb9d1bc11c503d09a82fbd4bcb03"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</model>
+        <model_id>778687d11bc11c503d09a82fbd4bcb79</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>065b0b9d1bc11c503d09a82fbd4bcba8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=065b0b9d1bc11c503d09a82fbd4bcba8"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=778687d11bc11c503d09a82fbd4bcb79^sys_idNOT IN8a5bcb9d1bc11c503d09a82fbd4bcb0c"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>8a5bcb9d1bc11c503d09a82fbd4bcb0c</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=8a5bcb9d1bc11c503d09a82fbd4bcb0c"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=778687d11bc11c503d09a82fbd4bcb79^sys_idNOT IN1a5bcb9d1bc11c503d09a82fbd4bcb40,5e5bcb9d1bc11c503d09a82fbd4bcb71,925bcb9d1bc11c503d09a82fbd4bcb17,9e5bcb9d1bc11c503d09a82fbd4bcb48,d25bcb9d1bc11c503d09a82fbd4bcb45"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">d3f92c160b10030085c083eb37673a7f</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>1a5bcb9d1bc11c503d09a82fbd4bcb40</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:39:29</sys_updated_on>
+        <ui_id>81c4ca01-dbce-4347-99f9-b210d203e470</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=1a5bcb9d1bc11c503d09a82fbd4bcb40"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1a5bcb9d1bc11c503d09a82fbd4bcb40</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>1a5bcb9d1bc11c503d09a82fbd4bcb42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>stateIN3,4</value>
+        <variable display_value="Conditions">c7f92c160b10030085c083eb37673a49</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1a5bcb9d1bc11c503d09a82fbd4bcb40</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>565bcb9d1bc11c503d09a82fbd4bcb42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Record">c7f92c160b10030085c083eb37673a30</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1a5bcb9d1bc11c503d09a82fbd4bcb40</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>605f43911b051c503d09a82fbd4bcb4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">1ff92c160b10030085c083eb37673a81</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1a5bcb9d1bc11c503d09a82fbd4bcb40</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>ac5f43911b051c503d09a82fbd4bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>stateIN3,4</value>
+        <variable display_value="Conditions">5ff92c160b10030085c083eb37673ac1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1a5bcb9d1bc11c503d09a82fbd4bcb40</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>da5bcb9d1bc11c503d09a82fbd4bcb42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">36f9a8160b10030085c083eb37673af3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>1a5bcb9d1bc11c503d09a82fbd4bcb40</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>e85f43911b051c503d09a82fbd4bcb4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Record">dff92c160b10030085c083eb37673a8f</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f^id=1a5bcb9d1bc11c503d09a82fbd4bcb40"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1a5bcb9d1bc11c503d09a82fbd4bcb40"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1a5bcb9d1bc11c503d09a82fbd4bcb40"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>5e5bcb9d1bc11c503d09a82fbd4bcb71</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:39:29</sys_updated_on>
+        <ui_id>36bc294d-3ee0-4119-9c32-66c4af40c829</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=5e5bcb9d1bc11c503d09a82fbd4bcb71"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5e5bcb9d1bc11c503d09a82fbd4bcb71</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>5e5bcb9d1bc11c503d09a82fbd4bcb73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="Table">1fd27c8cc3c632002841b63b12d3aeb9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5e5bcb9d1bc11c503d09a82fbd4bcb71</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>6c5f43911b051c503d09a82fbd4bcb6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5e5bcb9d1bc11c503d09a82fbd4bcb71</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>9a5bcb9d1bc11c503d09a82fbd4bcb73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <value>state=3^stage=complete</value>
+        <variable display_value="Fields">e7d270ccc3c632002841b63b12d3ae8b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>5e5bcb9d1bc11c503d09a82fbd4bcb71</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>a85f43911b051c503d09a82fbd4bcb6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>state=3^stage=complete</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=5e5bcb9d1bc11c503d09a82fbd4bcb71"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>5e5bcb9d1bc11c503d09a82fbd4bcb71</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>565bcb9d1bc11c503d09a82fbd4bcb73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_baf174c8c3c232002841b63b12d3aee4</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>5e5bcb9d1bc11c503d09a82fbd4bcb71</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>645f43911b051c503d09a82fbd4bcb6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>5e5bcb9d1bc11c503d09a82fbd4bcb71</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>925bcb9d1bc11c503d09a82fbd4bcb73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_baf174c8c3c232002841b63b12d3aee4</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>5e5bcb9d1bc11c503d09a82fbd4bcb71</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>a05f43911b051c503d09a82fbd4bcb6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>5e5bcb9d1bc11c503d09a82fbd4bcb71</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>1a5bcb9d1bc11c503d09a82fbd4bcb73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_baf174c8c3c232002841b63b12d3aee4</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>5e5bcb9d1bc11c503d09a82fbd4bcb71</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>285f43911b051c503d09a82fbd4bcb6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5e5bcb9d1bc11c503d09a82fbd4bcb71"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5e5bcb9d1bc11c503d09a82fbd4bcb71"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Application Id Creation task</comment>
+        <display_text/>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>925bcb9d1bc11c503d09a82fbd4bcb17</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:39:29</sys_updated_on>
+        <ui_id>b4cdea22-f12d-424e-8066-12925886a0ea</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=925bcb9d1bc11c503d09a82fbd4bcb17"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>925bcb9d1bc11c503d09a82fbd4bcb17</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>1e5bcb9d1bc11c503d09a82fbd4bcb3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>Application Id Creation task</value>
+        <variable display_value="Short Description">7b19401473081300612c273ffff6a72c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>925bcb9d1bc11c503d09a82fbd4bcb17</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>a45f43911b051c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>assignment_group={"display":"Erequest Technical Support","value":"f4006121db998850ae5a24684b96196b"}</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>925bcb9d1bc11c503d09a82fbd4bcb17</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>de5bcb9d1bc11c503d09a82fbd4bcb3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>assignment_group={"display":"Erequest Technical Support","value":"f4006121db998850ae5a24684b96196b"}</value>
+        <variable display_value="Fields">4c29401473081300612c273ffff6a738</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>925bcb9d1bc11c503d09a82fbd4bcb17</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>e05f43911b051c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>Application Id Creation task</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=925bcb9d1bc11c503d09a82fbd4bcb17"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>925bcb9d1bc11c503d09a82fbd4bcb17</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>605f43911b051c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>925bcb9d1bc11c503d09a82fbd4bcb17</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>9a5bcb9d1bc11c503d09a82fbd4bcb3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>925bcb9d1bc11c503d09a82fbd4bcb17</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>ac5f43911b051c503d09a82fbd4bcb49</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>925bcb9d1bc11c503d09a82fbd4bcb17</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>925bcb9d1bc11c503d09a82fbd4bcb19</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>925bcb9d1bc11c503d09a82fbd4bcb17</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>e85f43911b051c503d09a82fbd4bcb49</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>925bcb9d1bc11c503d09a82fbd4bcb17</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>de5bcb9d1bc11c503d09a82fbd4bcb18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=925bcb9d1bc11c503d09a82fbd4bcb17"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=925bcb9d1bc11c503d09a82fbd4bcb17"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">d3f92c160b10030085c083eb37673a7f</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>9e5bcb9d1bc11c503d09a82fbd4bcb48</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:39:29</sys_updated_on>
+        <ui_id>681ae8a5-88fb-4fc4-8f09-6ca3a47f3cf2</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=9e5bcb9d1bc11c503d09a82fbd4bcb48"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>9e5bcb9d1bc11c503d09a82fbd4bcb48</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>9a5bcb9d1bc11c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">36f9a8160b10030085c083eb37673af3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>9e5bcb9d1bc11c503d09a82fbd4bcb48</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>a45f43911b051c503d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>stateIN3,4</value>
+        <variable display_value="Conditions">5ff92c160b10030085c083eb37673ac1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>9e5bcb9d1bc11c503d09a82fbd4bcb48</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>d65bcb9d1bc11c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <value>stateIN3,4</value>
+        <variable display_value="Conditions">c7f92c160b10030085c083eb37673a49</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>9e5bcb9d1bc11c503d09a82fbd4bcb48</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>e45f43911b051c503d09a82fbd4bcb6a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">1ff92c160b10030085c083eb37673a81</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=9e5bcb9d1bc11c503d09a82fbd4bcb48"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>9e5bcb9d1bc11c503d09a82fbd4bcb48</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>de5bcb9d1bc11c503d09a82fbd4bcb49</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_8bb9a8160b10030085c083eb37673aec</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>9e5bcb9d1bc11c503d09a82fbd4bcb48</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>ac5f43911b051c503d09a82fbd4bcb50</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>9e5bcb9d1bc11c503d09a82fbd4bcb48</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>565bcb9d1bc11c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_8bb9a8160b10030085c083eb37673aec</table>
+        <value>{{38ab8981-3c00-4b71-a0e7-c83518b73d26.Catalog Task}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>9e5bcb9d1bc11c503d09a82fbd4bcb48</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>245f43911b051c503d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f</table>
+        <value>{{38ab8981-3c00-4b71-a0e7-c83518b73d26.Catalog Task}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>9e5bcb9d1bc11c503d09a82fbd4bcb48</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:15</sys_created_on>
+        <sys_id>925bcb9d1bc11c503d09a82fbd4bcb4a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_8bb9a8160b10030085c083eb37673aec</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>9e5bcb9d1bc11c503d09a82fbd4bcb48</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>605f43911b051c503d09a82fbd4bcb51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9e5bcb9d1bc11c503d09a82fbd4bcb48"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9e5bcb9d1bc11c503d09a82fbd4bcb48"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>d25bcb9d1bc11c503d09a82fbd4bcb45</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:39:29</sys_updated_on>
+        <ui_id>38ab8981-3c00-4b71-a0e7-c83518b73d26</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=d25bcb9d1bc11c503d09a82fbd4bcb45"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d25bcb9d1bc11c503d09a82fbd4bcb45</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>165bcb9d1bc11c503d09a82fbd4bcb47</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>Software Installation task</value>
+        <variable display_value="Short Description">7b19401473081300612c273ffff6a72c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d25bcb9d1bc11c503d09a82fbd4bcb45</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>a85f43911b051c503d09a82fbd4bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>assignment_group={"display":"EUT Offshore","value":"0568eb1d0a0a3c5000ea0e6443f44b04"}</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d25bcb9d1bc11c503d09a82fbd4bcb45</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>d65bcb9d1bc11c503d09a82fbd4bcb47</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <value>assignment_group={"display":"EUT Offshore","value":"0568eb1d0a0a3c5000ea0e6443f44b04"}</value>
+        <variable display_value="Fields">4c29401473081300612c273ffff6a738</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>d25bcb9d1bc11c503d09a82fbd4bcb45</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>e45f43911b051c503d09a82fbd4bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <value>Software Installation task</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=d25bcb9d1bc11c503d09a82fbd4bcb45"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>d25bcb9d1bc11c503d09a82fbd4bcb45</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>645f43911b051c503d09a82fbd4bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>d25bcb9d1bc11c503d09a82fbd4bcb45</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>925bcb9d1bc11c503d09a82fbd4bcb47</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>d25bcb9d1bc11c503d09a82fbd4bcb45</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>a05f43911b051c503d09a82fbd4bcb4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>d25bcb9d1bc11c503d09a82fbd4bcb45</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>de5bcb9d1bc11c503d09a82fbd4bcb46</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>d25bcb9d1bc11c503d09a82fbd4bcb45</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:36</sys_created_on>
+        <sys_id>ec5f43911b051c503d09a82fbd4bcb4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:36</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>d25bcb9d1bc11c503d09a82fbd4bcb45</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>1e5bcb9d1bc11c503d09a82fbd4bcb46</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f597c41073081300612c273ffff6a767</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d25bcb9d1bc11c503d09a82fbd4bcb45"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d25bcb9d1bc11c503d09a82fbd4bcb45"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>425bcb9d1bc11c503d09a82fbd4bcb02</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79_request_item_en</sys_update_name>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:13:14</sys_created_on>
+        <sys_id>4a5bcb9d1bc11c503d09a82fbd4bcb0a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79_table_name_en</sys_update_name>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:13:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_778687d11bc11c503d09a82fbd4bcb79"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>ab_console_wf</internal_name>
+        <label_cache>[{"name":"36bc294d-3ee0-4119-9c32-66c4af40c829.table_name","label":"6➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"36bc294d-3ee0-4119-9c32-66c4af40c829.record","label":"6➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"bb752d8f-8b15-4465-8432-65e7c5149bcc.table_name","label":"4➛Table","reference_display":"Table","type":"table_name","base_type":"table_name"},{"name":"bb752d8f-8b15-4465-8432-65e7c5149bcc.record","label":"4➛Record","reference_display":"Record","type":"document_id","base_type":"document_id"},{"name":"38ab8981-3c00-4b71-a0e7-c83518b73d26.Catalog Task","label":"4➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"b4cdea22-f12d-424e-8066-12925886a0ea.Catalog Task","label":"2➛Catalog Task","reference":"sc_task","reference_display":"Catalog Task","type":"document_id","base_type":"document_id"},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference"},{"name":"d84708d2-a298-420e-816d-16894bf5b69c.approval_state","label":"1➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice"}]</label_cache>
+        <master>true</master>
+        <name>AB Console wf</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="AB Console wf">778687d11bc11c503d09a82fbd4bcb79</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fc5f43911b051c503d09a82fbd4bcbcf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <type>flow</type>
+        <version>1</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_variable_value action="delete_multiple" query="document_key=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=fc5f43911b051c503d09a82fbd4bcbcf^sys_idNOT IN07a698081b195c103d09a82fbd4bcbea,0ba698081b195c103d09a82fbd4bcbea,0fa698081b195c103d09a82fbd4bcbea,83a698081b195c103d09a82fbd4bcbea,87a698081b195c103d09a82fbd4bcbea,8ba698081b195c103d09a82fbd4bcbea"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-03 00:00:00</duration>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <label>Delivery</label>
+        <order>5</order>
+        <stage_id>a45ab552-25b6-4752-871f-d0171cd105bd</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:07:09</sys_created_on>
+        <sys_id>07a698081b195c103d09a82fbd4bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <type>standard</type>
+        <value>delivery</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <label>Completed</label>
+        <order>1</order>
+        <stage_id>905feaaf-aea0-4aa4-8195-9ca892d06c35</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:07:09</sys_created_on>
+        <sys_id>0ba698081b195c103d09a82fbd4bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>1,3</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <label>Fulfillment</label>
+        <order>4</order>
+        <stage_id>8670b530-3d40-4bda-bbaa-27471d844865</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:07:09</sys_created_on>
+        <sys_id>0fa698081b195c103d09a82fbd4bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <type>standard</type>
+        <value>fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <label>Request Cancelled</label>
+        <order>0</order>
+        <stage_id>17f339f9-2c5f-4239-989e-a86eb609c2e7</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:07:09</sys_created_on>
+        <sys_id>83a698081b195c103d09a82fbd4bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>0</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <label>Request Approved</label>
+        <order>2</order>
+        <stage_id>db0a2f88-eacc-4c8e-bddb-6f6fc0ae398f</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:07:09</sys_created_on>
+        <sys_id>87a698081b195c103d09a82fbd4bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <type>standard</type>
+        <value>request_approved</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position/>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes/>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <label>Waiting for Approval</label>
+        <order>3</order>
+        <stage_id>2936759f-c664-4777-ada5-141ac21aaa35</stage_id>
+        <states>{"pending":"Pending - has not started","inprogress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>gkergo</sys_created_by>
+        <sys_created_on>2020-06-04 12:07:09</sys_created_on>
+        <sys_id>8ba698081b195c103d09a82fbd4bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <type>standard</type>
+        <value>waiting_for_approval</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=fc5f43911b051c503d09a82fbd4bcbcf^sys_idNOT IN7c5f43911b051c503d09a82fbd4bcbd0"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>fc5f43911b051c503d09a82fbd4bcbcf</id>
+        <name>AB Console wf</name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:37</sys_created_on>
+        <sys_id>7c5f43911b051c503d09a82fbd4bcbd0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:37</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7c5f43911b051c503d09a82fbd4bcbd0"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=fc5f43911b051c503d09a82fbd4bcbcf^sys_idNOT IN4d5f43911b051c503d09a82fbd4bcbf7,bc5f43911b051c503d09a82fbd4bcbd1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</model>
+        <model_id>fc5f43911b051c503d09a82fbd4bcbcf</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>4d5f43911b051c503d09a82fbd4bcbf7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4d5f43911b051c503d09a82fbd4bcbf7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</model>
+        <model_id>fc5f43911b051c503d09a82fbd4bcbcf</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:37</sys_created_on>
+        <sys_id>bc5f43911b051c503d09a82fbd4bcbd1</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bc5f43911b051c503d09a82fbd4bcbd1"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=fc5f43911b051c503d09a82fbd4bcbcf^sys_idNOT IN495f83911b051c503d09a82fbd4bcb1b"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>495f83911b051c503d09a82fbd4bcb1b</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=495f83911b051c503d09a82fbd4bcb1b"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=fc5f43911b051c503d09a82fbd4bcbcf^sys_idNOT IN055f83911b051c503d09a82fbd4bcb09,495f83911b051c503d09a82fbd4bcb19,855f83911b051c503d09a82fbd4bcb0d,c55f83911b051c503d09a82fbd4bcb15,c95f83911b051c503d09a82fbd4bcb11"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment>Application Id Creation task</comment>
+        <display_text/>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>055f83911b051c503d09a82fbd4bcb09</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <ui_id>b4cdea22-f12d-424e-8066-12925886a0ea</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=055f83911b051c503d09a82fbd4bcb09"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>055f83911b051c503d09a82fbd4bcb09</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>095f83911b051c503d09a82fbd4bcb0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>assignment_group={"display":"Erequest Technical Support","value":"f4006121db998850ae5a24684b96196b"}</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>055f83911b051c503d09a82fbd4bcb09</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>455f83911b051c503d09a82fbd4bcb0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>Application Id Creation task</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=055f83911b051c503d09a82fbd4bcb09"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>055f83911b051c503d09a82fbd4bcb09</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>c15f83911b051c503d09a82fbd4bcb0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>055f83911b051c503d09a82fbd4bcb09</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>015f83911b051c503d09a82fbd4bcb0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>055f83911b051c503d09a82fbd4bcb09</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>4d5f83911b051c503d09a82fbd4bcb0a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=055f83911b051c503d09a82fbd4bcb09"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=055f83911b051c503d09a82fbd4bcb09"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>495f83911b051c503d09a82fbd4bcb19</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <ui_id>36bc294d-3ee0-4119-9c32-66c4af40c829</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=495f83911b051c503d09a82fbd4bcb19"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>495f83911b051c503d09a82fbd4bcb19</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>455f83911b051c503d09a82fbd4bcb1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>sc_req_item</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>495f83911b051c503d09a82fbd4bcb19</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>815f83911b051c503d09a82fbd4bcb1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>state=3^stage=complete</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=495f83911b051c503d09a82fbd4bcb19"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>495f83911b051c503d09a82fbd4bcb19</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>4d5f83911b051c503d09a82fbd4bcb1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>495f83911b051c503d09a82fbd4bcb19</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>895f83911b051c503d09a82fbd4bcb1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>495f83911b051c503d09a82fbd4bcb19</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>015f83911b051c503d09a82fbd4bcb1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=495f83911b051c503d09a82fbd4bcb19"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=495f83911b051c503d09a82fbd4bcb19"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">d3f92c160b10030085c083eb37673a7f</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>855f83911b051c503d09a82fbd4bcb0d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <ui_id>81c4ca01-dbce-4347-99f9-b210d203e470</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=855f83911b051c503d09a82fbd4bcb0d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>855f83911b051c503d09a82fbd4bcb0d</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>455f83911b051c503d09a82fbd4bcb0f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">1ff92c160b10030085c083eb37673a81</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>855f83911b051c503d09a82fbd4bcb0d</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>815f83911b051c503d09a82fbd4bcb0f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>stateIN3,4</value>
+        <variable display_value="Conditions">5ff92c160b10030085c083eb37673ac1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>855f83911b051c503d09a82fbd4bcb0d</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>cd5f83911b051c503d09a82fbd4bcb0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Record">dff92c160b10030085c083eb37673a8f</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f^id=855f83911b051c503d09a82fbd4bcb0d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=855f83911b051c503d09a82fbd4bcb0d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=855f83911b051c503d09a82fbd4bcb0d"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">d3f92c160b10030085c083eb37673a7f</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>c55f83911b051c503d09a82fbd4bcb15</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <ui_id>681ae8a5-88fb-4fc4-8f09-6ca3a47f3cf2</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c55f83911b051c503d09a82fbd4bcb15"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c55f83911b051c503d09a82fbd4bcb15</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>015f83911b051c503d09a82fbd4bcb17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>stateIN3,4</value>
+        <variable display_value="Conditions">5ff92c160b10030085c083eb37673ac1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c55f83911b051c503d09a82fbd4bcb15</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>c15f83911b051c503d09a82fbd4bcb17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="Table">1ff92c160b10030085c083eb37673a81</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c55f83911b051c503d09a82fbd4bcb15"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>c55f83911b051c503d09a82fbd4bcb15</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>095f83911b051c503d09a82fbd4bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>c55f83911b051c503d09a82fbd4bcb15</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>8d5f83911b051c503d09a82fbd4bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f</table>
+        <value>{{38ab8981-3c00-4b71-a0e7-c83518b73d26.Catalog Task}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>c55f83911b051c503d09a82fbd4bcb15</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>c95f83911b051c503d09a82fbd4bcb16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d3f92c160b10030085c083eb37673a7f</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c55f83911b051c503d09a82fbd4bcb15"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c55f83911b051c503d09a82fbd4bcb15"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="AB Console wf">fc5f43911b051c503d09a82fbd4bcbcf</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>c95f83911b051c503d09a82fbd4bcb11</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:09</sys_updated_on>
+        <ui_id>38ab8981-3c00-4b71-a0e7-c83518b73d26</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c95f83911b051c503d09a82fbd4bcb11"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c95f83911b051c503d09a82fbd4bcb11</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>0d5f83911b051c503d09a82fbd4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>Software Installation task</value>
+        <variable display_value="Short Description">3751fd0e73141300612c273ffff6a7a6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c95f83911b051c503d09a82fbd4bcb11</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>cd5f83911b051c503d09a82fbd4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <value>assignment_group={"display":"EUT Offshore","value":"0568eb1d0a0a3c5000ea0e6443f44b04"}</value>
+        <variable display_value="Fields">7751fd0e73141300612c273ffff6a7ac</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c95f83911b051c503d09a82fbd4bcb11"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_fields</field>
+        <id>c95f83911b051c503d09a82fbd4bcb11</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>895f83911b051c503d09a82fbd4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_requested_item</field>
+        <id>c95f83911b051c503d09a82fbd4bcb11</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>c55f83911b051c503d09a82fbd4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ah_short_description</field>
+        <id>c95f83911b051c503d09a82fbd4bcb11</id>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>055f83911b051c503d09a82fbd4bcb13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <table>var__m_sys_hub_action_input_af51fd0e73141300612c273ffff6a785</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c95f83911b051c503d09a82fbd4bcb11"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c95f83911b051c503d09a82fbd4bcb11"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>345f43911b051c503d09a82fbd4bcbda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf_table_name_en</sys_update_name>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:38</sys_created_on>
+        <sys_id>815f43911b051c503d09a82fbd4bcbfc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf_request_item_en</sys_update_name>
+        <sys_updated_by>dmitra</sys_updated_by>
+        <sys_updated_on>2020-05-27 12:30:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_fc5f43911b051c503d09a82fbd4bcbcf"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>778687d11bc11c503d09a82fbd4bcb79</sys_id>
+        <latest_snapshot>fc5f43911b051c503d09a82fbd4bcbcf</latest_snapshot>
+        <compiler_build/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=778687d11bc11c503d09a82fbd4bcb79^sys_idNOT IN555f83911b051c503d09a82fbd4bcb42"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"555f83911b051c503d09a82fbd4bcb42","name":"plan"}}</plan>
+        <plan_id>778687d11bc11c503d09a82fbd4bcb79</plan_id>
+        <snapshot>a41e18841b995c103d09a82fbd4bcb5a</snapshot>
+        <sys_created_by>dmitra</sys_created_by>
+        <sys_created_on>2020-05-27 12:30:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>555f83911b051c503d09a82fbd4bcb42</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>gkergo</sys_updated_by>
+        <sys_updated_on>2020-06-04 12:07:10</sys_updated_on>
+        <trigger display_value="">1d5f83911b051c503d09a82fbd4bcb41</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=778687d11bc11c503d09a82fbd4bcb79"/>
+</record_update>

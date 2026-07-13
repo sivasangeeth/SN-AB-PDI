@@ -1,0 +1,3467 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>41d0513d1b366850887feac2604bcb8d</copied_from>
+        <copied_from_name>Generic Flow with UMA_SFT_EUT</copied_from_name>
+        <description>1. User Manager Approval
+2. Service Fulfillment Task
+3. Dynamic Task EUT</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>audio_conferencing</internal_name>
+        <label_cache>[{"name":"23020fac-929c-48fc-b90b-e9fec6c0b434.sub_flow_output","label":"5➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d546464c-96df-45ff-8b09-4ae6d453ebeb.sub_flow_output","label":"3➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"aab6e732-e3ec-4ce8-9416-53bb0961424d.table_name","label":"13➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"aab6e732-e3ec-4ce8-9416-53bb0961424d.record","label":"13➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"default_search_field":"number"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"5ab0a15f-5e3d-4108-bfc8-51a3d8bb17f0.sub_flow_output","label":"1➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.cat_item.group","label":"Trigger➛Requested Item Record➛Item➛Fulfillment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_cat_item","column_name":"group"},{"name":"a407c889-cd02-47b8-b63c-c9df88f9d3dc.sub_flow_output","label":"3➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"d9903773-7632-4010-a390-5cb946d45f4e.record","label":"18➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d9903773-7632-4010-a390-5cb946d45f4e.table_name","label":"18➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.group_name","label":"7➛Group Name","reference_display":"Group Name","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"b175711f-4104-4b1e-bd90-61ef3508d053"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.group_sysid","label":"7➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"72a00a97-ee4b-4bba-aad6-263f90fc9a65"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.group_email","label":"7➛Group Email","reference_display":"Group Email","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"fc37b0dd-c28e-49c2-81a4-32d43cfbf062"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_status","label":"7➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"c6bd08ad-9539-4fee-90d1-ca7063c44277"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.error","label":"7➛SN Error","reference_display":"SN Error","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"6530528e-2c86-4d95-9ccb-0b9a82d861be"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_error_message","label":"7➛NDA Error Message","reference_display":"NDA Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"df6f2c99-d98f-41f0-a193-c83c49ccd48c"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.support_local","label":"7➛Support Local","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"1de0a1fc-9c7c-4dfb-9e54-3ed4a59edb9d"}},{"name":"1cd4c188-696a-473c-a054-36a2e7d4f2fe.record","label":"16➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1cd4c188-696a-473c-a054-36a2e7d4f2fe.table_name","label":"16➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.requested_for.location.name","label":"Trigger➛Requested Item Record➛Requested For➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"Service Catalog_1.request_item.requested_for.u_floor","label":"Trigger➛Requested Item Record➛Requested For➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"334c09ea-01ae-4420-89d6-a9489057453f.sub_flow_output","label":"9➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>a2e8b3badb5830d02a513423e296192b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Audio Conferencing</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>50f877badb5830d02a513423e296197f</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2d723ff6db1830d02a513423e2961922</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audio Conferencing</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_hub_flow_2d723ff6db1830d02a513423e2961922</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-18 07:47:04</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>1</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=2d723ff6db1830d02a513423e2961922"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2d723ff6db1830d02a513423e2961922"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>50f877badb5830d02a513423e296197f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-28 12:04:42</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=2d723ff6db1830d02a513423e2961922"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2d723ff6db1830d02a513423e2961922^sys_idNOT IN5248f7f2db5830d02a513423e29619af,5a48f7f2db5830d02a513423e29619af,71723ff6db1830d02a513423e29619de,7d723ff6db1830d02a513423e29619dd,d248f7f2db5830d02a513423e29619af,da48f7f2db5830d02a513423e29619ae"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <label>Licensing Task</label>
+        <order>2</order>
+        <stage_id>e0c06ed4-b9f3-47b8-bebd-feb409857740</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:55:41</sys_created_on>
+        <sys_id>5248f7f2db5830d02a513423e29619af</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-28 12:03:02</sys_updated_on>
+        <type>standard</type>
+        <value>Licensing Task</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>6,8</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <label>Support Specialist</label>
+        <order>3</order>
+        <stage_id>cf3ddd52-a3ee-4bdd-8ec5-91f032f8cb9e</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:55:41</sys_created_on>
+        <sys_id>5a48f7f2db5830d02a513423e29619af</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:34</sys_updated_on>
+        <type>standard</type>
+        <value>Support Specialist</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>0</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <label>User Manager Approval</label>
+        <order>0</order>
+        <stage_id>0d0d4b65-7d98-4c17-81aa-95512ee716f7</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>71723ff6db1830d02a513423e29619de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <type>standard</type>
+        <value>User Manager Approval</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>2</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <label>Service Fulfillment</label>
+        <order>1</order>
+        <stage_id>9bad945a-649b-40d4-b227-4e289c290f85</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>7d723ff6db1830d02a513423e29619dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>12,15,17,19,21</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <label>Request Cancelled</label>
+        <order>4</order>
+        <stage_id>c17393cb-584a-49b3-bf26-c36b20c5ce7f</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:55:41</sys_created_on>
+        <sys_id>d248f7f2db5830d02a513423e29619af</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:34</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>10</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <label>Completed</label>
+        <order>5</order>
+        <stage_id>f741320d-1e56-48d2-aa25-ff2c08f3580f</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:55:41</sys_created_on>
+        <sys_id>da48f7f2db5830d02a513423e29619ae</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:34</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2d723ff6db1830d02a513423e2961922^sys_idNOT IN25723ff6db1830d02a513423e2961924"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2d723ff6db1830d02a513423e2961922</id>
+        <name>Audio Conferencing</name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:13</sys_created_on>
+        <sys_id>25723ff6db1830d02a513423e2961924</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:13</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=25723ff6db1830d02a513423e2961924"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2d723ff6db1830d02a513423e2961922^sys_idNOT IN69723ff6db1830d02a513423e296192b,a5723ff6db1830d02a513423e2961931"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</model>
+        <model_id>2d723ff6db1830d02a513423e2961922</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:13</sys_created_on>
+        <sys_id>69723ff6db1830d02a513423e296192b</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:22</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=69723ff6db1830d02a513423e296192b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</model>
+        <model_id>2d723ff6db1830d02a513423e2961922</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>a5723ff6db1830d02a513423e2961931</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:22</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a5723ff6db1830d02a513423e2961931"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2d723ff6db1830d02a513423e2961922"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2d723ff6db1830d02a513423e2961922"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=2d723ff6db1830d02a513423e2961922^sys_idNOT IN35723ff6db1830d02a513423e2961985"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>35723ff6db1830d02a513423e2961985</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:22</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=35723ff6db1830d02a513423e2961985"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=2d723ff6db1830d02a513423e2961922^sys_idNOT IN3d723ff6db1830d02a513423e2961982"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Get Support SpecialistByLocation">31dffb72db81585083e73e0439961912</action_type>
+        <action_type_parent display_value="Get Support SpecialistByLocation">14e3c10adb49145083e73e0439961946</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>3d723ff6db1830d02a513423e2961982</sys_id>
+        <sys_mod_count>26</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2021-06-09 12:06:10</sys_updated_on>
+        <ui_id>7406c8db-c4c9-4515-9790-bfae6f9cd478</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3d723ff6db1830d02a513423e2961982"/>
+    <sys_element_mapping action="delete_multiple" query="id=3d723ff6db1830d02a513423e2961982"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location</field>
+        <id>3d723ff6db1830d02a513423e2961982</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>3d723ff6db1830d02a513423e2961984</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{Service Catalog_1.request_item.requested_for.location.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location_floor</field>
+        <id>3d723ff6db1830d02a513423e2961982</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>fd723ff6db1830d02a513423e2961984</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{Service Catalog_1.request_item.requested_for.u_floor}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3d723ff6db1830d02a513423e2961982"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3d723ff6db1830d02a513423e2961982"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=2d723ff6db1830d02a513423e2961922^sys_idNOT IN0ab8377adb5830d02a513423e296197f,25723ff6db1830d02a513423e2961952,25723ff6db1830d02a513423e2961957,2d723ff6db1830d02a513423e2961954,2d723ff6db1830d02a513423e2961959,42b8377adb5830d02a513423e296197d,4eb8377adb5830d02a513423e2961986,86b8377adb5830d02a513423e2961984,8ab8377adb5830d02a513423e296197a,a1723ff6db1830d02a513423e296194c,b5b8377adb5830d02a513423e2961942,ceb8377adb5830d02a513423e2961981,e1723ff6db1830d02a513423e296194f,f1b8377adb5830d02a513423e296193a,f1b8377adb5830d02a513423e2961978,f5b8377adb5830d02a513423e2961948"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7ba9f4831bac3410fad08556cc4bcba5</block>
+        <comment/>
+        <connected_to>f9159454-8312-494f-9160-123585ce6457</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>19</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>5743602f-5505-4860-9019-027473f73f2c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>0ab8377adb5830d02a513423e296197f</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>6bee4684-0b2a-433e-b6ec-8ecfb2debb5d</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=0ab8377adb5830d02a513423e296197f"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=0ab8377adb5830d02a513423e296197f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0ab8377adb5830d02a513423e296197f"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bfa9f4831bac3410fad08556cc4bcb87</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>51afcaad-d664-48dc-ab1e-2815e71cfd8d</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>25723ff6db1830d02a513423e2961952</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>1c231937-b975-4102-8c2f-dbcc524c3c09</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=25723ff6db1830d02a513423e2961952"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=25723ff6db1830d02a513423e2961952"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=25723ff6db1830d02a513423e2961952"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">73a9f4831bac3410fad08556cc4bcb90</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>134d72c5-1d18-4004-b023-ff3db0be51d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>25723ff6db1830d02a513423e2961957</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>2ffa06df-6308-481c-89d2-5a2634de12a7</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=25723ff6db1830d02a513423e2961957"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=25723ff6db1830d02a513423e2961957"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=25723ff6db1830d02a513423e2961957"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">33a9f4831bac3410fad08556cc4bcb8c</block>
+        <comment/>
+        <connected_to>51afcaad-d664-48dc-ab1e-2815e71cfd8d</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>2d723ff6db1830d02a513423e2961954</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>134d72c5-1d18-4004-b023-ff3db0be51d2</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=2d723ff6db1830d02a513423e2961954"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=2d723ff6db1830d02a513423e2961954"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=2d723ff6db1830d02a513423e2961954"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b3a9f4831bac3410fad08556cc4bcb94</block>
+        <comment/>
+        <connected_to>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>2d723ff6db1830d02a513423e2961959</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>aae45ce3-6885-462d-8e1c-4b15532a5181</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=2d723ff6db1830d02a513423e2961959"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=2d723ff6db1830d02a513423e2961959"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=2d723ff6db1830d02a513423e2961959"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3ba9f4831bac3410fad08556cc4bcba1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>18</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>eb4c287c-2992-4da5-8a4c-2dd47a02d9ee</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>42b8377adb5830d02a513423e296197d</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>fad7330b-a291-4c78-b1a9-6af4a241074f</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=42b8377adb5830d02a513423e296197d"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=42b8377adb5830d02a513423e296197d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=42b8377adb5830d02a513423e296197d"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3fa9f4831bac3410fad08556cc4bcbb1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>22</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d23403da-340c-46c5-a09a-7183a7b9c482</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>4eb8377adb5830d02a513423e2961986</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>b6fe0ae1-9b26-4b6a-8299-4d74b7b275f2</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=4eb8377adb5830d02a513423e2961986"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=4eb8377adb5830d02a513423e2961986"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=4eb8377adb5830d02a513423e2961986"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fba9f4831bac3410fad08556cc4bcbad</block>
+        <comment/>
+        <connected_to>5743602f-5505-4860-9019-027473f73f2c</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>21</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>86b8377adb5830d02a513423e2961984</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>d23403da-340c-46c5-a09a-7183a7b9c482</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=86b8377adb5830d02a513423e2961984"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=86b8377adb5830d02a513423e2961984"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=86b8377adb5830d02a513423e2961984"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f7a9f4831bac3410fad08556cc4bcb9d</block>
+        <comment/>
+        <connected_to>d7057a2c-6819-41ff-9d91-0514ef6c1903</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>17</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>f9159454-8312-494f-9160-123585ce6457</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>8ab8377adb5830d02a513423e296197a</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>eb4c287c-2992-4da5-8a4c-2dd47a02d9ee</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=8ab8377adb5830d02a513423e296197a"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=8ab8377adb5830d02a513423e296197a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8ab8377adb5830d02a513423e296197a"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f7a9f4831bac3410fad08556cc4bcb7c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>a1723ff6db1830d02a513423e296194c</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=a1723ff6db1830d02a513423e296194c"/>
+    <sys_element_mapping action="delete_multiple" query="id=a1723ff6db1830d02a513423e296194c"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>a1723ff6db1830d02a513423e296194c</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>29723ff6db1830d02a513423e296194e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:14</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_status}}=OK^{{7406c8db-c4c9-4515-9790-bfae6f9cd478.error}}=No Error from Flow Designer</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=a1723ff6db1830d02a513423e296194c"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a1723ff6db1830d02a513423e296194c"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2fa9f4831bac3410fad08556cc4bcb61</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>5743602f-5505-4860-9019-027473f73f2c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>b5b8377adb5830d02a513423e2961942</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>f9159454-8312-494f-9160-123585ce6457</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=b5b8377adb5830d02a513423e2961942"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>b5b8377adb5830d02a513423e2961942</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>71b8377adb5830d02a513423e2961945</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>Service Fullfilment Task is Completed</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b5b8377adb5830d02a513423e2961942"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>b5b8377adb5830d02a513423e2961942</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>fdb8377adb5830d02a513423e2961944</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{d546464c-96df-45ff-8b09-4ae6d453ebeb.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>b5b8377adb5830d02a513423e2961942</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>3db8377adb5830d02a513423e2961944</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=b5b8377adb5830d02a513423e2961942"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b5b8377adb5830d02a513423e2961942"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bba9f4831bac3410fad08556cc4bcba9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>20</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6bee4684-0b2a-433e-b6ec-8ecfb2debb5d</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>ceb8377adb5830d02a513423e2961981</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>1b03c59a-b5c5-434d-adaf-2fa6583df377</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=ceb8377adb5830d02a513423e2961981"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=ceb8377adb5830d02a513423e2961981"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ceb8377adb5830d02a513423e2961981"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b7a9f4831bac3410fad08556cc4bcb83</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>e1723ff6db1830d02a513423e296194f</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>51afcaad-d664-48dc-ab1e-2815e71cfd8d</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=e1723ff6db1830d02a513423e296194f"/>
+    <sys_element_mapping action="delete_multiple" query="id=e1723ff6db1830d02a513423e296194f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>e1723ff6db1830d02a513423e296194f</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>69723ff6db1830d02a513423e2961951</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:14</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{334c09ea-01ae-4420-89d6-a9489057453f.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=e1723ff6db1830d02a513423e296194f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=e1723ff6db1830d02a513423e296194f"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7a9f4831bac3410fad08556cc4bcb3f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>f1b8377adb5830d02a513423e296193a</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:22</sys_updated_on>
+        <ui_id>5743602f-5505-4860-9019-027473f73f2c</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f1b8377adb5830d02a513423e296193a"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>f1b8377adb5830d02a513423e296193a</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>7db8377adb5830d02a513423e296193d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>User Manager Approved</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=f1b8377adb5830d02a513423e296193a"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>f1b8377adb5830d02a513423e296193a</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>f9b8377adb5830d02a513423e296193d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{5ab0a15f-5e3d-4108-bfc8-51a3d8bb17f0.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>f1b8377adb5830d02a513423e296193a</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>35b8377adb5830d02a513423e296193d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f1b8377adb5830d02a513423e296193a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f1b8377adb5830d02a513423e296193a"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b7a9f4831bac3410fad08556cc4bcb99</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>aae45ce3-6885-462d-8e1c-4b15532a5181</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:34</sys_created_on>
+        <sys_id>f1b8377adb5830d02a513423e2961978</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>e7116d2f-4356-4465-9165-49da1d8b822c</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f1b8377adb5830d02a513423e2961978"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f1b8377adb5830d02a513423e2961978"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f1b8377adb5830d02a513423e2961978"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a3a9f4831bac3410fad08556cc4bcb69</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>f9159454-8312-494f-9160-123585ce6457</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>f5b8377adb5830d02a513423e2961948</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f5b8377adb5830d02a513423e2961948"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>f5b8377adb5830d02a513423e2961948</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>b1b8377adb5830d02a513423e296194b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>Software Licensing Task Closed</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=f5b8377adb5830d02a513423e2961948"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>f5b8377adb5830d02a513423e2961948</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>31b8377adb5830d02a513423e296194b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{23020fac-929c-48fc-b90b-e9fec6c0b434.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>f5b8377adb5830d02a513423e2961948</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>7db8377adb5830d02a513423e296194a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f5b8377adb5830d02a513423e2961948"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f5b8377adb5830d02a513423e2961948"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=2d723ff6db1830d02a513423e2961922^sys_idNOT IN31723ff6db1830d02a513423e2961986,31723ff6db1830d02a513423e29619d7,35b8377adb5830d02a513423e2961945,39723ff6db1830d02a513423e29619d9,79b8377adb5830d02a513423e296193e"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>1</order>
+        <parent_ui_id/>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>31723ff6db1830d02a513423e2961986</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:22</sys_updated_on>
+        <ui_id>5ab0a15f-5e3d-4108-bfc8-51a3d8bb17f0</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=31723ff6db1830d02a513423e2961986"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>31723ff6db1830d02a513423e2961986</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>79723ff6db1830d02a513423e2961989</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <value>User</value>
+        <variable display_value="Group/User">1161eefd1b8aa090887feac2604bcbce</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>31723ff6db1830d02a513423e2961986</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>b1723ff6db1830d02a513423e2961989</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <value>User Manager Approval</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=31723ff6db1830d02a513423e2961986"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_user</field>
+        <id>31723ff6db1830d02a513423e2961986</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>f5723ff6db1830d02a513423e2961988</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item.request.requested_for.manager}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>group_user</field>
+        <id>31723ff6db1830d02a513423e2961986</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>7d723ff6db1830d02a513423e2961988</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>31723ff6db1830d02a513423e2961986</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>31723ff6db1830d02a513423e2961989</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>31723ff6db1830d02a513423e2961986</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>b9723ff6db1830d02a513423e2961988</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=31723ff6db1830d02a513423e2961986"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=31723ff6db1830d02a513423e2961986"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>9</order>
+        <parent_ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>31723ff6db1830d02a513423e29619d7</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>334c09ea-01ae-4420-89d6-a9489057453f</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=31723ff6db1830d02a513423e29619d7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>31723ff6db1830d02a513423e29619d7</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>75723ff6db1830d02a513423e29619d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>31723ff6db1830d02a513423e29619d7</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>b1723ff6db1830d02a513423e29619d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <value>Support Specialist</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=31723ff6db1830d02a513423e29619d7"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>31723ff6db1830d02a513423e29619d7</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>b9723ff6db1830d02a513423e29619d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>31723ff6db1830d02a513423e29619d7</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>7d723ff6db1830d02a513423e29619d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.support_local}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>31723ff6db1830d02a513423e29619d7</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>31723ff6db1830d02a513423e29619d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>31723ff6db1830d02a513423e29619d7</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>f5723ff6db1830d02a513423e29619d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=31723ff6db1830d02a513423e29619d7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=31723ff6db1830d02a513423e29619d7"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>5</order>
+        <parent_ui_id>f9159454-8312-494f-9160-123585ce6457</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>35b8377adb5830d02a513423e2961945</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>23020fac-929c-48fc-b90b-e9fec6c0b434</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=35b8377adb5830d02a513423e2961945"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>35b8377adb5830d02a513423e2961945</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>3db8377adb5830d02a513423e2961947</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:06</sys_updated_on>
+        <value>3ffb0dd11b4fa454918942a6bc4bcb61</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>35b8377adb5830d02a513423e2961945</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>79b8377adb5830d02a513423e2961947</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>35b8377adb5830d02a513423e2961945</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>b5b8377adb5830d02a513423e2961947</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>Software Licensing</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=35b8377adb5830d02a513423e2961945"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>35b8377adb5830d02a513423e2961945</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>bdb8377adb5830d02a513423e2961946</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>35b8377adb5830d02a513423e2961945</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>71b8377adb5830d02a513423e2961947</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>35b8377adb5830d02a513423e2961945</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>35b8377adb5830d02a513423e2961947</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>35b8377adb5830d02a513423e2961945</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>f9b8377adb5830d02a513423e2961946</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=35b8377adb5830d02a513423e2961945"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=35b8377adb5830d02a513423e2961945"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>15</order>
+        <parent_ui_id>aae45ce3-6885-462d-8e1c-4b15532a5181</parent_ui_id>
+        <subflow display_value="Error Handling for SOAP Action">053198931be66810887feac2604bcb55</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>39723ff6db1830d02a513423e29619d9</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>5d9e355f-a971-41d9-aaa1-edfcbf89298e</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=39723ff6db1830d02a513423e29619d9"/>
+    <sys_element_mapping action="delete_multiple" query="id=39723ff6db1830d02a513423e29619d9"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>nda_status</field>
+        <id>39723ff6db1830d02a513423e29619d9</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>75723ff6db1830d02a513423e29619db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_053198931be66810887feac2604bcb55</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_status}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm</field>
+        <id>39723ff6db1830d02a513423e29619d9</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>b1723ff6db1830d02a513423e29619db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_053198931be66810887feac2604bcb55</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sn_error</field>
+        <id>39723ff6db1830d02a513423e29619d9</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:15</sys_created_on>
+        <sys_id>fd723ff6db1830d02a513423e29619da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:15</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_053198931be66810887feac2604bcb55</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.error}}</value>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=39723ff6db1830d02a513423e29619d9"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=39723ff6db1830d02a513423e29619d9"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>3</order>
+        <parent_ui_id>5743602f-5505-4860-9019-027473f73f2c</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>79b8377adb5830d02a513423e296193e</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:23</sys_updated_on>
+        <ui_id>d546464c-96df-45ff-8b09-4ae6d453ebeb</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=79b8377adb5830d02a513423e296193e"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>79b8377adb5830d02a513423e296193e</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>79b8377adb5830d02a513423e2961941</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:06</sys_updated_on>
+        <value>774a88d11b4f2454918942a6bc4bcbf1</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>79b8377adb5830d02a513423e296193e</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>b5b8377adb5830d02a513423e2961941</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>79b8377adb5830d02a513423e296193e</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>f1b8377adb5830d02a513423e2961941</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <value>Service fulfillment</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=79b8377adb5830d02a513423e296193e"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>79b8377adb5830d02a513423e296193e</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>f9b8377adb5830d02a513423e2961940</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>79b8377adb5830d02a513423e296193e</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>bdb8377adb5830d02a513423e2961940</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>79b8377adb5830d02a513423e296193e</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>71b8377adb5830d02a513423e2961941</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>79b8377adb5830d02a513423e296193e</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:57:33</sys_created_on>
+        <sys_id>39b8377adb5830d02a513423e2961940</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:57:33</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=79b8377adb5830d02a513423e296193e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=79b8377adb5830d02a513423e296193e"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2d723ff6db1830d02a513423e2961922"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2d723ff6db1830d02a513423e2961922"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>a9723ff6db1830d02a513423e2961938</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922_table_name_en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:30:14</sys_created_on>
+        <sys_id>ed723ff6db1830d02a513423e296192f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922_request_item_en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:30:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2d723ff6db1830d02a513423e2961922"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2d723ff6db1830d02a513423e2961922"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>1. User Manager Approval
+2. Service Fulfillment Task
+3. Dynamic Task EUT</description>
+        <flow_priority/>
+        <internal_name>audio_conferencing</internal_name>
+        <label_cache>[{"name":"23020fac-929c-48fc-b90b-e9fec6c0b434.sub_flow_output","label":"5➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d546464c-96df-45ff-8b09-4ae6d453ebeb.sub_flow_output","label":"3➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"aab6e732-e3ec-4ce8-9416-53bb0961424d.table_name","label":"13➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"aab6e732-e3ec-4ce8-9416-53bb0961424d.record","label":"13➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item","label":"Trigger➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"default_search_field":"number"}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger➛Requested Item Record➛Request➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"5ab0a15f-5e3d-4108-bfc8-51a3d8bb17f0.sub_flow_output","label":"1➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.cat_item.group","label":"Trigger➛Requested Item Record➛Item➛Fulfillment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"sc_cat_item","column_name":"group"},{"name":"a407c889-cd02-47b8-b63c-c9df88f9d3dc.sub_flow_output","label":"3➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52bd0529-f631-49ac-ae69-3ac3282d93bb"}},{"name":"d9903773-7632-4010-a390-5cb946d45f4e.record","label":"18➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d9903773-7632-4010-a390-5cb946d45f4e.table_name","label":"18➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.group_name","label":"7➛Group Name","reference_display":"Group Name","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"b175711f-4104-4b1e-bd90-61ef3508d053"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.group_sysid","label":"7➛Group sysid","reference_display":"Group sysid","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"72a00a97-ee4b-4bba-aad6-263f90fc9a65"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.group_email","label":"7➛Group Email","reference_display":"Group Email","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"fc37b0dd-c28e-49c2-81a4-32d43cfbf062"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_status","label":"7➛NDA Status","reference_display":"NDA Status","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"c6bd08ad-9539-4fee-90d1-ca7063c44277"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.error","label":"7➛SN Error","reference_display":"SN Error","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"6530528e-2c86-4d95-9ccb-0b9a82d861be"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_error_message","label":"7➛NDA Error Message","reference_display":"NDA Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"df6f2c99-d98f-41f0-a193-c83c49ccd48c"}},{"name":"7406c8db-c4c9-4515-9790-bfae6f9cd478.support_local","label":"7➛Support Local","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"1de0a1fc-9c7c-4dfb-9e54-3ed4a59edb9d"}},{"name":"1cd4c188-696a-473c-a054-36a2e7d4f2fe.record","label":"16➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1cd4c188-696a-473c-a054-36a2e7d4f2fe.table_name","label":"16➛Requested Item Table","reference":"sc_req_item","reference_display":"Requested Item","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Service Catalog_1.request_item.requested_for.location.name","label":"Trigger➛Requested Item Record➛Requested For➛Location➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"cmn_location","column_name":"name"},{"name":"Service Catalog_1.request_item.requested_for.u_floor","label":"Trigger➛Requested Item Record➛Requested For➛Floor","reference":"","reference_display":"Floor","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"u_floor"},{"name":"334c09ea-01ae-4420-89d6-a9489057453f.sub_flow_output","label":"9➛Sub Flow Output","reference_display":"Sub Flow Output","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Audio Conferencing</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Audio Conferencing">2d723ff6db1830d02a513423e2961922</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a2e8b3badb5830d02a513423e296192b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:00</sys_updated_on>
+        <type>flow</type>
+        <version>1</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=a2e8b3badb5830d02a513423e296192b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=a2e8b3badb5830d02a513423e296192b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN43e8b3badb5830d02a513423e29619f2,4be8b3badb5830d02a513423e29619f1,4fe8b3badb5830d02a513423e29619f1,c3e8b3badb5830d02a513423e29619f1,cbe8b3badb5830d02a513423e29619f1,cfe8b3badb5830d02a513423e29619f1"/>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>6,8</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <label>Support Specialist</label>
+        <order>3</order>
+        <stage_id>cf3ddd52-a3ee-4bdd-8ec5-91f032f8cb9e</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>43e8b3badb5830d02a513423e29619f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <type>standard</type>
+        <value>Support Specialist</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>4</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <label>Licensing Task</label>
+        <order>2</order>
+        <stage_id>e0c06ed4-b9f3-47b8-bebd-feb409857740</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>4be8b3badb5830d02a513423e29619f1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-28 12:04:27</sys_updated_on>
+        <type>standard</type>
+        <value>Licensing Task</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>2</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <label>Service Fulfillment</label>
+        <order>1</order>
+        <stage_id>9bad945a-649b-40d4-b227-4e289c290f85</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>4fe8b3badb5830d02a513423e29619f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <type>standard</type>
+        <value>Service Fulfillment</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>10</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <label>Completed</label>
+        <order>5</order>
+        <stage_id>f741320d-1e56-48d2-aa25-ff2c08f3580f</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>c3e8b3badb5830d02a513423e29619f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <type>standard</type>
+        <value>complete</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>12,15,17,19,21</component_indexes>
+        <duration>1970-01-01 00:00:00</duration>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <label>Request Cancelled</label>
+        <order>4</order>
+        <stage_id>c17393cb-584a-49b3-bf26-c36b20c5ce7f</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>cbe8b3badb5830d02a513423e29619f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <type>standard</type>
+        <value>Request Cancelled</value>
+    </sys_hub_flow_stage>
+    <sys_hub_flow_stage action="INSERT_OR_UPDATE">
+        <always_show>true</always_show>
+        <ancestor_array_position>0</ancestor_array_position>
+        <ancestor_component_id/>
+        <ancestor_stage_id/>
+        <ancestral_if_else_logic/>
+        <component_indexes>0</component_indexes>
+        <duration>1970-01-02 00:00:00</duration>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <label>User Manager Approval</label>
+        <order>0</order>
+        <stage_id>0d0d4b65-7d98-4c17-81aa-95512ee716f7</stage_id>
+        <states>{"pending":"Pending - has not started","in_progress":"In progress","skipped":"Skipped","complete":"Completed","error":"Error"}</states>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>cfe8b3badb5830d02a513423e29619f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <type>standard</type>
+        <value>User Manager Approval</value>
+    </sys_hub_flow_stage>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN22e8b3badb5830d02a513423e296192c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>a2e8b3badb5830d02a513423e296192b</id>
+        <name>Audio Conferencing</name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:25</sys_created_on>
+        <sys_id>22e8b3badb5830d02a513423e296192c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:25</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=22e8b3badb5830d02a513423e296192c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN66e8b3badb5830d02a513423e296192d,aae8b3badb5830d02a513423e2961966"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</model>
+        <model_id>a2e8b3badb5830d02a513423e296192b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:25</sys_created_on>
+        <sys_id>66e8b3badb5830d02a513423e296192d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=66e8b3badb5830d02a513423e296192d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</model>
+        <model_id>a2e8b3badb5830d02a513423e296192b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>aae8b3badb5830d02a513423e2961966</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=aae8b3badb5830d02a513423e2961966"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=a2e8b3badb5830d02a513423e296192b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a2e8b3badb5830d02a513423e296192b"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN3ae8b3badb5830d02a513423e29619ca"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <remote_sys_id/>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>3ae8b3badb5830d02a513423e29619ca</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:15</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3ae8b3badb5830d02a513423e29619ca"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN7ae8b3badb5830d02a513423e29619c8"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Get Support SpecialistByLocation">31dffb72db81585083e73e0439961912</action_type>
+        <action_type_parent display_value="Get Support SpecialistByLocation">14e3c10adb49145083e73e0439961946</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>7ae8b3badb5830d02a513423e29619c8</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>7406c8db-c4c9-4515-9790-bfae6f9cd478</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7ae8b3badb5830d02a513423e29619c8"/>
+    <sys_element_mapping action="delete_multiple" query="id=7ae8b3badb5830d02a513423e29619c8"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location</field>
+        <id>7ae8b3badb5830d02a513423e29619c8</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>32e8b3badb5830d02a513423e29619ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{Service Catalog_1.request_item.requested_for.location.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_s_location_floor</field>
+        <id>7ae8b3badb5830d02a513423e29619c8</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_31dffb72db81585083e73e0439961912</table>
+        <value>{{Service Catalog_1.request_item.requested_for.u_floor}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7ae8b3badb5830d02a513423e29619c8"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7ae8b3badb5830d02a513423e29619c8"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN32e8b3badb5830d02a513423e2961973,7ee8b3badb5830d02a513423e296197d,b6e8b3badb5830d02a513423e296197a,bae8b3badb5830d02a513423e2961986,bee8b3badb5830d02a513423e2961980,f2e8b3badb5830d02a513423e29619a2,f2e8b3badb5830d02a513423e29619a7,f2e8b3badb5830d02a513423e29619ac,f2e8b3badb5830d02a513423e29619b1,f2e8b3badb5830d02a513423e29619b6,fae8b3badb5830d02a513423e29619a4,fae8b3badb5830d02a513423e29619a9,fae8b3badb5830d02a513423e29619ae,fae8b3badb5830d02a513423e29619b3,fee8b3badb5830d02a513423e2961976,fee8b3badb5830d02a513423e2961983"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7a9f4831bac3410fad08556cc4bcb3f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>32e8b3badb5830d02a513423e2961973</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <ui_id>5743602f-5505-4860-9019-027473f73f2c</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=32e8b3badb5830d02a513423e2961973"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>32e8b3badb5830d02a513423e2961973</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e2961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <value>User Manager Approved</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=32e8b3badb5830d02a513423e2961973"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>32e8b3badb5830d02a513423e2961973</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>72e8b3badb5830d02a513423e2961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{5ab0a15f-5e3d-4108-bfc8-51a3d8bb17f0.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>32e8b3badb5830d02a513423e2961973</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>bee8b3badb5830d02a513423e2961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=32e8b3badb5830d02a513423e2961973"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=32e8b3badb5830d02a513423e2961973"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f7a9f4831bac3410fad08556cc4bcb7c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>7ee8b3badb5830d02a513423e296197d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=7ee8b3badb5830d02a513423e296197d"/>
+    <sys_element_mapping action="delete_multiple" query="id=7ee8b3badb5830d02a513423e296197d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>7ee8b3badb5830d02a513423e296197d</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e2961980</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_status}}=OK^{{7406c8db-c4c9-4515-9790-bfae6f9cd478.error}}=No Error from Flow Designer</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=7ee8b3badb5830d02a513423e296197d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7ee8b3badb5830d02a513423e296197d"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a3a9f4831bac3410fad08556cc4bcb69</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>f9159454-8312-494f-9160-123585ce6457</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>b6e8b3badb5830d02a513423e296197a</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=b6e8b3badb5830d02a513423e296197a"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>b6e8b3badb5830d02a513423e296197a</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>72e8b3badb5830d02a513423e296197d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <value>Software Licensing Task Closed</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b6e8b3badb5830d02a513423e296197a"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>b6e8b3badb5830d02a513423e296197a</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fee8b3badb5830d02a513423e296197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{23020fac-929c-48fc-b90b-e9fec6c0b434.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>b6e8b3badb5830d02a513423e296197a</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>3ee8b3badb5830d02a513423e296197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=b6e8b3badb5830d02a513423e296197a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b6e8b3badb5830d02a513423e296197a"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">33a9f4831bac3410fad08556cc4bcb8c</block>
+        <comment/>
+        <connected_to>51afcaad-d664-48dc-ab1e-2815e71cfd8d</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>bae8b3badb5830d02a513423e2961986</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>134d72c5-1d18-4004-b023-ff3db0be51d2</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=bae8b3badb5830d02a513423e2961986"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=bae8b3badb5830d02a513423e2961986"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=bae8b3badb5830d02a513423e2961986"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b7a9f4831bac3410fad08556cc4bcb83</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>bee8b3badb5830d02a513423e2961980</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>51afcaad-d664-48dc-ab1e-2815e71cfd8d</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=bee8b3badb5830d02a513423e2961980"/>
+    <sys_element_mapping action="delete_multiple" query="id=bee8b3badb5830d02a513423e2961980"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>bee8b3badb5830d02a513423e2961980</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>36e8b3badb5830d02a513423e2961983</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{334c09ea-01ae-4420-89d6-a9489057453f.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=bee8b3badb5830d02a513423e2961980"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=bee8b3badb5830d02a513423e2961980"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">73a9f4831bac3410fad08556cc4bcb90</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>134d72c5-1d18-4004-b023-ff3db0be51d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619a2</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>2ffa06df-6308-481c-89d2-5a2634de12a7</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f2e8b3badb5830d02a513423e29619a2"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f2e8b3badb5830d02a513423e29619a2"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f2e8b3badb5830d02a513423e29619a2"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b7a9f4831bac3410fad08556cc4bcb99</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>aae45ce3-6885-462d-8e1c-4b15532a5181</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619a7</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>e7116d2f-4356-4465-9165-49da1d8b822c</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f2e8b3badb5830d02a513423e29619a7"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f2e8b3badb5830d02a513423e29619a7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f2e8b3badb5830d02a513423e29619a7"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3ba9f4831bac3410fad08556cc4bcba1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>18</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>eb4c287c-2992-4da5-8a4c-2dd47a02d9ee</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619ac</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>fad7330b-a291-4c78-b1a9-6af4a241074f</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f2e8b3badb5830d02a513423e29619ac"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f2e8b3badb5830d02a513423e29619ac"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f2e8b3badb5830d02a513423e29619ac"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bba9f4831bac3410fad08556cc4bcba9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>20</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>6bee4684-0b2a-433e-b6ec-8ecfb2debb5d</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619b1</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>1b03c59a-b5c5-434d-adaf-2fa6583df377</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f2e8b3badb5830d02a513423e29619b1"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f2e8b3badb5830d02a513423e29619b1"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f2e8b3badb5830d02a513423e29619b1"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3fa9f4831bac3410fad08556cc4bcbb1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>22</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d23403da-340c-46c5-a09a-7183a7b9c482</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619b6</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>b6fe0ae1-9b26-4b6a-8299-4d74b7b275f2</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=f2e8b3badb5830d02a513423e29619b6"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f2e8b3badb5830d02a513423e29619b6"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f2e8b3badb5830d02a513423e29619b6"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b3a9f4831bac3410fad08556cc4bcb94</block>
+        <comment/>
+        <connected_to>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d7057a2c-6819-41ff-9d91-0514ef6c1903</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fae8b3badb5830d02a513423e29619a4</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>aae45ce3-6885-462d-8e1c-4b15532a5181</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fae8b3badb5830d02a513423e29619a4"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=fae8b3badb5830d02a513423e29619a4"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fae8b3badb5830d02a513423e29619a4"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f7a9f4831bac3410fad08556cc4bcb9d</block>
+        <comment/>
+        <connected_to>d7057a2c-6819-41ff-9d91-0514ef6c1903</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>17</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>f9159454-8312-494f-9160-123585ce6457</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fae8b3badb5830d02a513423e29619a9</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>eb4c287c-2992-4da5-8a4c-2dd47a02d9ee</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fae8b3badb5830d02a513423e29619a9"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=fae8b3badb5830d02a513423e29619a9"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fae8b3badb5830d02a513423e29619a9"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7ba9f4831bac3410fad08556cc4bcba5</block>
+        <comment/>
+        <connected_to>f9159454-8312-494f-9160-123585ce6457</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>19</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>5743602f-5505-4860-9019-027473f73f2c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fae8b3badb5830d02a513423e29619ae</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>6bee4684-0b2a-433e-b6ec-8ecfb2debb5d</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fae8b3badb5830d02a513423e29619ae"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=fae8b3badb5830d02a513423e29619ae"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fae8b3badb5830d02a513423e29619ae"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fba9f4831bac3410fad08556cc4bcbad</block>
+        <comment/>
+        <connected_to>5743602f-5505-4860-9019-027473f73f2c</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>21</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fae8b3badb5830d02a513423e29619b3</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>d23403da-340c-46c5-a09a-7183a7b9c482</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fae8b3badb5830d02a513423e29619b3"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=fae8b3badb5830d02a513423e29619b3"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fae8b3badb5830d02a513423e29619b3"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2fa9f4831bac3410fad08556cc4bcb61</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>5743602f-5505-4860-9019-027473f73f2c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fee8b3badb5830d02a513423e2961976</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <ui_id>f9159454-8312-494f-9160-123585ce6457</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fee8b3badb5830d02a513423e2961976"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>fee8b3badb5830d02a513423e2961976</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>bae8b3badb5830d02a513423e2961979</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <value>Service Fullfilment Task is Completed</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=fee8b3badb5830d02a513423e2961976"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>fee8b3badb5830d02a513423e2961976</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>3ae8b3badb5830d02a513423e2961979</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{d546464c-96df-45ff-8b09-4ae6d453ebeb.sub_flow_output}}=Closed Complete</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition_name</field>
+        <id>fee8b3badb5830d02a513423e2961976</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>76e8b3badb5830d02a513423e2961979</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=fee8b3badb5830d02a513423e2961976"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fee8b3badb5830d02a513423e2961976"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bfa9f4831bac3410fad08556cc4bcb87</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>51afcaad-d664-48dc-ab1e-2815e71cfd8d</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>fee8b3badb5830d02a513423e2961983</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>1c231937-b975-4102-8c2f-dbcc524c3c09</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fee8b3badb5830d02a513423e2961983"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=fee8b3badb5830d02a513423e2961983"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fee8b3badb5830d02a513423e2961983"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=a2e8b3badb5830d02a513423e296192b^sys_idNOT IN7ee8b3badb5830d02a513423e29619d0,8fe8b3badb5830d02a513423e29619ee,b2e8b3badb5830d02a513423e29619cb,b2e8b3badb5830d02a513423e29619ce,b6e8b3badb5830d02a513423e29619ec"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>5</order>
+        <parent_ui_id>f9159454-8312-494f-9160-123585ce6457</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>7ee8b3badb5830d02a513423e29619d0</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <ui_id>23020fac-929c-48fc-b90b-e9fec6c0b434</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7ee8b3badb5830d02a513423e29619d0"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>7ee8b3badb5830d02a513423e29619d0</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>32e8b3badb5830d02a513423e29619ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>7ee8b3badb5830d02a513423e29619d0</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>7ee8b3badb5830d02a513423e29619eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>Software Licensing</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>7ee8b3badb5830d02a513423e29619d0</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619ec</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:51</sys_updated_on>
+        <value>3ffb0dd11b4fa454918942a6bc4bcb61</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=7ee8b3badb5830d02a513423e29619d0"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>7ee8b3badb5830d02a513423e29619d0</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>76e8b3badb5830d02a513423e29619eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>7ee8b3badb5830d02a513423e29619d0</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>3ae8b3badb5830d02a513423e29619eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>7ee8b3badb5830d02a513423e29619d0</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>fae8b3badb5830d02a513423e29619eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>7ee8b3badb5830d02a513423e29619d0</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>b2e8b3badb5830d02a513423e29619eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=7ee8b3badb5830d02a513423e29619d0"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7ee8b3badb5830d02a513423e29619d0"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>15</order>
+        <parent_ui_id>aae45ce3-6885-462d-8e1c-4b15532a5181</parent_ui_id>
+        <subflow display_value="Error Handling for SOAP Action">053198931be66810887feac2604bcb55</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>8fe8b3badb5830d02a513423e29619ee</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>5d9e355f-a971-41d9-aaa1-edfcbf89298e</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=8fe8b3badb5830d02a513423e29619ee"/>
+    <sys_element_mapping action="delete_multiple" query="id=8fe8b3badb5830d02a513423e29619ee"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>nda_status</field>
+        <id>8fe8b3badb5830d02a513423e29619ee</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>cfe8b3badb5830d02a513423e29619f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_053198931be66810887feac2604bcb55</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.nda_status}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm</field>
+        <id>8fe8b3badb5830d02a513423e29619ee</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>0fe8b3badb5830d02a513423e29619f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_053198931be66810887feac2604bcb55</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sn_error</field>
+        <id>8fe8b3badb5830d02a513423e29619ee</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>4be8b3badb5830d02a513423e29619f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_053198931be66810887feac2604bcb55</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.error}}</value>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=8fe8b3badb5830d02a513423e29619ee"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8fe8b3badb5830d02a513423e29619ee"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>1</order>
+        <parent_ui_id/>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>b2e8b3badb5830d02a513423e29619cb</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <ui_id>5ab0a15f-5e3d-4108-bfc8-51a3d8bb17f0</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=b2e8b3badb5830d02a513423e29619cb"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b2e8b3badb5830d02a513423e29619cb</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>3ee8b3badb5830d02a513423e29619cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>User Manager Approval</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b2e8b3badb5830d02a513423e29619cb</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>fee8b3badb5830d02a513423e29619cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>User</value>
+        <variable display_value="Group/User">1161eefd1b8aa090887feac2604bcbce</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b2e8b3badb5830d02a513423e29619cb"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_user</field>
+        <id>b2e8b3badb5830d02a513423e29619cb</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>72e8b3badb5830d02a513423e29619cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item.request.requested_for.manager}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>group_user</field>
+        <id>b2e8b3badb5830d02a513423e29619cb</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>f6e8b3badb5830d02a513423e29619cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>b2e8b3badb5830d02a513423e29619cb</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>bae8b3badb5830d02a513423e29619cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>b2e8b3badb5830d02a513423e29619cb</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>36e8b3badb5830d02a513423e29619cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=b2e8b3badb5830d02a513423e29619cb"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b2e8b3badb5830d02a513423e29619cb"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>3</order>
+        <parent_ui_id>5743602f-5505-4860-9019-027473f73f2c</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>b2e8b3badb5830d02a513423e29619ce</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:58</sys_updated_on>
+        <ui_id>d546464c-96df-45ff-8b09-4ae6d453ebeb</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=b2e8b3badb5830d02a513423e29619ce"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b2e8b3badb5830d02a513423e29619ce</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>36e8b3badb5830d02a513423e29619d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>Service fulfillment</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b2e8b3badb5830d02a513423e29619ce</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>bae8b3badb5830d02a513423e29619d0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:51</sys_updated_on>
+        <value>774a88d11b4f2454918942a6bc4bcbf1</value>
+        <variable display_value="Fulfiller Group">4961eefd1b8aa090887feac2604bcba1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b2e8b3badb5830d02a513423e29619ce</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>f6e8b3badb5830d02a513423e29619d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b2e8b3badb5830d02a513423e29619ce"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>b2e8b3badb5830d02a513423e29619ce</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>3ee8b3badb5830d02a513423e29619cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>b2e8b3badb5830d02a513423e29619ce</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>fee8b3badb5830d02a513423e29619cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>b2e8b3badb5830d02a513423e29619ce</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>b2e8b3badb5830d02a513423e29619d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>b2e8b3badb5830d02a513423e29619ce</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>7ae8b3badb5830d02a513423e29619cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=b2e8b3badb5830d02a513423e29619ce"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b2e8b3badb5830d02a513423e29619ce"/>
+    <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Audio Conferencing">a2e8b3badb5830d02a513423e296192b</flow>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <order>9</order>
+        <parent_ui_id>aca8d011-ebc0-43b5-96e2-f3ebb4e258eb</parent_ui_id>
+        <subflow display_value="Approval/Task Fulfiller">0561eefd1b8aa090887feac2604bcb5e</subflow>
+        <subflow_instance_inputs/>
+        <sys_class_name>sys_hub_sub_flow_instance</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>b6e8b3badb5830d02a513423e29619ec</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:57:59</sys_updated_on>
+        <ui_id>334c09ea-01ae-4420-89d6-a9489057453f</ui_id>
+        <updation_source/>
+    </sys_hub_sub_flow_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=b6e8b3badb5830d02a513423e29619ec"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b6e8b3badb5830d02a513423e29619ec</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>3ae8b3badb5830d02a513423e29619ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>Support Specialist</value>
+        <variable display_value="Task Name">8161eefd1b8aa090887feac2604bcb60</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_sub_flow_instance</document>
+        <document_key>b6e8b3badb5830d02a513423e29619ec</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>fae8b3badb5830d02a513423e29619ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <value>Catalog Task</value>
+        <variable display_value="Approval/Catalog Task">4561eefd1b8aa090887feac2604bcb93</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b6e8b3badb5830d02a513423e29619ec"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approval_catalog_task</field>
+        <id>b6e8b3badb5830d02a513423e29619ec</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>32e8b3badb5830d02a513423e29619ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fulfiller_group</field>
+        <id>b6e8b3badb5830d02a513423e29619ec</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>f2e8b3badb5830d02a513423e29619ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{7406c8db-c4c9-4515-9790-bfae6f9cd478.support_local}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ritm_record</field>
+        <id>b6e8b3badb5830d02a513423e29619ec</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>b6e8b3badb5830d02a513423e29619ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value>{{Service Catalog_1.request_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_name</field>
+        <id>b6e8b3badb5830d02a513423e29619ec</id>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:27</sys_created_on>
+        <sys_id>7ee8b3badb5830d02a513423e29619ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:27</sys_updated_on>
+        <table>var__m_sys_hub_flow_input_0561eefd1b8aa090887feac2604bcb5e</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=b6e8b3badb5830d02a513423e29619ec"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b6e8b3badb5830d02a513423e29619ec"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a2e8b3badb5830d02a513423e296192b"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=a2e8b3badb5830d02a513423e296192b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>6ae8b3badb5830d02a513423e2961962</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b_table_name_en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:26</sys_created_on>
+        <sys_id>6ee8b3badb5830d02a513423e296196b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Item</sys_name>
+        <sys_package display_value="AB Flow Management" source="x_abhl2_ab_flow_ma">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b_request_item_en</sys_update_name>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-05-27 16:58:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_a2e8b3badb5830d02a513423e296192b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_a2e8b3badb5830d02a513423e296192b"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2d723ff6db1830d02a513423e2961922</sys_id>
+        <latest_snapshot>a2e8b3badb5830d02a513423e296192b</latest_snapshot>
+        <compiler_build>glide-paris-06-24-2020__patch7b-04-26-2021</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2d723ff6db1830d02a513423e2961922^sys_idNOT IN18f877badb5830d02a513423e296197f"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"18f877badb5830d02a513423e296197f","name":"plan"}}</plan>
+        <plan_id>2d723ff6db1830d02a513423e2961922</plan_id>
+        <snapshot>ef92b54b1b207850d2dc64e1604bcb43</snapshot>
+        <sys_created_by>rks111</sys_created_by>
+        <sys_created_on>2021-05-27 16:58:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>18f877badb5830d02a513423e296197f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AB Flow Management">fc5b8b7e1b749c103d09a82fbd4bcb81</sys_scope>
+        <sys_updated_by>rks111</sys_updated_by>
+        <sys_updated_on>2021-06-09 07:58:15</sys_updated_on>
+        <trigger display_value="">50f877badb5830d02a513423e296197f</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2d723ff6db1830d02a513423e2961922"/>
+</record_update>
